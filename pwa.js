@@ -1,6 +1,7 @@
 /* Medschool – samostatná verze: nastavení AI, instalace, offline */
 (function(){
-  if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+  if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>{r.update().catch(()=>{});document.addEventListener("visibilitychange",()=>{if(!document.hidden)r.update().catch(()=>{});});}).catch(()=>{}));
+    let reloaded=false;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(reloaded)return;reloaded=true;if(!(tab==="study"&&page==="study"&&cur)&&!SIM&&!test&&!exam)location.reload();else toast("Nová verze připravena, projeví se po restartu aplikace");});}
   let installEvt=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e;if(tab==="more")render();});
   const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent),standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
   const g=k=>{try{return localStorage.getItem(k)||"";}catch(e){return "";}},s=(k,v)=>{try{v?localStorage.setItem(k,v):localStorage.removeItem(k);}catch(e){}};
@@ -65,3 +66,5 @@
   const _rh2=renderHome;
   renderHome=function(){_rh2();if(AU.enabled&&!AU.user&&!sessionStorage.getItem("ms_nolog")){const t=V.querySelector(".today");if(t)t.insertAdjacentHTML("beforebegin",`<button class="cell" style="background:var(--accent-soft);border-radius:16px;margin-bottom:12px" data-act="tab" data-v="more"><div class="grow"><div class="t" style="font-weight:600;color:var(--accent)">Přihlas se</div><div class="small muted">Pokrok se bude zálohovat a synchronizovat mezi zařízeními</div></div><span class="chev">›</span></button>`);}};
 })();
+
+try{render();}catch(e){}
