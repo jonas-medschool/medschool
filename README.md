@@ -1,0 +1,2 @@
+# medschool
+Příprava na zkoušky
