@@ -277,6 +277,20 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border:0;border-radiu
 .hb.av{color:var(--accent)}.hb.av[aria-current="true"]{color:#fff}.hb.av.in{background:linear-gradient(145deg,#0A84FF,#5E5CE6);color:#fff;font-weight:700;font-size:16px}
 .prof{display:flex;gap:16px;align-items:center;padding:18px 16px}.pn{font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.2}
 .avatar.big{width:64px;height:64px;font-size:28px}.avatar svg{width:28px!important;height:28px!important}
+.years{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:620px){.years{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ycard{border:0;background:var(--surface);border-radius:20px;padding:16px;text-align:left;cursor:pointer;display:grid;gap:2px;color:var(--ink);box-shadow:var(--card-sh);transition:transform .12s;min-height:132px;align-content:start}
+.ycard:active{transform:scale(.97)}
+.ycard .yn{font-family:var(--round);font-size:40px;font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--muted)}
+.ycard.has .yn{color:var(--accent)}
+.ycard .yl{font-weight:600;font-size:17px;margin-top:2px}
+.ycard .ym{font-size:13px;color:var(--muted);margin-top:8px}
+.ycard .yc{font-size:13px;font-weight:600;color:var(--muted)}.ycard.has .yc{color:var(--good)}
+.lico{width:36px;height:36px;border-radius:10px;background:var(--fill);color:var(--muted);display:grid;place-items:center;font-weight:700;font-size:16px;flex:none}
+.lico.has{background:var(--accent-soft);color:var(--accent)}.lico.own{background:color-mix(in srgb,var(--rm) 16%,transparent);color:var(--rm)}
+.lico.big{width:56px;height:56px;font-size:24px;border-radius:16px;margin-bottom:6px}
+.hubstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(70px,1fr));padding:16px 8px}
+.hubstats div{text-align:center}.hubstats b{display:block;font-family:var(--round);font-size:26px;font-weight:700;letter-spacing:-.02em}.hubstats span{font-size:13px;color:var(--muted)}
 .tr2 p{margin:0 0 10px;font-size:16px;line-height:1.55}.tr2 .who{font-weight:700;color:var(--accent)}.tr2 .who.b{color:#BF5AF2}
 details.card summary{cursor:pointer;font-weight:600;color:var(--accent);list-style:none}
 details.card summary::-webkit-details-marker{display:none}
@@ -288,13 +302,13 @@ details.card summary::-webkit-details-marker{display:none}
 <body>
 <div class="page" id="view"></div>
 <nav class="tabbar" id="tabs" aria-label="Sekce"></nav>
-<script src="config.js?v=202612022102"></script><script src="auth.js?v=202612022102"></script><script src="shim.js?v=202612022102"></script><script src="vet-lib.js?v=202612022102"></script><script src="vet-histo-obecna.js?v=202612022102"></script>
-<script src="vet-histo-mikro.js?v=202612022102"></script>
-<script src="vet-embryo.js?v=202612022102"></script>
-<script src="vet-bio.js?v=202612022102"></script>
-<script src="vet-anatomie.js?v=202612022102"></script>
-<script src="vet-biof.js?v=202612022102"></script>
-<script src="interna-A.js?v=202612022102"></script>
+<script src="config.js?v=202612022238"></script><script src="auth.js?v=202612022238"></script><script src="shim.js?v=202612022238"></script><script src="vet-lib.js?v=202612022238"></script><script src="vet-histo-obecna.js?v=202612022238"></script>
+<script src="vet-histo-mikro.js?v=202612022238"></script>
+<script src="vet-embryo.js?v=202612022238"></script>
+<script src="vet-bio.js?v=202612022238"></script>
+<script src="vet-anatomie.js?v=202612022238"></script>
+<script src="vet-biof.js?v=202612022238"></script>
+<script src="interna-A.js?v=202612022238"></script>
 
 <script>
 "use strict";
@@ -2486,8 +2500,8 @@ const VET_SUBJECTS=[{id:"vet-anatomie",name:"Anatomie",weight:5,exam:"Ústní zk
 function ensureVet(){S.subjects=S.subjects||[];for(const d of VET_SUBJECTS){const x=S.subjects.find(s=>s.id===d.id);if(!x)S.subjects.push({...d,track:"vet",preset:"p2",builtin:true});else Object.assign(x,{track:"vet",name:d.name,weight:d.weight,exam:d.exam});}S.subjects.forEach(s=>{if(!s.track)s.track="med";});}
 const trackOf=s=>(s&&s.track)||"med";
 const curTrack=()=>S.track||"med";
-const inTrack=sid=>trackOf(subjOf(sid))===curTrack();
-const trackSubjs=()=>S.subjects.filter(s=>trackOf(s)===curTrack()).sort((a,b)=>(b.weight||0)-(a.weight||0));
+const inTrack=sid=>{const x=subjOf(sid);return !!x&&(!!x.deck||trackOf(x)===curTrack());};
+const trackSubjs=()=>S.subjects.filter(s=>(s.deck||trackOf(s)===curTrack())&&(!S.mine||S.mine[s.id])).sort((a,b)=>(b.weight||0)-(a.weight||0));
 const trackExams=()=>(S.exams||[]).filter(e=>{const su=subjOf(e.subj);return su&&trackOf(su)===curTrack();});
 function trackSeg(){return `<div class="seg" style="margin-bottom:16px">${[["med","Medicína"],["vet","Veterina"]].map(([k,t])=>`<button data-act="track" data-v="${k}" aria-pressed="${curTrack()===k}">${t}</button>`).join("")}</div>`;}
 const eyeOf=n=>(n.vet||n.o>=1000)?esc(n.src):"Okruh "+n.o;
@@ -2612,7 +2626,7 @@ function renderHome(){
   ${ex?`<button class="exam" data-act="tab" data-v="plan" style="width:100%;border:0;cursor:pointer;text-align:left;font:inherit;color:inherit"><span><span class="small muted" style="display:block">Zkouška · ${plDate(ex.date)}</span>${esc(ex.name)}</span><b>${exd===0?"dnes":"za "+exd+" "+dny(exd)}</b></button>`:""}
   <h3>Předměty</h3>
   <div class="group">${T.due.map(([s,n,c])=>{const p=T.per[s.id],pc=p.n?Math.round(p.k/p.n*100):0;
-    return `<button class="cell" data-act="open-deck" data-id="${s.id}"><div class="grow"><div class="t">${s.name}</div><div class="small muted">${p.n?p.n+" karet · naučeno "+pc+" %":"Zatím prázdný"}</div>${p.n?`<div class="meter"><i style="width:${pc}%"></i></div>`:""}</div>${nums(c)}<span class="chev">›</span></button>`;}).join("")}</div>
+    return `<button class="cell" data-act="open-deck" data-id="${s.id}"><div class="grow"><div class="t">${s.name}</div><div class="small muted">${p.n?p.n.toLocaleString("cs-CZ")+" "+(p.n===1?"karta":p.n<5?"karty":"karet")+" · naučeno "+pc+" %":"Zatím prázdný"}</div>${p.n?`<div class="meter"><i style="width:${pc}%"></i></div>`:""}</div>${nums(c)}<span class="chev">›</span></button>`;}).join("")}</div>
   <p class="small muted" style="margin:8px 4px 0"><span style="color:var(--info)">nové</span> · <span style="color:var(--crit)">učím se</span> · <span style="color:var(--good)">opakovat</span></p>
   <h3>Vlastní obsah</h3>
   <div class="group"><button class="cell" data-act="up-open"><div class="grow"><div class="t">Vytvořit karty z textu</div><div class="small muted">Vlož poznámky nebo skripta, AI z nich udělá karty</div></div><span class="chev">›</span></button>
@@ -3809,7 +3823,7 @@ const EKG_CAT={
 const EKG_GRP=[["norm","afib","aflt","sbrad","stach","svt","pace","pvc","bigu"],["avb1","avb2","avb3","lbbb","rbbb","lafb","wpw"],["istemi","astemi","iold","aold","isc"],["lvh","rvh","lqt","dig"]];
 const EKG_ST={"Stadium I":"akutní","Stadium I-II":"akutní až subakutní","Stadium II":"subakutní","Stadium II-III":"subakutní až chronické","Stadium III":"chronické"};
 let EKGQ=null,EKG_LOADING=false;
-function ekgLoad(){if(window.EKG||EKG_LOADING)return;EKG_LOADING=true;const s=document.createElement("script");s.src="ekg.js?v=202612022102";s.onload=()=>{EKG_LOADING=false;if(tab==="cases")render();};s.onerror=()=>{EKG_LOADING=false;toast("EKG se nepodařilo načíst.");};document.head.appendChild(s);}
+function ekgLoad(){if(window.EKG||EKG_LOADING)return;EKG_LOADING=true;const s=document.createElement("script");s.src="ekg.js?v=202612022238";s.onload=()=>{EKG_LOADING=false;if(tab==="cases")render();};s.onerror=()=>{EKG_LOADING=false;toast("EKG se nepodařilo načíst.");};document.head.appendChild(s);}
 function ekgDecode(e){if(e._t)return e._t;const bin=atob(e.d),n=bin.length,out=[];let i=0;
   const lens=[...Array(12).fill(625),2500];for(const L of lens){const a=new Float32Array(L);let v=0;for(let k=0;k<L;k++){let b=bin.charCodeAt(i++);if(b===0x80){let lo=bin.charCodeAt(i++),hi=bin.charCodeAt(i++);v=(hi<<8|lo);if(v>32767)v-=65536;}else{if(b>127)b-=256;v+=b;}a[k]=v/100;}out.push(a);}
   e._t=out;return out;}
@@ -3870,12 +3884,111 @@ Object.assign(A,{
 });
 {const _rc2=renderCasesTab;renderCasesTab=function(){if(casesMode==="ekg"&&curTrack()!=="vet")return renderEkg();_rc2();};}
 
+/* ===== v15: Knihovna po ročnících, hub předmětu, Moje studium, Moje karty (balíky) ===== */
+const LIB={
+ med:{school:"LF UP Olomouc, Všeobecné lékařství",years:{
+  1:["Normální anatomie","Biologie","Lékařská chemie","Lékařská biofyzika","Latina a lékařská terminologie","První pomoc"],
+  2:["Fyziologie","Biochemie","Histologie a embryologie","Lékařská psychologie"],
+  3:["Patologie","Patologická fyziologie","Mikrobiologie","Klinická propedeutika","Lékařská imunologie","Sociální lékařství a lékařská etika","Epidemiologická metodologie a EBM","Základy zubního lékařství"],
+  4:["Farmakologie","Neurologie","Psychiatrie","Dermatovenerologie","Infekční nemoci","Lékařská genetika","Klinická imunologie a alergologie","Soudní lékařství","Pracovní lékařství","Klinická rehabilitace","Tělovýchovné lékařství","Základy digitální medicíny"],
+  5:["Pediatrie","Anesteziologie a intenzivní medicína","Urgentní medicína","Klinická onkologie","Radiologie a nukleární medicína","Neurochirurgie","Ortopedie","Urologie","Oftalmologie","ORL","Epidemiologie, organizace a financování zdravotnictví","Medicínské právo"],
+  6:[["Vnitřní lékařství","interna","Státnice"],"Chirurgie","Gynekologie a porodnictví","Akutní stavy v medicíně","Všeobecné praktické lékařství"]}},
+ vet:{school:"FVL VETUNI Brno, Veterinární lékařství",years:{
+  1:[["Anatomie","vet-anatomie"],["Histologie a embryologie","vet-histo"],["Biologie a genetika","vet-bio"],["Biofyzika","vet-biof"],"Chemie","Biostatistika","Lékařská terminologie","Zoologie","Botanika","Zemědělská produkce","Chov zájmových zvířat"],
+  2:["Fyziologie","Biochemie","Mikrobiologie","Výživa zvířat","Ochrana zvířat, welfare a etologie","Základy veterinární péče","Ekologie","Zootechnika"],
+  3:["Patologická morfologie","Patofyziologie","Parazitologie","Farmakologie a farmacie","Imunologie","Toxikologie","Klinická propedeutika","Laboratorní diagnostika","Klinická genetika","Zoohygiena","Choroby ryb a včel","Choroby zvěře"],
+  4:["Porodnictví a gynekologie","Obecná chirurgie a anesteziologie","Zobrazovací diagnostika","Obecná epizootologie","Vnitřní nemoci přežvýkavců","Vnitřní nemoci prasat"],
+  5:["Vnitřní nemoci psů a koček","Chirurgie a ortopedie malých zvířat","Chirurgie a ortopedie velkých zvířat","Vnitřní nemoci koní","Infekční choroby zvířat","Choroby exotických zvířat","Hygiena produkce masa","Hygiena produkce mléka","Soudní a veřejné veterinářství","Veterinární legislativa EU"],
+  6:[["Choroby psů a koček",null,"Státnice"],["Choroby přežvýkavců a prasat",null,"Státnice"],["Infekční choroby zvířat a legislativa",null,"Státnice"],["Hygiena potravin",null,"Státnice"]]}}
+};
+const slug=t=>fold(t).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+function libItems(tr,y){return (LIB[tr].years[y]||[]).map(x=>{const a=Array.isArray(x)?x:[x];const id=a[1]||("lib-"+tr+"-"+y+"-"+slug(a[0]));return {name:a[0],id,tag:a[2]||"",year:y,track:tr};});}
+function libFind(id){for(const tr in LIB)for(const y in LIB[tr].years)for(const it of libItems(tr,+y))if(it.id===id)return it;return null;}
+let CNT=null,CNTn=-1;
+function subjCounts(){if(CNT&&CNTn===CARDS.length)return CNT;CNT={};for(const c of CARDS){CNT[c.subj]=(CNT[c.subj]||0)+1;}CNTn=CARDS.length;return CNT;}
+const fmtN=n=>n.toLocaleString("cs-CZ");
+const pl=(n,a,b,c)=>n===1?a:n>=2&&n<=4?b:c;
+function ensureMine(){if(!S.mine){S.mine={};for(const s of S.subjects)S.mine[s.id]=true;}}
+function ensureDeck(){S.subjects=S.subjects||[];let d=S.subjects.find(s=>s.deck);if(!d){d={id:"my-main",name:"Moje karty",preset:"p2",deck:true,track:"any"};S.subjects.push(d);S.mine[d.id]=true;}return d;}
+let LIBY=null,LIBS=null;
+const ICON_LIB='<svg viewBox="0 0 24 24"><path d="M4 19.5V5.5A1.5 1.5 0 015.5 4H9v15.5H5.5A1.5 1.5 0 014 18"/><path d="M9 4h4v15.5H9z"/><path d="M14.5 5.2l3.4-.9 3 11.6-3.4.9z"/></svg>';
+ICON.lib=ICON_LIB;
+TABS.splice(0,TABS.length,["study","Studium"],["lib","Knihovna"],["test","Testy"],["audio","Audio"],["plan","Plán"]);
+drawTabs=function(){const act=tab==="cases"?"lib":tab;$("#tabs").innerHTML=TABS.map(([k,t])=>`<button data-act="tab" data-v="${k}" aria-current="${act===k}">${ICON[k]}${t}</button>`).join("");};
+
+function renderLib(){
+  const tr=curTrack(),L=LIB[tr],cnt=subjCounts();
+  if(LIBS)return renderHub();
+  if(LIBY){
+    const items=libItems(tr,LIBY);
+    V.innerHTML=`<button class="back" data-act="lib-y" data-y="">‹ Knihovna</button><h1>${LIBY}. ročník</h1><p class="sub">${esc(L.school)}</p>
+    <div class="group">${items.map(it=>{const s=subjOf(it.id),n=cnt[it.id]||0,mine=s&&S.mine[it.id];
+      return `<button class="cell" data-act="lib-s" data-id="${esc(it.id)}"><div class="lico ${n?"has":""}">${esc(it.name[0])}</div><div class="grow"><div class="t">${esc(it.name)}${it.tag?` <span class="chip">${esc(it.tag)}</span>`:""}</div><div class="small muted">${n?fmtN(n)+" "+pl(n,"karta","karty","karet"):"Připravujeme"}${mine?" · ve studiu":""}</div></div><span class="chev">›</span></button>`;}).join("")}</div>
+    <p class="small muted" style="margin:10px 4px 0">Předměty podle studijního plánu. Obsah přibývá postupně ze skript, u předmětů bez obsahu si můžeš zatím vytvářet vlastní karty.</p>`;
+    return;
+  }
+  V.innerHTML=`<h1>Knihovna</h1>${trackSeg()}<p class="sub">${esc(L.school)}. Vyber ročník a předmět, vyzkoušej karty, nebo si předmět přidej do svého studia.</p>
+  <div class="years">${[1,2,3,4,5,6].map(y=>{const its=libItems(tr,y),withC=its.filter(i=>cnt[i.id]),n=its.reduce((a,i)=>a+(cnt[i.id]||0),0);
+    return `<button class="ycard ${n?"has":""}" data-act="lib-y" data-y="${y}"><span class="yn">${y}.</span><span class="yl">ročník</span><span class="ym">${its.length} ${pl(its.length,"předmět","předměty","předmětů")}</span><span class="yc">${n?fmtN(n)+" karet":"Připravujeme"}</span></button>`;}).join("")}</div>`;
+}
+function renderHub(){
+  const it=LIBS,s=subjOf(it.id),cnt=subjCounts(),n=cnt[it.id]||0,mine=!!(s&&S.mine[it.id]);
+  const okrs=s?new Set(CARDS.filter(c=>c.subj===it.id).map(c=>c.note.o)):new Set();
+  const isInt=it.id==="interna",nm=isInt?MCQ.length:0,nc=isInt?CASES.length:0,na=isInt?ALGOS.length:0,ne=isInt&&window.EKG?EKG.length:isInt?198:0;
+  const row=(act,t,sub,extra)=>`<button class="cell" data-act="${act}" ${extra||""}><div class="grow"><div class="t">${t}</div>${sub?`<div class="small muted">${sub}</div>`:""}</div><span class="chev">›</span></button>`;
+  V.innerHTML=`<button class="back" data-act="lib-s" data-id="">‹ ${it.year}. ročník</button><h1>${esc(it.name)}</h1>
+  <p class="sub">${it.year}. ročník · ${esc(LIB[it.track].school.split(",")[0])}${it.tag?" · "+esc(it.tag):""}</p>
+  ${n?`<div class="group"><div class="hubstats"><div><b>${fmtN(n)}</b><span>karet</span></div><div><b>${okrs.size}</b><span>${pl(okrs.size,"okruh","okruhy","okruhů")}</span></div>${nm?`<div><b>${nm}</b><span>otázek</span></div>`:""}${nc?`<div><b>${nc}</b><span>kazuistik</span></div>`:""}</div></div>
+   <div class="row" style="margin-top:12px;flex-wrap:nowrap">${mine?`<button class="btn primary block" style="flex:1" data-act="hub-study">Studovat</button>`:`<button class="btn primary block" style="flex:1" data-act="hub-add">Přidat do studia</button>`}<button class="btn block" style="flex:1" data-act="hub-try">Vyzkoušet</button></div>
+   ${mine?`<p class="small muted" style="margin:8px 4px 0;text-align:center">Předmět je ve tvém studiu a opakuje se na obrazovce Dnes.</p>`:`<p class="small muted" style="margin:8px 4px 0;text-align:center">Vyzkoušet = prohlížení karet bez zásahu do tvého plánu opakování.</p>`}
+   <h3>Obsah předmětu</h3><div class="group">${row("hub-browse","Karty",fmtN(n)+" karet, hledání a prohlížení")}
+   ${nm||it.track==="vet"?row("hub-test","Testové otázky",nm?nm+" otázek a simulace státnic":"Testy z karet předmětu"):""}
+   ${nc?row("hub-cases","Kazuistiky",nc+" případů krok po kroku"):""}${na?row("hub-algos","Algoritmy",na+" rozhodovacích schémat"):""}
+   ${isInt?row("hub-ekg","EKG poznávačka",ne+" skutečných EKG"):""}
+   ${row("hub-audio","Audio","Podcast z vybraných okruhů")}</div>
+   ${mine?`<div style="text-align:center;margin-top:14px"><button class="btn ghost danger" data-act="hub-remove">Odebrat ze studia</button></div>`:""}`
+  :`<div class="card" style="min-height:0;text-align:center;align-items:center;padding:28px 20px"><div class="lico big">${esc(it.name[0])}</div><div style="font-weight:600;font-size:18px">Obsah připravujeme</div><div class="muted small" style="max-width:34ch">Karty, kazuistiky a testy k tomuto předmětu přibudou ze skript. Zatím si můžeš vytvářet vlastní karty.</div></div>
+   <div style="margin-top:12px"><button class="btn primary block" data-act="hub-own">Začít vlastními kartami</button></div>`}`;
+}
+Object.assign(A,{
+  "lib-y":d=>{LIBY=d.y?+d.y:null;LIBS=null;render();window.scrollTo(0,0);},
+  "lib-s":d=>{LIBS=d.id?libFind(d.id):null;render();window.scrollTo(0,0);},
+  "hub-add":()=>{ensureMine();S.mine[LIBS.id]=true;save();toast("Přidáno do studia");render();},
+  "hub-remove":()=>{if(!confirm("Odebrat předmět ze studia? Pokrok zůstane uložený."))return;delete S.mine[LIBS.id];save();render();},
+  "hub-study":()=>{tab="study";sub=LIBS.id;okr=null;page="deck";ALLQ=false;render();window.scrollTo(0,0);},
+  "hub-try":()=>{tab="study";sub=LIBS.id;okr=null;page="browse";browseQ="";browseO="";render();window.scrollTo(0,0);},
+  "hub-browse":()=>A["hub-try"](),
+  "hub-test":()=>{sub=LIBS.id;tab="test";test=null;exam=null;render();window.scrollTo(0,0);},
+  "hub-cases":()=>{tab="cases";casesMode="cases";caseView=null;algoView=null;render();window.scrollTo(0,0);},
+  "hub-algos":()=>{tab="cases";casesMode="algos";caseView=null;algoView=null;render();window.scrollTo(0,0);},
+  "hub-ekg":()=>{tab="cases";casesMode="ekg";EKGQ=null;render();window.scrollTo(0,0);},
+  "hub-audio":()=>{AU.subj=LIBS.id;AU.sel=[];tab="audio";render();window.scrollTo(0,0);},
+  "hub-own":()=>{const it=LIBS;S.subjects=S.subjects||[];if(!subjOf(it.id))S.subjects.push({id:it.id,name:it.name,preset:"p2",track:it.track,year:it.year});ensureMine();S.mine[it.id]=true;save();rebuild();ADD.subj=it.id;ADD.o="own";drawAdd();},
+  "deck-new":()=>{const n=(prompt("Název balíku (např. Poznámky ze stáže):")||"").trim();if(!n)return;S.subjects.push({id:"my-"+Date.now().toString(36),name:n.slice(0,60),preset:"p2",deck:true,track:"any"});ensureMine();S.mine[S.subjects[S.subjects.length-1].id]=true;save();render();},
+  "deck-ren":d=>{const s=subjOf(d.id);if(!s)return;const n=(prompt("Nový název balíku:",s.name)||"").trim();if(n){s.name=n.slice(0,60);save();render();}},
+});
+/* Moje studium: na Dnes jen předměty ve studiu, balíky Moje karty zvlášť */
+{const _rh3=renderHome;renderHome=function(){ensureMine();_rh3();
+  const hs=[...V.querySelectorAll("h3")],hP=hs.find(h=>h.textContent==="Předměty"),hV=hs.find(h=>h.textContent==="Vlastní obsah");
+  if(hP){hP.textContent="Moje předměty";const g=hP.nextElementSibling;
+    if(g&&g.classList.contains("group")){[...g.querySelectorAll('[data-act="open-deck"]')].forEach(b=>{const s=subjOf(b.dataset.id);if(s&&s.deck)b.remove();});
+      if(!g.querySelector(".cell"))g.innerHTML=`<div class="pad small muted">Zatím nemáš žádný předmět ve studiu.</div>`;
+      g.insertAdjacentHTML("beforeend",`<button class="cell" data-act="tab" data-v="lib"><div class="grow t" style="color:var(--accent)">Přidat předmět z knihovny</div><span class="chev">›</span></button>`);}}
+  if(hV){const g=hV.nextElementSibling;hV.textContent="Moje karty";const decks=S.subjects.filter(s=>s.deck);
+    const html=decks.map(d=>{const c=counts(d.id),n=subjCounts()[d.id]||0;return `<button class="cell" data-act="open-deck" data-id="${esc(d.id)}"><div class="lico has own">${esc(d.name[0])}</div><div class="grow"><div class="t">${esc(d.name)}</div><div class="small muted">${n?fmtN(n)+" "+pl(n,"karta","karty","karet"):"Prázdný balík"}</div></div>${n?nums(c):""}<span class="chev">›</span></button>`;}).join("");
+    if(g){g.innerHTML=html+`<button class="cell" data-act="add-open"><div class="grow t" style="color:var(--accent)">+ Nová karta</div></button><button class="cell" data-act="deck-new"><div class="grow t" style="color:var(--accent)">+ Nový balík</div></button><button class="cell" data-act="up-open"><div class="grow"><div class="t" style="color:var(--accent)">Vytvořit karty z textu</div><div class="small muted">Vlož poznámky, AI z nich udělá karty</div></div><span class="chev">›</span></button>`;}
+    hV.insertAdjacentHTML("afterend",`<p class="small muted" style="margin:-4px 4px 10px">Tvoje vlastní databáze, oddělená od knihovny.</p>`);}
+};}
+/* výchozí balík pro novou kartu mimo studium předmětu */
+{const _oa=openAdd;openAdd=function(){ensureMine();const d=ensureDeck();_oa();if(!(tab==="study"&&(page==="study"||page==="deck"||page==="browse")&&sub)){ADD.subj=d.id;ADD.o="own";drawAdd();}};A["add-open"]=()=>openAdd();}
+{const _render15=render;render=function(){if(tab==="lib"){drawTabs();return renderLib();}return _render15();};}
+
 /* ================= START ================= */
 S=loadS();S.off=S.off||{};S.mcq=S.mcq||{};S.cases=S.cases||{};S.weak=S.weak||{};S.fav=S.fav||{};S.custom=S.custom||[];S.secN=S.secN||0;if(window.VET&&!window.VET_MERGED){CARDS_DATA.push(...window.VET);window.VET_MERGED=1;}buildCards();buildOkr();
 if(!S.subjects||!S.presets)S=Object.assign(newState(),S);
 if(!S.fsrsV){for(const k in S.presets){S.presets[k].algo="fsrs";S.presets[k].ret=S.presets[k].ret||90;}S.fsrsV=1;S.rev=S.rev||[];save();}
 ensureVet();mergeGen();sub="interna";applyTheme();render();initCaps();
 </script>
-<script src="pwa.js?v=202612022102"></script>
+<script src="pwa.js?v=202612022238"></script>
 </body>
 </html>
