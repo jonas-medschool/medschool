@@ -65,7 +65,8 @@
   /* --- Obrázky: uloží se do zařízení jako zmenšený JPEG --- */
   const assets={upload:blob=>new Promise((res,rej)=>{const fr=new FileReader();fr.onload=()=>{const img=new Image();img.onload=()=>{const k=Math.min(1,1000/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext("2d").drawImage(img,0,0,c.width,c.height);const url=c.toDataURL("image/jpeg",.8);res({id:"local",url,sizeBytes:url.length,contentType:"image/jpeg"});};img.onerror=()=>rej(err("error"));img.src=fr.result;};fr.onerror=()=>rej(err("error"));fr.readAsDataURL(blob);})};
 
-  const user={me:async()=>({name:LS("ms_name")||""}),id:async()=>"local",isOwner:async()=>true,canEdit:async()=>true};
-  const caps={sample:()=>LS("ms_api_key")?sample:null,tts:()=>tts,dictation:()=>dictation,assets:()=>assets,user:()=>user};
+  const AU_=()=>window.MS_AUTH||{};
+  const user={me:async()=>({name:LS("ms_name")||((AU_().user||{}).email||"").split("@")[0]}),id:async()=>(AU_().user||{}).id||"local",isOwner:async()=>true,canEdit:async()=>true};
+  const caps={sample:()=>LS("ms_api_key")?sample:null,tts:()=>tts,dictation:()=>dictation,assets:()=>assets,user:()=>user,db:()=>AU_().db?AU_().db():null};
   window.claude={use:name=>Promise.resolve(caps[name]?caps[name]():null)};
 })();

@@ -26,3 +26,42 @@
     "ms-install":async()=>{if(!installEvt)return;installEvt.prompt();try{await installEvt.userChoice;}catch(e){}installEvt=null;render();}
   });
 })();
+/* --- účet a synchronizace --- */
+(function(){
+  const AU=window.MS_AUTH;if(!AU)return;
+  let busy=false,msg="",mode=window.MS_JUST_CONFIRMED==="recovery"?"newpw":"login";
+  if(window.MS_JUST_CONFIRMED&&window.MS_JUST_CONFIRMED!=="recovery")setTimeout(()=>{toast("E-mail potvrzen, jsi přihlášený");initCaps();},800);
+  function accHtml(){
+    if(!AU.enabled)return `<h3>Účet a synchronizace</h3><div class="group pad small muted">Synchronizace zatím není nastavená.</div>`;
+    const u=AU.user;
+    if(u&&mode!=="newpw")return `<h3>Účet a synchronizace</h3><div class="group"><div class="kv"><span>Přihlášen</span><b>${esc(u.email||"")}</b></div>
+      <div class="kv"><span>Stav</span><b style="color:${syncState==="on"?"var(--good)":syncState==="err"?"var(--crit)":"var(--muted)"}">${syncState==="on"?"Synchronizováno":syncState==="err"?"Chyba":"Připojuji…"}</b></div>
+      ${syncState==="err"&&syncMsg?`<div class="pad small" style="color:var(--crit);padding-top:0">${esc(syncMsg)}</div>`:""}
+      <div class="cell" style="justify-content:flex-end;gap:8px"><button class="btn" data-act="acc-out">Odhlásit</button><button class="btn primary" data-act="acc-sync" ${busy?"disabled":""}>${busy?"Synchronizuji…":"Synchronizovat teď"}</button></div></div>
+      <p class="small muted" style="margin:8px 4px 0">Pokrok, vlastní karty a historie hodnocení se ukládají k účtu a slučují mezi všemi zařízeními, kde jsi přihlášený.</p>`;
+    if(mode==="newpw")return `<h3>Nové heslo</h3><div class="group"><label class="f"><span class="t">Nové heslo</span><input type="password" id="acc-pw" class="w" style="width:60%;text-align:left" autocomplete="new-password"></label>
+      <div class="cell" style="justify-content:flex-end"><button class="btn primary" data-act="acc-newpw" ${busy?"disabled":""}>Uložit heslo</button></div></div>${msg?`<p class="small" style="margin:8px 4px 0">${esc(msg)}</p>`:""}`;
+    return `<h3>Účet a synchronizace</h3><div class="group"><div class="pad small muted" style="padding-bottom:0">Přihlas se a pokrok se bude zálohovat a synchronizovat mezi telefonem, tabletem a počítačem.</div>
+      <label class="f"><span class="t">E-mail</span><input type="email" id="acc-em" class="w" style="width:62%;text-align:left" autocomplete="email" inputmode="email" value="${esc(sessionStorage.getItem("ms_em")||"")}"></label>
+      <label class="f"><span class="t">Heslo</span><input type="password" id="acc-pw" class="w" style="width:62%;text-align:left" autocomplete="current-password"></label>
+      <div class="cell" style="justify-content:space-between;gap:8px;flex-wrap:wrap"><button class="btn ghost" data-act="acc-forgot" style="padding-left:0">Zapomenuté heslo</button><span class="row"><button class="btn" data-act="acc-up" ${busy?"disabled":""}>Vytvořit účet</button><button class="btn primary" data-act="acc-in" ${busy?"disabled":""}>${busy?"…":"Přihlásit"}</button></span></div></div>
+      ${msg?`<p class="small" style="margin:8px 4px 0">${esc(msg)}</p>`:""}`;
+  }
+  const _rm2=renderMore;
+  renderMore=function(){_rm2();const g=V.querySelector(".group");if(g)g.insertAdjacentHTML("afterend",accHtml());
+    const em=$("#acc-em");if(em)em.oninput=e=>sessionStorage.setItem("ms_em",e.target.value);};
+  const vals=()=>[(($("#acc-em")||{}).value||"").trim(),($("#acc-pw")||{}).value||""];
+  async function run(f){busy=true;msg="";render();try{await f();}catch(e){msg=(e&&e.message)||"Něco se nepovedlo.";}busy=false;render();}
+  async function after(){syncState="";await initCaps();try{ME=await (await claude.use("user")).me();}catch(e){}msg="";toast("Přihlášeno, pokrok se synchronizuje");}
+  Object.assign(A,{
+    "acc-in":()=>{const [e,p]=vals();if(!e||!p){msg="Vyplň e-mail a heslo.";render();return;}run(async()=>{await AU.signIn(e,p);await after();});},
+    "acc-up":()=>{const [e,p]=vals();if(!e||p.length<6){msg="Vyplň e-mail a heslo (aspoň 6 znaků).";render();return;}run(async()=>{const r=await AU.signUp(e,p);if(r.confirm)msg="Poslali jsme ti potvrzovací e-mail. Klikni na odkaz v něm, otevře se aplikace a budeš přihlášený.";else await after();});},
+    "acc-forgot":()=>{const [e]=vals();if(!e){msg="Napiš e-mail a pak klikni na Zapomenuté heslo.";render();return;}run(async()=>{await AU.recover(e);msg="Poslali jsme ti e-mail s odkazem pro nastavení nového hesla.";});},
+    "acc-newpw":()=>{const p=($("#acc-pw")||{}).value||"";run(async()=>{await AU.setPassword(p);mode="login";await after();});},
+    "acc-out":()=>{if(!confirm("Odhlásit? Pokrok zůstane i v tomto zařízení."))return;AU.signOut();syncCol=null;syncRef=null;syncState="off";render();},
+    "acc-sync":()=>run(async()=>{if(!syncRef)await initCaps();else await pull();if(syncState==="err")throw new Error(syncMsg||"Synchronizace selhala.");toast("Synchronizováno");})
+  });
+  if(mode==="newpw")setTimeout(()=>{tab="more";render();},300);
+  const _rh2=renderHome;
+  renderHome=function(){_rh2();if(AU.enabled&&!AU.user&&!sessionStorage.getItem("ms_nolog")){const t=V.querySelector(".today");if(t)t.insertAdjacentHTML("beforebegin",`<button class="cell" style="background:var(--accent-soft);border-radius:16px;margin-bottom:12px" data-act="tab" data-v="more"><div class="grow"><div class="t" style="font-weight:600;color:var(--accent)">Přihlas se</div><div class="small muted">Pokrok se bude zálohovat a synchronizovat mezi zařízeními</div></div><span class="chev">›</span></button>`);}};
+})();
