@@ -302,13 +302,13 @@ details.card summary::-webkit-details-marker{display:none}
 <body>
 <div class="page" id="view"></div>
 <nav class="tabbar" id="tabs" aria-label="Sekce"></nav>
-<script src="config.js?v=202612022238"></script><script src="auth.js?v=202612022238"></script><script src="shim.js?v=202612022238"></script><script src="vet-lib.js?v=202612022238"></script><script src="vet-histo-obecna.js?v=202612022238"></script>
-<script src="vet-histo-mikro.js?v=202612022238"></script>
-<script src="vet-embryo.js?v=202612022238"></script>
-<script src="vet-bio.js?v=202612022238"></script>
-<script src="vet-anatomie.js?v=202612022238"></script>
-<script src="vet-biof.js?v=202612022238"></script>
-<script src="interna-A.js?v=202612022238"></script>
+<script src="config.js?v=202612032230"></script><script src="auth.js?v=202612032230"></script><script src="shim.js?v=202612032230"></script><script src="vet-lib.js?v=202612032230"></script><script src="vet-histo-obecna.js?v=202612032230"></script>
+<script src="vet-histo-mikro.js?v=202612032230"></script>
+<script src="vet-embryo.js?v=202612032230"></script>
+<script src="vet-bio.js?v=202612032230"></script>
+<script src="vet-anatomie.js?v=202612032230"></script>
+<script src="vet-biof.js?v=202612032230"></script>
+<script src="interna-A.js?v=202612032230"></script><script src="interna-B.js?v=202612032230"></script><script src="lib-onko.js?v=202612032230"></script><script src="lib-uro.js?v=202612032230"></script><script src="lib-orl.js?v=202612032230"></script><script src="lib-oko.js?v=202612032230"></script><script src="lib-ortho.js?v=202612032230"></script><script src="lib-nch.js?v=202612032230"></script><script src="lib-pedi.js?v=202612032230"></script><script src="lib-troj.js?v=202612032230"></script><script src="lib-int6.js?v=202612032230"></script><script src="lib-farma.js?v=202612032230"></script><script src="lib-inf.js?v=202612032230"></script><script src="lib-derma.js?v=202612032230"></script><script src="lib-imuno-a.js?v=202612032230"></script><script src="lib-imuno-bc.js?v=202612032230"></script><script src="lib-tel.js?v=202612032230"></script><script src="lib-rhb.js?v=202612032230"></script><script src="lib-sl.js?v=202612032230"></script><script src="lib-gen.js?v=202612032230"></script><script src="lib-pr.js?v=202612032230"></script><script src="lib-ch.js?v=202612032230"></script><script src="lib-ep.js?v=202612032230"></script><script src="lib-pp.js?v=202612032230"></script><script src="lib-zv.js?v=202612032230"></script><script src="lib-pm.js?v=202612032230"></script><script src="lib-bf.js?v=202612032230"></script><script src="lib-la.js?v=202612032230"></script><script src="lib-ch1.js?v=202612032230"></script><script src="lib-bi.js?v=202612032230"></script>
 
 <script>
 "use strict";
@@ -2713,7 +2713,7 @@ function renderVetTest(){
   const tc=CARDS.filter(c=>inTrack(c.subj)),gs=trackSubjs().map(s=>({s,os:[...new Set(tc.filter(c=>c.subj===s.id).map(c=>c.note.o))].sort((a,b)=>a-b)})).filter(g=>g.os.length);
   V.innerHTML=`<h1>Ústní zkoušení</h1><p class="sub">Všechny veterinární předměty se končí ústně, proto tu místo testů zkoušíš odpovídání vlastními slovy.</p>
   <div class="group"><label class="f"><span class="t">Okruh</span><select id="eo"><option value="">Všechny předměty (podle váhy)</option>${gs.map(g=>`<optgroup label="${esc(g.s.name)}"><option value="s:${esc(g.s.id)}">Celý předmět: ${esc(g.s.name)}</option>${g.os.map(o=>`<option value="${o}">${esc(plain(okName(o)))}</option>`).join("")}</optgroup>`).join("")}</select></label></div>
-  <p class="small muted" style="margin:8px 2px 0">${SAMPLE?"Odpovídáš vlastními slovy a AI zkoušející vyhodnotí, co sedí, co chybí a co je špatně. Častěji se vrací karty, které ti nešly.":"Odpovídáš vlastními slovy a pak se sám ohodnotíš. AI hodnocení je dostupné jen s nastaveným AI klíčem (Nastavení)."}</p>
+  <p class="small muted" style="margin:8px 2px 0">${SAMPLE?"Odpovídáš vlastními slovy a AI zkoušející vyhodnotí, co sedí, co chybí a co je špatně. Častěji se vrací karty, které ti nešly.":"Odpovídáš vlastními slovy a pak se sám ohodnotíš. AI hodnocení je dostupné jen při otevření ve Claude."}</p>
   <div style="margin-top:10px"><button class="btn primary" data-act="exam-start" ${gs.length?"":"disabled"}>Zkoušet mě</button></div>${gs.length?"":`<p class="small muted">Zatím nejsou žádné karty.</p>`}`;
 }
 function renderTestTab(){
@@ -2731,7 +2731,7 @@ function renderTestSetup(){
   V.innerHTML=`<h1>Testy</h1><p class="sub">Otázky s výběrem odpovědi, simulace státnic a zkoušení vlastními slovy.</p>
   <h3>Simulace státnic</h3><div class="group pad"><div>40 otázek ze všech okruhů, 40 minut. Správné odpovědi a vysvětlení uvidíš až na konci, s rozborem podle okruhů.</div><div style="margin-top:12px"><button class="btn primary" data-act="start-sim">Spustit simulaci</button></div></div>
   <h3>Zkoušej mě</h3><div class="group"><label class="f"><span class="t">Okruh</span><select id="eo"><option value="">Všechny okruhy</option>${[...new Set(CARDS.filter(c=>inTrack(c.subj)).map(c=>c.note.o))].sort((a,b)=>a-b).map(o=>`<option value="${o}">${esc(okName(o))}</option>`).join("")}</select></label></div>
-  <p class="small muted" style="margin:8px 2px 0">${SAMPLE?"Odpovídáš vlastními slovy a AI zkoušející vyhodnotí, co sedí, co chybí a co je špatně. Častěji se vrací karty, které ti nešly.":"Odpovídáš vlastními slovy a pak se sám ohodnotíš. AI hodnocení je dostupné jen s nastaveným AI klíčem (Nastavení)."}</p>
+  <p class="small muted" style="margin:8px 2px 0">${SAMPLE?"Odpovídáš vlastními slovy a AI zkoušející vyhodnotí, co sedí, co chybí a co je špatně. Častěji se vrací karty, které ti nešly.":"Odpovídáš vlastními slovy a pak se sám ohodnotíš. AI hodnocení je dostupné jen při otevření ve Claude."}</p>
   <div style="margin-top:10px"><button class="btn" data-act="exam-start">Zkoušet mě</button></div>
   <h3>Stavitel testu</h3><div class="group"><div class="pad"><div class="small muted" style="margin-bottom:8px">Okruhy (nic nevybráno = všechny)</div><div class="chips">${okrs.map(o=>`<button class="tag" data-act="tsel" data-o="${o}" aria-pressed="${tcfg.sel.includes(o)}" title="${esc(okName(o))}">${o}</button>`).join("")}</div></div>
   <label class="f"><span class="t">Počet otázek</span>${seg("tcfg","n",[[10,"10"],[20,"20"],[40,"40"],[0,"Vše"]]).replace(/data-act="tcfg"/g,'data-act="tcfg" data-k="n"')}</label>
@@ -2832,7 +2832,7 @@ function renderMore(){
   V.innerHTML=`<h1>Nastavení</h1>
   <h3>Vzhled</h3><div class="group"><label class="f"><span class="t">Motiv</span><div class="seg">${[["auto","Auto"],["light","Světlý"],["dark","Tmavý"]].map(([k,t])=>`<button data-act="theme" data-v="${k}" aria-pressed="${S.theme===k}">${t}</button>`).join("")}</div></label></div>
   <h3>Synchronizace</h3><div class="group"><div class="kv"><span>Stav</span><b>${syncState==="on"?"zapnuto":syncState==="err"?"chyba":"nedostupná"}</b></div>${syncLast?`<div class="kv"><span>Naposledy odesláno</span><b>${new Date(syncLast).toLocaleTimeString("cs-CZ",{hour:"2-digit",minute:"2-digit"})}</b></div>`:""}</div>
-  <p class="small muted" style="margin-top:8px">${syncState==="on"?"Pokrok se ukládá na server k tvému účtu a slučuje mezi zařízeními, kde jsi přihlášený.":syncState==="err"?"Synchronizace selhala ("+esc(syncMsg)+"). Pokrok zůstává v tomto prohlížeči, zkus to znovu.":"Synchronizace funguje jen s nastaveným AI klíčem (Nastavení) s přihlášeným účtem. Jinak zůstává pokrok jen v tomto prohlížeči."}</p>
+  <p class="small muted" style="margin-top:8px">${syncState==="on"?"Pokrok se ukládá na server k tvému účtu a slučuje mezi zařízeními, kde jsi přihlášený.":syncState==="err"?"Synchronizace selhala ("+esc(syncMsg)+"). Pokrok zůstává v tomto prohlížeči, zkus to znovu.":"Synchronizace funguje jen při otevření ve Claude s přihlášeným účtem. Jinak zůstává pokrok jen v tomto prohlížeči."}</p>
   ${syncRef?`<button class="btn" data-act="sync-now">Synchronizovat teď</button>`:""}
   <h3>Záloha pokroku</h3><p class="small muted">Záloha slouží jako pojistka nebo pro přenos bez synchronizace.</p>
   <textarea id="bk" aria-label="Záloha"></textarea>
@@ -3130,7 +3130,7 @@ function renderAudioOld(){
   <div class="group"><label class="f"><span class="t">Okruh</span><select id="aur"><option value="">Vyber okruh</option>${okrs.map(o=>`<option value="${o}" ${String(audio.o)===String(o)?"selected":""}>${esc(okName(o))}</option>`).join("")}</select></label>
   <label class="f"><span class="t">Délka</span><div class="seg">${[3,5,10].map(m=>`<button data-act="au-len" data-v="${m}" aria-pressed="${audio.mins===m}">${m} min</button>`).join("")}</div></label></div>
   <div style="margin-top:12px"><button class="btn primary" data-act="au-gen" ${SAMPLE&&audio.o!==""&&!audio.busy?"":"disabled"}>${audio.busy?"Píšu skript…":"Připravit audio"}</button></div>
-  ${!SAMPLE?`<p class="small muted">Generování funguje jen s nastaveným AI klíčem (Nastavení).</p>`:""}
+  ${!SAMPLE?`<p class="small muted">Generování funguje jen při otevření ve Claude.</p>`:""}
   ${audio.err?`<p class="small" style="color:var(--crit)">${esc(audio.err)}</p>`:""}
   ${audio.script?`<div class="row" style="margin-top:14px">${TTS?`<button class="btn primary" data-act="au-play">${playing?"Znovu od začátku":"Přehrát"}</button>${playing?`<button class="btn" data-act="au-pause">${audio.paused?"Pokračovat":"Pauza"}</button><button class="btn" data-act="au-stop">Stop</button>`:""}`:`<span class="small muted">Přehrávání hlasu není v tomto prohlížeči nebo aplikaci dostupné, text si můžeš přečíst.</span>`}</div>
   <div class="card" style="min-height:0;margin-top:12px"><div class="eyebrow">Skript</div><div style="font-size:16px;line-height:1.6">${esc(audio.script).replace(/\n\n/g,"</p><p>").replace(/^/,"<p>").concat("</p>")}</div></div><p class="small muted" style="margin-top:8px">Text vznikl pomocí AI z tvých karet. Dávky a kritéria si ověř na kartách.</p>`:""}`;
@@ -3228,7 +3228,7 @@ function renderAudio(){
    <div class="ticks"><span>${auFmtR(AU_MIN)}</span><span>1×</span><span>${auFmtR(AU_MAX_R)}</span></div>
    <div class="rate" role="group" aria-label="Předvolby rychlosti">${AU_RATES.map(r=>`<button data-act="au-rate" data-v="${r}" aria-pressed="${Math.abs(AU.rate-r)<.001}">${auFmtR(r)}</button>`).join("")}</div></div>
    ${AU.playing?`<div style="text-align:center;margin-top:10px"><button class="btn ghost" data-act="au-stop">Zastavit</button><button class="btn ghost" data-act="au-play">Od začátku</button></div>`:""}`
-   :`<p class="small muted" style="margin-top:12px">Hlas není v tomto prohlížeči dostupný. Přepis si můžeš přečíst níže.</p>`}</div>`:"";
+   :`<p class="small muted" style="margin-top:12px">Hlas tady není dostupný (Safari a mobilní aplikace Claude ho zatím nepodporují). Přepis si můžeš přečíst níže, nejlépe poslech funguje v prohlížeči Chrome nebo v desktopové aplikaci.</p>`}</div>`:"";
   V.innerHTML=`<h1>Audio</h1><p class="sub">Epizody podcastu z tvých okruhů: příběh z praxe, proč to tak je, souvislosti a na co se zkoušející ptají. Na konci shrnutí a kvíz.</p>
   ${player}
   ${AU.err?`<p class="small" style="color:var(--crit)">${esc(AU.err)}</p>`:""}
@@ -3242,7 +3242,7 @@ function renderAudio(){
   <div class="group"><div class="pad"><div class="chips">${okrs.map(o=>`<button class="tag" data-act="au-sel" data-o="${o}" aria-pressed="${AU.sel.includes(o)}" title="${esc(plain(okName(o)))}">${o<1000?o:esc(plain(OKR[o]||"Podklady")).slice(0,22)}</button>`).join("")||"<span class=\"small muted\">V tomto předmětu zatím nejsou karty.</span>"}</div>
   ${AU.sel.length?`<div class="small" style="margin-top:12px">${sec}</div><div class="small muted" style="margin-top:6px">Vybráno ${AU.sel.length} z ${AU_MAX}, epizoda asi ${Math.round(auEst()/AU.rate)} min · <button class="btn ghost" style="padding:0;min-height:0;font-size:13px" data-act="au-clear">Zrušit výběr</button></div>`:`<div class="small muted" style="margin-top:10px">Vyber až ${AU_MAX} okruhů.</div>`}</div></div>
   <div style="margin-top:12px"><button class="btn primary block" data-act="au-gen" ${can?"":"disabled"}>${AU.busy?"Připravuji epizodu…":"Vytvořit epizodu"}</button>${AU.busy?`<div style="text-align:center;margin-top:6px"><button class="btn ghost" data-act="au-cancel">Zrušit</button></div>`:""}</div>
-  ${!SAMPLE?`<p class="small muted">Tvorba epizod funguje jen s nastaveným AI klíčem (Nastavení).</p>`:""}
+  ${!SAMPLE?`<p class="small muted">Tvorba epizod funguje jen při otevření ve Claude.</p>`:""}
   ${AU.busy?`<p class="small muted" style="text-align:center">${esc(AU.prog)}</p>`:""}
   ${has?`<details class="card" id="au-tr" style="min-height:0;margin-top:22px" ${AU.trOpen?"open":""}><summary>Přepis epizody</summary><div class="tr2">${AU.segs.map(g=>`<div class="eyebrow" style="margin:14px 0 8px">${esc(g.title)}</div>${g.lines&&g.lines.length?g.lines.map(l=>`<p><span class="who ${l.w==="B"?"b":""}">${AU_ROLE[l.w]}:</span> ${esc(l.t)}</p>`).join(""):esc(g.text).split(/\n\n/).map(x=>`<p>${x}</p>`).join("")}`).join("")}${AU.final?`<div class="eyebrow" style="margin:14px 0 8px">Shrnutí</div><p>${esc(AU.final.shrnuti)}</p>`:""}${AU.quiz.length?`<div class="eyebrow" style="margin:14px 0 8px">Kvíz</div>${AU.quiz.map((q,k)=>`<p><b>${k+1}. ${esc(q.q)}</b><br>${esc(q.a)}</p>`).join("")}`:""}</div></details>
   <p class="small muted" style="margin-top:8px">Epizodu napsala AI z tvých karet. Příběhy z praxe jsou ilustrační, dávky a kritéria si ověř na kartách.</p>`:""}`;
@@ -3437,7 +3437,7 @@ function renderPlanDetail(ex){
   ${p.cardBudget.length?`<h3>Karty z podkladů</h3><div class="group">${p.cardBudget.slice(0,40).map(b=>{const have=(f.okruhyVAplikaci.find(s=>s.o===b.o)||{}).cards||0;return `<div class="cell"><div class="grow"><div class="t">${esc(plain(okName(b.o)||String(b.o)))}</div><div class="small muted">cíl ${b.cards} karet · v aplikaci ${have}${have<b.cards?" · chybí "+(b.cards-have):""}${b.note?" · "+esc(b.note):""}</div></div></div>`;}).join("")}</div><div style="margin-top:8px"><button class="btn" data-act="up-open-pl">Vytvořit karty z textu</button></div>`:""}
   ${(S.sources||[]).filter(x=>x.subj===ex.subj&&x.text.length>33000).length?`<h3>Nezpracované části skript</h3><div class="group">${(S.sources||[]).filter(x=>x.subj===ex.subj&&x.text.length>33000).map(x=>`<button class="cell" data-act="pl-src" data-id="${esc(x.id)}"><div class="grow"><div class="t">${esc(x.title)}</div><div class="small muted">Zbývá asi ${Math.round((x.text.length-33000)/1000)} tis. znaků. Vytvořit karty ze zbytku.</div></div></button>`).join("")}</div>`:""}
   ${p.risks.length?`<h3>Rizika</h3><div class="group pad">${p.risks.map(x=>`<div class="small" style="margin:4px 0">• ${esc(x)}</div>`).join("")}</div>`:""}`
-  :`<div style="margin-top:12px"><button class="btn primary" data-act="pl-init" ${SAMPLE&&!PL.busy?"":"disabled"}>${PL.busy?"Plánuji…":"Navrhnout plán"}</button></div>${!SAMPLE?`<p class="small muted">Plánování s AI funguje jen s nastaveným AI klíčem (Nastavení).</p>`:""}`}
+  :`<div style="margin-top:12px"><button class="btn primary" data-act="pl-init" ${SAMPLE&&!PL.busy?"":"disabled"}>${PL.busy?"Plánuji…":"Navrhnout plán"}</button></div>${!SAMPLE?`<p class="small muted">Plánování s AI funguje jen při otevření ve Claude.</p>`:""}`}
   <h3>Rozhovor s plánovačem</h3><div class="card" style="min-height:0">${(ex.chat||[]).length?(ex.chat||[]).slice(-12).map(m=>`<p style="margin:6px 0;${m.r==="u"?"text-align:right;color:var(--muted)":""}"><b>${m.r==="u"?"Ty":"Plánovač"}:</b> ${esc(m.t)}</p>`).join(""):`<p class="small muted">Napiš, kolik máš času, které okruhy jsou nejdůležitější, co ti jde hůř nebo co se změnilo. Plán se podle toho upraví.</p>`}
   <div class="row" style="margin-top:8px;flex-wrap:nowrap"><textarea id="pl-msg" rows="2" style="flex:1;min-width:0" placeholder="Např. Ve čtvrtek mám jen 30 minut a okruh 18 mi nejde."></textarea><button class="btn primary" data-act="pl-send" ${SAMPLE&&!PL.busy?"":"disabled"}>${PL.busy?"…":"Poslat"}</button></div>
   ${PL.err?`<p class="small" style="color:var(--crit)">${esc(PL.err)}</p>`:""}</div>
@@ -3476,7 +3476,7 @@ function renderUpload(){
   <p class="small muted" style="margin:8px 2px">PDF zatím nečtu. Zkopíruj z něj text a vlož ho níže.</p>
   <textarea class="ta" id="up-x" placeholder="Sem vlož text poznámek (zpracuje se prvních asi 30 000 znaků)">${esc(u.text)}</textarea>
   <div class="row" style="margin-top:12px"><button class="btn primary" data-act="up-gen" ${SAMPLE&&!u.busy&&u.text.trim().length>=200?"":"disabled"}>${u.busy?"Vytvářím…":"Vytvořit karty"}</button></div>
-  ${!SAMPLE?`<p class="small muted">Tvorba karet funguje jen s nastaveným AI klíčem (Nastavení).</p>`:u.text.trim().length<200?`<p class="small muted" id="up-h">Vlož alespoň asi 200 znaků.</p>`:`<p class="small muted" id="up-h" hidden>Vlož alespoň asi 200 znaků.</p>`}
+  ${!SAMPLE?`<p class="small muted">Tvorba karet funguje jen při otevření ve Claude.</p>`:u.text.trim().length<200?`<p class="small muted" id="up-h">Vlož alespoň asi 200 znaků.</p>`:`<p class="small muted" id="up-h" hidden>Vlož alespoň asi 200 znaků.</p>`}
   ${u.msg?`<p class="small ${u.msg.startsWith("Chyba")?"":"muted"}" style="${u.msg.startsWith("Chyba")?"color:var(--crit)":""}">${esc(u.msg)}</p>`:""}
   ${u.cards?`<h3>Náhled (${u.cards.filter(c=>c.on).length} z ${u.cards.length})</h3><div class="group">${u.cards.map((c,i)=>`<label class="cell" style="align-items:flex-start;cursor:pointer"><input type="checkbox" data-act="up-tog" data-i="${i}" ${c.on?"checked":""} style="margin-top:4px"><div class="grow"><div class="t">${esc(c.q)}</div><div class="small muted" style="margin-top:3px">${esc(c.a)}</div></div></label>`).join("")}</div>
   <div class="row" style="margin-top:12px"><button class="btn primary" data-act="up-add" ${u.cards.some(c=>c.on)?"":"disabled"}>Přidat vybrané karty</button></div>`:""}`;
@@ -3630,7 +3630,7 @@ function genPanel(kind){
   return `<h3>${lab[0]}</h3><div class="group">${subs.length>1?`<label class="f"><span class="t">Předmět</span><select id="gn-s">${subs.map(s=>`<option value="${esc(s.id)}" ${s.id===sid?"selected":""}>${esc(s.name)}</option>`).join("")}</select></label>`:""}
   <label class="f"><span class="t">Okruh</span><select id="gn-o">${os.map(o=>`<option value="${o}" ${String(o)===GEN.o?"selected":""}>${esc(plain(okName(o)))}${have(o)?" ("+have(o)+")":""}</option>`).join("")}</select></label>
   <div class="cell" style="justify-content:space-between"><span class="small muted">${lab[1]}</span><button class="btn primary" data-act="gen" data-k="${kind}" ${SAMPLE&&!GEN.busy&&GEN.o!==""?"":"disabled"}>${GEN.busy.startsWith(kind)?"Tvořím…":"Vytvořit"}</button></div></div>
-  ${GEN.err?`<p class="small" style="color:var(--crit)">${esc(GEN.err)}</p>`:""}${!SAMPLE?`<p class="small muted">Tvorba funguje jen s nastaveným AI klíčem (Nastavení).</p>`:""}`;
+  ${GEN.err?`<p class="small" style="color:var(--crit)">${esc(GEN.err)}</p>`:""}${!SAMPLE?`<p class="small muted">Tvorba funguje jen při otevření ve Claude.</p>`:""}`;
 }
 function bindGen(){const s=$("#gn-s");if(s)s.onchange=e=>{GEN.sid=e.target.value;GEN.o="";render();};const o=$("#gn-o");if(o)o.onchange=e=>{GEN.o=e.target.value;};}
 A.gen=d=>{const o=+GEN.o;if(isNaN(o))return;if(d.k==="mcq")genMcq(GEN.sid,o);else if(d.k==="case")genCase(GEN.sid,o);else genAlgo(GEN.sid,o);};
@@ -3648,7 +3648,7 @@ function renderSimSetup(){
   ${subs.length>1?`<label class="f"><span class="t">Předmět</span><select id="sim-s">${subs.map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join("")}</select></label>`:""}
   <label class="f"><span class="t">Příprava</span><div class="seg"><button data-act="sim-prep" data-v="0" aria-pressed="${!(S.simPrep)}">Bez</button><button data-act="sim-prep" data-v="10" aria-pressed="${S.simPrep===10}">10 min</button><button data-act="sim-prep" data-v="20" aria-pressed="${S.simPrep===20}">20 min</button></div></label></div>
   <div style="margin-top:12px"><button class="btn primary block" data-act="sim-start" ${subs.length?"":"disabled"}>Losovat otázky</button></div>
-  ${!SAMPLE?`<p class="small muted">AI zkoušející funguje jen s nastaveným AI klíčem (Nastavení). Bez něj si odpovědi porovnáš s kartami a ohodnotíš sám.</p>`:""}
+  ${!SAMPLE?`<p class="small muted">AI zkoušející funguje jen při otevření ve Claude. Bez něj si odpovědi porovnáš s kartami a ohodnotíš sám.</p>`:""}
   ${last.length?`<div class="group" style="margin-top:12px">${last.map(x=>`<div class="kv"><span>${new Date(x.t).toLocaleDateString("cs-CZ",{day:"numeric",month:"numeric"})} · ${x.os.join(", ")}</span><b>${GRADE_T[x.g]||""}</b></div>`).join("")}</div>`:""}`;
 }
 function simTicket(o,i){return `<div class="ticket"><span class="tn">${i+1}</span><div><div class="t">${esc(plain(okName(o)))}</div></div></div>`;}
@@ -3777,7 +3777,7 @@ A.zoom=d=>{const ov=document.createElement("div");ov.className="ov zoom";ov.inne
 {const _an=allNotes;allNotes=function(){const a=_an();const m={};for(const x of (S.custom||[]))if(x.img)m[x.id]=x.img;if(Object.keys(m).length)for(const n of a)if(m[n.id])n.img=m[n.id];return a;};}
 {const _rc=renderCard;renderCard=function(){_rc();if(!cur||!cur.note.img)return;const q=V.querySelector(".card.sw .q");if(q)q.insertAdjacentHTML("afterend",imgHtml(cur.note));};}
 {const _da=drawAdd;drawAdd=function(keep){const img=ADD.img;_da(keep);const fl=$("#ad-a")&&$("#ad-a").closest(".fld");if(!fl)return;
-  fl.insertAdjacentHTML("afterend",`<div class="fld imgfld"><span>Obrázek (EKG, RTG, histologie…)</span>${img?`<div class="imgprev"><img src="${esc(img)}" alt=""><button class="btn danger" data-act="add-img-rm">Odebrat</button></div>`:ASSETS?`<label class="btn" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer"><input type="file" id="ad-img" accept="image/*" hidden>${ADD.up?"Nahrávám…":"Vybrat nebo vyfotit"}</label>`:`<div class="small muted">Nahrávání obrázků funguje s nastaveným AI klíčem (Nastavení).</div>`}</div>`);
+  fl.insertAdjacentHTML("afterend",`<div class="fld imgfld"><span>Obrázek (EKG, RTG, histologie…)</span>${img?`<div class="imgprev"><img src="${esc(img)}" alt=""><button class="btn danger" data-act="add-img-rm">Odebrat</button></div>`:ASSETS?`<label class="btn" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer"><input type="file" id="ad-img" accept="image/*" hidden>${ADD.up?"Nahrávám…":"Vybrat nebo vyfotit"}</label>`:`<div class="small muted">Nahrávání obrázků funguje při otevření ve Claude.</div>`}</div>`);
   const f=$("#ad-img");if(f)f.onchange=async e=>{const file=e.target.files&&e.target.files[0];if(!file)return;ADD.up=true;drawAdd(true);try{const blob=await shrinkImg(file,1400);const r=await ASSETS.upload(blob);ADD.img=r.url||("/_blob/"+r.id);}catch(err){toast("Obrázek se nepodařilo nahrát.");}ADD.up=false;drawAdd(true);};};}
 async function shrinkImg(file,max){try{const bmp=await createImageBitmap(file);const k=Math.min(1,max/Math.max(bmp.width,bmp.height));if(k>=1&&file.size<1.5e6)return file;const c=document.createElement("canvas");c.width=Math.round(bmp.width*k);c.height=Math.round(bmp.height*k);c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(r,"image/jpeg",.86));}catch(e){return file;}}
 A["add-img-rm"]=()=>{ADD.img=null;drawAdd(true);};
@@ -3823,7 +3823,7 @@ const EKG_CAT={
 const EKG_GRP=[["norm","afib","aflt","sbrad","stach","svt","pace","pvc","bigu"],["avb1","avb2","avb3","lbbb","rbbb","lafb","wpw"],["istemi","astemi","iold","aold","isc"],["lvh","rvh","lqt","dig"]];
 const EKG_ST={"Stadium I":"akutní","Stadium I-II":"akutní až subakutní","Stadium II":"subakutní","Stadium II-III":"subakutní až chronické","Stadium III":"chronické"};
 let EKGQ=null,EKG_LOADING=false;
-function ekgLoad(){if(window.EKG||EKG_LOADING)return;EKG_LOADING=true;const s=document.createElement("script");s.src="ekg.js?v=202612022238";s.onload=()=>{EKG_LOADING=false;if(tab==="cases")render();};s.onerror=()=>{EKG_LOADING=false;toast("EKG se nepodařilo načíst.");};document.head.appendChild(s);}
+function ekgLoad(){if(window.EKG||EKG_LOADING)return;EKG_LOADING=true;const s=document.createElement("script");s.src="ekg.js";s.onload=()=>{EKG_LOADING=false;if(tab==="cases")render();};s.onerror=()=>{EKG_LOADING=false;toast("EKG se nepodařilo načíst.");};document.head.appendChild(s);}
 function ekgDecode(e){if(e._t)return e._t;const bin=atob(e.d),n=bin.length,out=[];let i=0;
   const lens=[...Array(12).fill(625),2500];for(const L of lens){const a=new Float32Array(L);let v=0;for(let k=0;k<L;k++){let b=bin.charCodeAt(i++);if(b===0x80){let lo=bin.charCodeAt(i++),hi=bin.charCodeAt(i++);v=(hi<<8|lo);if(v>32767)v-=65536;}else{if(b>127)b-=256;v+=b;}a[k]=v/100;}out.push(a);}
   e._t=out;return out;}
@@ -3887,12 +3887,20 @@ Object.assign(A,{
 /* ===== v15: Knihovna po ročnících, hub předmětu, Moje studium, Moje karty (balíky) ===== */
 const LIB={
  med:{school:"LF UP Olomouc, Všeobecné lékařství",years:{
-  1:["Normální anatomie","Biologie","Lékařská chemie","Lékařská biofyzika","Latina a lékařská terminologie","První pomoc"],
-  2:["Fyziologie","Biochemie","Histologie a embryologie","Lékařská psychologie"],
-  3:["Patologie","Patologická fyziologie","Mikrobiologie","Klinická propedeutika","Lékařská imunologie","Sociální lékařství a lékařská etika","Epidemiologická metodologie a EBM","Základy zubního lékařství"],
-  4:["Farmakologie","Neurologie","Psychiatrie","Dermatovenerologie","Infekční nemoci","Lékařská genetika","Klinická imunologie a alergologie","Soudní lékařství","Pracovní lékařství","Klinická rehabilitace","Tělovýchovné lékařství","Základy digitální medicíny"],
-  5:["Pediatrie","Anesteziologie a intenzivní medicína","Urgentní medicína","Klinická onkologie","Radiologie a nukleární medicína","Neurochirurgie","Ortopedie","Urologie","Oftalmologie","ORL","Epidemiologie, organizace a financování zdravotnictví","Medicínské právo"],
-  6:[["Vnitřní lékařství","interna","Státnice"],"Chirurgie","Gynekologie a porodnictví","Akutní stavy v medicíně","Všeobecné praktické lékařství"]}},
+  1:["Normální anatomie",["Biologie",null,"Zkouška",{p:"B",t:"test na počítači",i:"Genová exprese, nádory, proliferace a diferenciace, imunita, mutageneze, kmenové buňky, genetika."}],["Lékařská chemie",null,"Zkouška",{p:"C",t:"písemný test",i:"Roztoky, pufry, osmolarita, termodynamika, stereochemie, cholesterol, glykace, vzorce."}],["Lékařská biofyzika",null,"Zkouška",{p:"C",t:"zkouška",i:"Biostatistika (testy, χ², SE, diagnostické ukazatele) a základy biofyziky."}],["Latina a lékařská terminologie",null,"Zkouška",{p:"C",t:"písemný test",i:"Skloňování (I.–V. dekl., řecká), adjektiva, komparace, anatomické směry, recept; učebnice do 10. kapitoly."}],["První pomoc",null,"Zkouška",{p:"C",t:"zkouška",i:"40 okruhů: ABC, KPR, rány, zlomeniny, popáleniny, otravy, šok, krvácení, transport."}]],
+  2:["Fyziologie","Biochemie","Histologie a embryologie","Lékařská psychologie",["ZVZ – zdravotnické výkony",null,"Zkouška",{p:"B",t:"zkouška",i:"Injekce, infuze, transfuze, odběry, katetrizace, sondy, diety, pojmy."}]],
+  3:["Patologie","Patologická fyziologie","Mikrobiologie",["Klinická propedeutika",null,"Zkouška",{p:"B",t:"zkouška",i:"Anamnéza, fyzikální vyšetření podle systémů, základní pomocné metody."}],["Lékařská imunologie",null,"Zápočet/zkouška",{p:"B",t:"zkouška",i:"32 okruhů základní imunologie (buňky, protilátky, komplement, MHC, T a B lymfocyty)."}],"Sociální lékařství a lékařská etika",["Epidemiologická metodologie a EBM",null,"Zkouška",{p:"C",t:"zkouška",i:"Ukazatele, typy studií, bias a confounding, diagnostické testy, screening, infekční epidemiologie."}],"Základy zubního lékařství"],
+  4:[["Farmakologie",null,"Zkouška",{p:"A",t:"zkouška",i:"106 otázek ze skript, karty s ověřením aktuálních postupů."}],"Radiologie a nukleární medicína","Neurologie","Psychiatrie",["Dermatovenerologie",null,"Zkouška",{p:"B",t:"zkouška",i:"68 okruhů ze skript včetně propedeutiky a venerologie; karty s aktualizovanými postupy."}],["Infekční nemoci",null,"Zkouška",{p:"B",t:"zkouška",i:"34 okruhů ze skript, každý s podotázkami; karty s aktualizovanými postupy."}],"Lékařská genetika",["Lékařská genetika",null,"Zkouška",{p:"C",t:"zkouška",i:"32 okruhů: typy dědičnosti, chromozomální aberace, prenatální diagnostika, genetika nádorů, DNA diagnostika."}],["Pracovní lékařství",null,"Zkouška",{p:"C",t:"zkouška",i:"Nemoci z povolání: pneumokoniózy, alergie, intoxikace, fyzikální faktory, toxikologie."}],["Chirurgie",null,"Zkouška",{p:"B",t:"zkouška",i:"Základy chirurgie, popáleniny, kýly, NPB, GIT, štítná žláza, cévy, trauma, dětská chirurgie."}],["Soudní lékařství",null,"Zkouška",{p:"C",t:"zkouška",i:"Poranění, dušení, alkohol, toxikologie, stopy a medicínské právo; podle testových otázek a skript."}],["Klinická rehabilitace",null,"Zkouška",{p:"C",t:"zkouška",i:"30 okruhů: rehabilitace, vyšetření stoje a chůze, přístrojová diagnostika, neurorehabilitace, fyzikální terapie."}],["Tělovýchovné lékařství",null,"Zkouška",{p:"C",t:"zkouška",i:"20 okruhů ze skript: zátěžová fyziologie, spiroergometrie, sportovní srdce, doping; karty s aktualizovanými doporučeními."}],["Klinická imunologie a alergologie",null,"Zkouška",{p:"B",t:"zkouška",i:"Diagnostika (B) a klinika (C): alergie, imunodeficity, léčba, očkování; aktualizované postupy."}],"Soudní lékařství","Pracovní lékařství","Klinická rehabilitace","Tělovýchovné lékařství","Základy digitální medicíny"],
+  5:[["Pediatrie",null,"Státnice",{p:"A",t:"3–4 týdny",i:"Ústní státnice, 2–3 otázky, termín si volíš sám. Stačí vypracované otázky, část témat z knihy."}],
+     ["Trojboj: epidemiologie, sociální lékařství, právo",null,"Státnice",{p:"A",t:"2–4 týdny",i:"2 otázky z epidemiologie, 1 ze sociálního lékařství, 1 z práva. Termín přidělen podle abecedy. U práva základ jsou pitvy."}],
+     ["Vnitřní lékařství","interna","Zkouška",{p:"A",t:"velká zkouška",i:"3 otázky + 2 RTG + 1 EKG. Po pořádku: etiologie, anamnéza, fyzikální vyšetření, komplikace, léčba."}],
+     ["ORL",null,"Zkouška",{p:"B",t:"3–4 dny",i:"Častá témata: Carhartův zub, Schwartzovo znamení, indikace paracentézy, paréza VII."}],
+     ["Oftalmologie",null,"Zkouška",{p:"B",t:"3–4 dny",i:"3 otázky, 10 minut příprava, chtějí hlavně základy."}],
+     ["Klinická onkologie",null,"Zkouška",{p:"B",t:"až 4 dny",i:"Nejtěžší ze středních předmětů. Stačí vypracované otázky, umět cílenou léčbu."}],
+     ["Ortopedie",null,"Zkouška",{p:"B",t:"3–4 dny",i:"2 otázky, stačí vypracované otázky podle knihy."}],
+     ["Urologie",null,"Zkouška + kazuistika",{p:"B",t:"až 4 dny",i:"Náročností podobná onkologii. 1 otázka a 1 case report, oboje vypracované."}],
+     ["Neurochirurgie",null,"Zápočet",{p:"B",t:"2–3 dny",i:"1 otázka, stačí vypracované otázky."}]],
+  6:[["Vnitřní lékařství","interna","Státnice",{p:"A",t:"státnice",i:"Kompletní interna: 118 okruhů skript + okruhy 6032–6114 z oficiálního seznamu 2026/27, které skripta nepokrývají."}],"Chirurgie","Gynekologie a porodnictví","Akutní stavy v medicíně","Všeobecné praktické lékařství"]}},
  vet:{school:"FVL VETUNI Brno, Veterinární lékařství",years:{
   1:[["Anatomie","vet-anatomie"],["Histologie a embryologie","vet-histo"],["Biologie a genetika","vet-bio"],["Biofyzika","vet-biof"],"Chemie","Biostatistika","Lékařská terminologie","Zoologie","Botanika","Zemědělská produkce","Chov zájmových zvířat"],
   2:["Fyziologie","Biochemie","Mikrobiologie","Výživa zvířat","Ochrana zvířat, welfare a etologie","Základy veterinární péče","Ekologie","Zootechnika"],
@@ -3902,8 +3910,9 @@ const LIB={
   6:[["Choroby psů a koček",null,"Státnice"],["Choroby přežvýkavců a prasat",null,"Státnice"],["Infekční choroby zvířat a legislativa",null,"Státnice"],["Hygiena potravin",null,"Státnice"]]}}
 };
 const slug=t=>fold(t).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-function libItems(tr,y){return (LIB[tr].years[y]||[]).map(x=>{const a=Array.isArray(x)?x:[x];const id=a[1]||("lib-"+tr+"-"+y+"-"+slug(a[0]));return {name:a[0],id,tag:a[2]||"",year:y,track:tr};});}
-function libFind(id){for(const tr in LIB)for(const y in LIB[tr].years)for(const it of libItems(tr,+y))if(it.id===id)return it;return null;}
+const PRIO={A:["Hlavní","var(--crit)"],B:["Střední","var(--rl)"],C:["Nenáročné","var(--muted)"]};
+function libItems(tr,y){return (LIB[tr].years[y]||[]).map(x=>{const a=Array.isArray(x)?x:[x];const id=a[1]||("lib-"+tr+"-"+y+"-"+slug(a[0]));return {name:a[0],id,tag:a[2]||"",meta:a[3]||null,year:y,track:tr};}).sort((a,b)=>((a.meta&&a.meta.p)||"D").localeCompare((b.meta&&b.meta.p)||"D"));}
+function libFind(id){if(LIBY){const h=libItems(curTrack(),LIBY).find(i=>i.id===id);if(h)return h;}for(const tr in LIB)for(const y in LIB[tr].years)for(const it of libItems(tr,+y))if(it.id===id)return it;return null;}
 let CNT=null,CNTn=-1;
 function subjCounts(){if(CNT&&CNTn===CARDS.length)return CNT;CNT={};for(const c of CARDS){CNT[c.subj]=(CNT[c.subj]||0)+1;}CNTn=CARDS.length;return CNT;}
 const fmtN=n=>n.toLocaleString("cs-CZ");
@@ -3923,7 +3932,7 @@ function renderLib(){
     const items=libItems(tr,LIBY);
     V.innerHTML=`<button class="back" data-act="lib-y" data-y="">‹ Knihovna</button><h1>${LIBY}. ročník</h1><p class="sub">${esc(L.school)}</p>
     <div class="group">${items.map(it=>{const s=subjOf(it.id),n=cnt[it.id]||0,mine=s&&S.mine[it.id];
-      return `<button class="cell" data-act="lib-s" data-id="${esc(it.id)}"><div class="lico ${n?"has":""}">${esc(it.name[0])}</div><div class="grow"><div class="t">${esc(it.name)}${it.tag?` <span class="chip">${esc(it.tag)}</span>`:""}</div><div class="small muted">${n?fmtN(n)+" "+pl(n,"karta","karty","karet"):"Připravujeme"}${mine?" · ve studiu":""}</div></div><span class="chev">›</span></button>`;}).join("")}</div>
+      return `<button class="cell" data-act="lib-s" data-id="${esc(it.id)}"><div class="lico ${n?"has":""}">${esc(it.name[0])}</div><div class="grow"><div class="t">${esc(it.name)}${it.tag?` <span class="chip">${esc(it.tag)}</span>`:""}</div><div class="small muted">${it.meta?`<span style="color:${PRIO[it.meta.p][1]};font-weight:600">● ${PRIO[it.meta.p][0]}</span> · ${esc(it.meta.t)} · `:""}${n?fmtN(n)+" "+pl(n,"karta","karty","karet"):"Připravujeme"}${mine?" · ve studiu":""}</div></div><span class="chev">›</span></button>`;}).join("")}</div>
     <p class="small muted" style="margin:10px 4px 0">Předměty podle studijního plánu. Obsah přibývá postupně ze skript, u předmětů bez obsahu si můžeš zatím vytvářet vlastní karty.</p>`;
     return;
   }
@@ -3938,6 +3947,7 @@ function renderHub(){
   const row=(act,t,sub,extra)=>`<button class="cell" data-act="${act}" ${extra||""}><div class="grow"><div class="t">${t}</div>${sub?`<div class="small muted">${sub}</div>`:""}</div><span class="chev">›</span></button>`;
   V.innerHTML=`<button class="back" data-act="lib-s" data-id="">‹ ${it.year}. ročník</button><h1>${esc(it.name)}</h1>
   <p class="sub">${it.year}. ročník · ${esc(LIB[it.track].school.split(",")[0])}${it.tag?" · "+esc(it.tag):""}</p>
+  ${it.meta?`<div class="group" style="margin-bottom:12px"><div class="kv"><span>Náročnost</span><b style="color:${PRIO[it.meta.p][1]}">${PRIO[it.meta.p][0]}</b></div><div class="kv"><span>Na učení</span><b>${esc(it.meta.t)}</b></div><div class="pad small" style="padding-top:4px">${esc(it.meta.i)}</div></div>`:""}
   ${n?`<div class="group"><div class="hubstats"><div><b>${fmtN(n)}</b><span>karet</span></div><div><b>${okrs.size}</b><span>${pl(okrs.size,"okruh","okruhy","okruhů")}</span></div>${nm?`<div><b>${nm}</b><span>otázek</span></div>`:""}${nc?`<div><b>${nc}</b><span>kazuistik</span></div>`:""}</div></div>
    <div class="row" style="margin-top:12px;flex-wrap:nowrap">${mine?`<button class="btn primary block" style="flex:1" data-act="hub-study">Studovat</button>`:`<button class="btn primary block" style="flex:1" data-act="hub-add">Přidat do studia</button>`}<button class="btn block" style="flex:1" data-act="hub-try">Vyzkoušet</button></div>
    ${mine?`<p class="small muted" style="margin:8px 4px 0;text-align:center">Předmět je ve tvém studiu a opakuje se na obrazovce Dnes.</p>`:`<p class="small muted" style="margin:8px 4px 0;text-align:center">Vyzkoušet = prohlížení karet bez zásahu do tvého plánu opakování.</p>`}
@@ -3984,11 +3994,11 @@ Object.assign(A,{
 {const _render15=render;render=function(){if(tab==="lib"){drawTabs();return renderLib();}return _render15();};}
 
 /* ================= START ================= */
-S=loadS();S.off=S.off||{};S.mcq=S.mcq||{};S.cases=S.cases||{};S.weak=S.weak||{};S.fav=S.fav||{};S.custom=S.custom||[];S.secN=S.secN||0;if(window.VET&&!window.VET_MERGED){CARDS_DATA.push(...window.VET);window.VET_MERGED=1;}buildCards();buildOkr();
+S=loadS();S.off=S.off||{};S.mcq=S.mcq||{};S.cases=S.cases||{};S.weak=S.weak||{};S.fav=S.fav||{};S.custom=S.custom||[];S.secN=S.secN||0;S.subjects=(S.subjects||[]).filter(x=>x.id!=="lib-med-6-vnitrni-lekarstvi");(window.LIBSUBJ||[]).forEach(d=>{if(!S.subjects.some(x=>x.id===d.id))S.subjects.push({id:d.id,name:d.name,preset:"p2",track:d.track,year:d.year,builtin:true});});if(window.VET&&!window.VET_MERGED){CARDS_DATA.push(...window.VET);window.VET_MERGED=1;}buildCards();buildOkr();
 if(!S.subjects||!S.presets)S=Object.assign(newState(),S);
 if(!S.fsrsV){for(const k in S.presets){S.presets[k].algo="fsrs";S.presets[k].ret=S.presets[k].ret||90;}S.fsrsV=1;S.rev=S.rev||[];save();}
 ensureVet();mergeGen();sub="interna";applyTheme();render();initCaps();
 </script>
-<script src="pwa.js?v=202612022238"></script>
+<script src="pwa.js?v=202612032230"></script>
 </body>
 </html>

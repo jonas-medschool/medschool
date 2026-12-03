@@ -1,0 +1,132 @@
+(function(){
+/* Biologie (ročník 1) – ověřeno 12/2026. */
+var S="lib-med-1-biologie";window.LIBSUBJ=window.LIBSUBJ||[];window.LIBSUBJ.push({id:S,name:"Biologie",track:"med",year:1});var P="Biologie – ";
+window.libAdd(S,32001,P+"Buňka, DNA, RNA, replikace",[
+["**Prokaryotní** × **eukaryotní** buňka.","**Prokaryota nemají jádro ohraničené membránou ani membránové organely, chromozom je kruhový; eukaryota mají jádro a organely.**"],
+["**Ribozomy** prokaryot a eukaryot.","**Prokaryota 70S (30S + 50S), eukaryota 80S (40S + 60S).**"],
+["**Mitochondrie** – původ.","**Endosymbiotická teorie: bakteriální původ, vlastní kruhová DNA, 70S ribozomy; dědí se po matce.**"],
+["**Struktura** DNA.","**Dvoušroubovice antiparalelních řetězců; páry A–T (2 vodíkové můstky) a G–C (3).**"],
+["**RNA** × **DNA**.","**RNA: ribóza, uracil místo thyminu, obvykle jednovláknová.**"],
+["**Replikace** DNA – princip.","**Semikonzervativní: každá dceřiná dvoušroubovice obsahuje jeden původní a jeden nový řetězec.**"],
+["**Helikáza**.","**Rozplétá dvoušroubovici ve replikační vidličce.**"],
+["**Topoizomeráza**.","**Uvolňuje napětí (supercoiling) před replikační vidličkou přerušením řetězce.**"],
+["**DNA-polymeráza**.","**Syntéza nového řetězce ve směru 5′ → 3′ od primeru; má 3′→5′ exonukleázovou (korekční) aktivitu.**"],
+["**Primáza**.","**Syntetizuje krátký RNA primer, který potřebuje DNA-polymeráza.**"],
+["**Vedoucí** a **zpožďující** řetězec.","**Vedoucí se syntetizuje souvisle, zpožďující po Okazakiho fragmentech, které spojuje ligáza.**"],
+["**Telomery** a **telomeráza**.","**Telomery chrání konce chromozomů; telomeráza prodlužuje telomery, je aktivní v kmenových a nádorových buňkách.**"],
+["**Reparace** DNA – typy.","**Excizní (bazí, nukleotidová), oprava chybného párování (mismatch), rekombinační oprava dvouřetězcových zlomů.**"],
+["**Xeroderma** pigmentosum.","**Porucha nukleotidové excizní reparace (poškození UV), vysoké riziko nádorů kůže.**"]
+]);
+window.libAdd(S,32015,P+"Genová exprese a její regulace",[
+["**Centrální** dogma.","**DNA → (transkripce) RNA → (translace) protein; revertáza umožňuje RNA → DNA.**"],
+["**Transkripce** – enzym.","**RNA-polymeráza II přepisuje geny kódující proteiny na mRNA.**"],
+["**Promotor**.","**Oblast DNA, kam se váže RNA-polymeráza a transkripční faktory (TATA box).**"],
+["**Posttranskripční** úprava mRNA.","**5′ čepička, sestřih (splicing) intronů, 3′ polyadenylace.**"],
+["**Alternativní** sestřih.","**Z jednoho genu vzniká více různých mRNA a bílkovin spojením různých exonů.**"],
+["**Genetický** kód.","**Triplety (kodony); degenerovaný (více kodonů pro jednu aminokyselinu), univerzální, bez překryvu; START = AUG, STOP = UAA, UAG, UGA.**"],
+["**tRNA**.","**Nese aminokyselinu a pomocí antikodonu přiřazuje kodon mRNA; aminoacyl-tRNA-syntetáza.**"],
+["**Translace** – fáze.","**Iniciace, elongace, terminace na ribozomu; peptidyltransferáza tvoří peptidovou vazbu.**"],
+["**Lac** operon (E. coli).","**Indukovatelný operon: laktóza (allolaktóza) inaktivuje represor, transkripce je možná; glukóza snižuje cAMP, a tedy aktivaci.**"],
+["**Regulace** exprese u eukaryot.","**Chromatin (acetylace histonů, methylace DNA), transkripční faktory, enhancery, sestřih, stabilita mRNA, mikroRNA.**"],
+["**Heterochromatin** × **euchromatin**.","**Heterochromatin kondenzovaný a transkripčně neaktivní; euchromatin uvolněný a aktivní.**"],
+["**Epigenetika**.","**Dědičné změny exprese bez změny sekvence DNA: methylace DNA, modifikace histonů, nekódující RNA.**"],
+["**Methylace** DNA.","**Methylace cytosinu v CpG ostrůvcích promotoru obvykle umlčí gen.**"],
+["**Genomový** imprinting.","**Exprese genu závisí na původu alely (mateřská/otcovská); poruchy: Prader-Willi, Angelman.**"],
+["**MikroRNA** a **siRNA**.","**Krátké RNA, které se párují s mRNA a brání translaci nebo ji degradují (RNA interference).**"],
+["**Inaktivace** chromozomu X.","**U žen se jeden X v každé buňce náhodně umlčí (Barrovo tělísko), tvoří mozaiku.**"]
+]);
+window.libAdd(S,32030,P+"Membrány, buněčný cyklus, signalizace",[
+["**Biologická** membrána – model.","**Tekutá mozaika: fosfolipidová dvojvrstva s proteiny a cholesterolem, asymetrická.**"],
+["**Transport** přes membránu.","**Prostá difuze, usnadněná difuze (kanály, přenašeče), aktivní transport (ATP), endocytóza a exocytóza.**"],
+["**Na⁺/K⁺-ATPáza**.","**Vyčerpává 3 Na⁺ ven a vpumpuje 2 K⁺ dovnitř, udržuje klidový potenciál.**"],
+["**Buněčný cyklus** – fáze.","**G1, S (replikace), G2, M (mitóza); G0 klidová fáze.**"],
+["**Kontrolní** body cyklu.","**G1/S (restrikční bod), G2/M, kontrola vřeténka v metafázi.**"],
+["**Cykliny** a **CDK**.","**Cyklin-dependentní kinázy aktivované cykliny řídí průchod cyklem; inhibitory (p21, p27) je brzdí.**"],
+["**p53**.","**Strážce genomu: při poškození DNA zastavuje cyklus (přes p21), spouští reparaci nebo apoptózu; mutován asi v polovině nádorů.**"],
+["**Rb** protein.","**Hypofosforylovaný Rb váže E2F a brání vstupu do S fáze; fosforylace CDK uvolňuje E2F.**"],
+["**Mitóza** – fáze.","**Profáze, prometafáze, metafáze, anafáze, telofáze (a cytokineze).**"],
+["**Meióza**.","**Dvě dělení vedou ke 4 haploidním gametám; crossing-over a nezávislá segregace zvyšují variabilitu.**"],
+["**Nondisjunkce**.","**Chybné rozdělení chromozomů nebo chromatid; vede k aneuploidii (např. trizomie 21).**"],
+["**Signální** dráha.","**Ligand → receptor → přenos signálu (druhý posel, kinázová kaskáda) → odpověď (změna exprese, metabolismu).**"],
+["**G-proteiny** a cAMP.","**Receptor spojený s G-proteinem aktivuje adenylátcyklázu → cAMP → proteinkináza A.**"],
+["**Receptorové** tyrozinkinázy.","**Vazba růstového faktoru → dimerizace a autofosforylace → dráha Ras–MAPK.**"],
+["**Steroidní** hormony – receptor.","**Lipofilní, procházejí membránou, receptor v cytoplazmě nebo jádře působí jako transkripční faktor.**"]
+]);
+window.libAdd(S,32045,P+"Proliferace, diferenciace, apoptóza, kmenové buňky",[
+["**Apoptóza** – charakteristika.","**Programovaná buněčná smrt: smršťování buňky, kondenzace chromatinu, apoptotická tělíska; bez zánětu.**"],
+["**Nekróza** × **apoptóza**.","**Nekróza je nekontrolovaná (otok, prasknutí, zánět); apoptóza je řízená energeticky závislá.**"],
+["**Kaspázy**.","**Cysteinové proteázy, exekuční enzymy apoptózy (kaspáza 3, 8, 9).**"],
+["**Vnitřní** (mitochondriální) dráha apoptózy.","**Poškození DNA → p53 → Bax → únik cytochromu c z mitochondrií → apoptozom → kaspáza 9.**"],
+["**Vnější** (receptorová) dráha apoptózy.","**Vazba FasL nebo TNF na receptor smrti → kaspáza 8.**"],
+["**Bcl-2**.","**Rodina proteinů s pro- i antiapoptotickými členy; Bcl-2 (antiapoptotický) brání uvolnění cytochromu c; jeho nadexprese (translokace t(14;18)) u folikulárního lymfomu.**"],
+["**Diferenciace**.","**Specializace buněk změnou exprese genů, bez změny sekvence DNA.**"],
+["**Kmenová** buňka – vlastnosti.","**Schopnost sebeobnovy a diferenciace.**"],
+["**Totipotentní**, **pluripotentní**, **multipotentní**.","**Totipotentní: celý organismus včetně placenty (zygota); pluripotentní: všechny zárodečné listy (embryonální KB, iPS); multipotentní: omezený počet typů (hematopoetické).**"],
+["**iPS** buňky.","**Indukované pluripotentní kmenové buňky vzniklé přeprogramováním diferencovaných buněk (Yamanaka, faktory Oct4, Sox2, Klf4, c-Myc).**"],
+["**Dospělé** kmenové buňky.","**Multipotentní, v tkáních (kostní dřeň, střevní krypty, kůže); obnova a reparace.**"],
+["**Kmenové** buňky – využití.","**Transplantace kostní dřeně, krvetvorné buňky z pupečníku, regenerativní medicína.**"],
+["**Etické** problémy embryonálních KB.","**Zničení embrya; proto alternativa iPS a dospělé kmenové buňky.**"]
+]);
+window.libAdd(S,32058,P+"Nádorová buňka, onkogeny",[
+["**Protoonkogen** × **onkogen**.","**Protoonkogen normálně podporuje růst; po aktivaci (mutace, amplifikace, translokace) vzniká onkogen; stačí mutace jedné alely (dominantně).**"],
+["**Tumor-supresorový** gen.","**Brzdí růst a chrání genom (p53, Rb, BRCA1/2, APC); k transformaci je třeba ztráta obou alel (dvouúderová hypotéza).**"],
+["**Knudsonova** hypotéza.","**Dva zásahy (mutace obou alel) k vzniku nádoru; při dědičné formě je první zásah vrozený.**"],
+["**Ras**.","**Malý G-protein; aktivační mutace (nejčastěji K-RAS) trvale stimulují proliferaci.**"],
+["**Myc**.","**Transkripční faktor; translokace t(8;14) u Burkittova lymfomu.**"],
+["**Philadelphia** chromozom.","**t(9;22), fúzní gen BCR-ABL s konstitutivní tyrozinkinázovou aktivitou; chronická myeloidní leukémie; imatinib.**"],
+["**HER2**.","**Receptor růstového faktoru, amplifikace u části nádorů prsu; trastuzumab.**"],
+["**APC** a kolorektální karcinom.","**Ztráta APC je časná událost v adenom-karcinomové sekvenci.**"],
+["**BRCA1/2**.","**Geny reparace DNA (homologní rekombinace); mutace zvyšují riziko karcinomu prsu a ovaria.**"],
+["**Znaky** nádorové buňky.","**Nezávislost na růstových signálech, necitlivost k inhibičním signálům, únik apoptóze, neomezená replikace (telomeráza), angiogeneze, invaze a metastázy.**"],
+["**Angiogeneze**.","**Tvorba nových cév v nádoru, hlavně pod vlivem VEGF; cíl terapie (bevacizumab).**"],
+["**Metastazování**.","**Invaze do okolí, intravazace, přežití v oběhu, extravazace a kolonizace vzdáleného orgánu.**"],
+["**Karcinogeny**.","**Chemické (benzpyren), fyzikální (UV, ionizující záření) a biologické (HPV, HBV, EBV, H. pylori).**"],
+["**HPV** a karcinom děložního čípku.","**Onkoproteiny E6 (degraduje p53) a E7 (inaktivuje Rb).**"]
+]);
+window.libAdd(S,32072,P+"Mutageneze, cytogenetika, dědičnost",[
+["**Mutace** – dělení.","**Genové (bodové), chromozomální (strukturní), genomové (změny počtu chromozomů).**"],
+["**Bodová** mutace – typy.","**Záměna (missense, nonsense, tichá), delece nebo inzerce (posun čtecího rámce, frameshift).**"],
+["**Frameshift**.","**Delece či inzerce počtu nukleotidů, který není násobkem tří, mění čtecí rámec a obvykle vede k předčasnému STOP kodonu.**"],
+["**Tranzice** × **transverze**.","**Tranzice: záměna purinu za purin nebo pyrimidinu za pyrimidin; transverze: purin ↔ pyrimidin.**"],
+["**Mutageny**.","**Fyzikální (UV, ionizující), chemické (alkylační látky, analoga bází), biologické (viry).**"],
+["**UV záření** a DNA.","**Tvorba thyminových dimerů; opravuje je nukleotidová excizní reparace.**"],
+["**Strukturní** chromozomové aberace.","**Delece, duplikace, inverze, translokace (reciproká, Robertsonova), izochromozom, kruhový chromozom.**"],
+["**Robertsonova** translokace.","**Fúze dlouhých ramen akrocentrických chromozomů (13, 14, 15, 21, 22); nosič má 45 chromozomů, riziko trizomie 21 u potomků.**"],
+["**Trizomie** 21.","**Downův syndrom; nejčastěji nondisjunkce v matčině meióze, riziko roste s věkem matky.**"],
+["**Turnerův** syndrom.","**45,X; ženy nízkého vzrůstu, dysgeneze gonád.**"],
+["**Klinefelterův** syndrom.","**47,XXY; muži, vysoký vzrůst, malá varlata, neplodnost.**"],
+["**Karyotyp**.","**Soubor chromozomů buňky (46 u člověka, 22 párů autozomů + pohlavní).**"],
+["**FISH**.","**Fluorescenční in situ hybridizace; fluorescenčně značená sonda ukáže určitý úsek DNA na chromozomu.**"],
+["**Mendelovy** zákony.","**1. uniformita F1, 2. štěpení (3 : 1; 1 : 2 : 1), 3. nezávislá kombinace alel.**"],
+["**Autozomálně** dominantní dědičnost.","**Postižený je heterozygot, postihuje oba pohlaví, vertikální přenos (Huntington, Marfan).**"],
+["**Autozomálně** recesivní dědičnost.","**Postižený je homozygot, rodiče jsou přenašeči (riziko 25 %), přeskakuje generace (cystická fibróza, fenylketonurie).**"],
+["**X-vázaná** recesivní dědičnost.","**Postihuje hlavně muže, přenos přes přenašečky, otec nepřenáší na syna (hemofilie A, daltonismus).**"],
+["**Mitochondriální** dědičnost.","**Pouze po matce; heteroplazmie; příklad Leberova optická neuropatie.**"],
+["**Vazba** genů a crossing-over.","**Geny blízko u sebe se dědí společně; frekvence rekombinace odpovídá genetické vzdálenosti (cM).**"],
+["**Neúplná** penetrance a variabilní expresivita.","**Penetrance: podíl nositelů genotypu s fenotypem; expresivita: míra projevu fenotypu.**"],
+["**Dynamické** mutace (expanze tripletů).","**Zmnožení tripletů (CAG u Huntingtona, CGG u fragilního X); anticipace: onemocnění začíná dříve v dalších generacích.**"],
+["**Hardy-Weinbergova** rovnováha.","**p² + 2pq + q² = 1 a p + q = 1; frekvence alel se v ideální populaci nemění.**"]
+]);
+window.libAdd(S,32096,P+"Metabolismus, imunita, viry",[
+["**Vrozená** porucha metabolismu.","**Mutace genu enzymu vede k blokádě dráhy, hromadění substrátu nebo nedostatku produktu (často autozomálně recesivní).**"],
+["**Fenylketonurie**.","**Nedostatek fenylalaninhydroxylázy; hromadění fenylalaninu, mentální retardace; novorozenecký screening a dieta.**"],
+["**Galaktosemie**.","**Porucha metabolismu galaktózy (nejčastěji deficit GALT); katarakta, selhání jater; dieta bez laktózy.**"],
+["**Lysosomální** střádavé nemoci.","**Deficit lysosomálních enzymů; hromadění substrátu (Tay-Sachsova, Gaucherova nemoc).**"],
+["**Genová** kontrola imunity – rozmanitost.","**Rekombinace V(D)J segmentů, somatická hypermutace a změna třídy vytvářejí rozmanitost protilátek a TCR.**"],
+["**V(D)J** rekombinace.","**Enzymy RAG1/2 spojují náhodně segmenty V, D a J genů imunoglobulinů a TCR; vzniká obrovská diverzita receptorů.**"],
+["**MHC** (HLA) molekuly.","**MHC I (všechny jaderné buňky) prezentují endogenní antigeny CD8⁺ T lymfocytům; MHC II (APC) prezentují exogenní antigeny CD4⁺ T lymfocytům.**"],
+["**Vrozená** × **adaptivní** imunita.","**Vrozená: rychlá, nespecifická, bez paměti (fagocyty, NK buňky, komplement); adaptivní: specifická, s pamětí (T a B lymfocyty).**"],
+["**B-lymfocyty** a protilátky.","**Po aktivaci se diferencují v plazmatické buňky a produkují protilátky (IgM, IgG, IgA, IgE, IgD).**"],
+["**Cytotoxické** T-lymfocyty.","**CD8⁺; rozpoznají antigen na MHC I a zabíjejí infikované či nádorové buňky (perforin, granzymy).**"],
+["**Pomocné** T-lymfocyty.","**CD4⁺; rozpoznají antigen na MHC II, produkují cytokiny a aktivují B-lymfocyty i makrofágy.**"],
+["**Imunologická** tolerance.","**Negativní selekce autoreaktivních T-lymfocytů v brzlíku; porucha vede k autoimunitě.**"],
+["**Virus** – stavba.","**Nukleová kyselina (DNA nebo RNA) v kapsidě, někdy obalený lipidovou membránou; množí se jen v hostitelské buňce.**"],
+["**Replikační** cyklus viru.","**Adsorpce, penetrace, odplášťění, replikace a syntéza složek, skládání, uvolnění.**"],
+["**Retroviry** (HIV).","**RNA virus s reverzní transkriptázou, která přepisuje RNA do DNA; DNA se integruje do genomu hostitele.**"],
+["**Lytický** × **lysogenní** cyklus.","**Lytický ničí buňku; lysogenní: genom viru (profág) se integruje a množí se s buňkou.**"],
+["**Prion**.","**Infekční bílkovina bez nukleové kyseliny (PrPSc); Creutzfeldt-Jakobova choroba.**"],
+["**Genové** inženýrství – nástroje.","**Restrikční endonukleázy, ligáza, vektory (plazmidy), PCR, sekvenování, CRISPR/Cas9.**"],
+["**PCR**.","**Cyklická amplifikace úseku DNA: denaturace (~95 °C), nasedání primerů, prodlužování Taq polymerázou.**"],
+["**CRISPR/Cas9**.","**Cas9 nukleáza řízená vodicí RNA štěpí cílovou sekvenci DNA; používá se k editaci genomu.**"]
+]);
+})();
