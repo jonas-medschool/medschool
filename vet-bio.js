@@ -1,1097 +1,820 @@
-/* Biologie a genetika – okruh A 1–10 */
-vetAdd("vet-bio","bio-",3001,"Biologie A1 – Definice a podstata života, hierarchie živých soustav",
-"vývoj názorů|dnešní definice|vlastnosti",[
-["Jak dnešní biologie chápe **život**?","**Zvláštní forma organizovanosti hmoty (látek, energie a informace)** v hierarchických živých soustavách; základní jednotkou je **buňka**."],
-["Co je **mechanicismus** (17. stol.)?","**Descartes: živý organismus = složitý stroj.** Neomechanismus (19. stol.) vysvětluje život chemicko-fyzikálně."],
-["Co tvrdí **vitalismus**?","**Dualismus tělo + duše; existuje „životní síla“ (vis vitalis).** ¶ Opak: neomechanismus."],
-["Co tvrdí **holismus** (Smuts)?","**Celek je více než součet částí** – první náznak chápání hierarchie živých soustav."],
-["Jaké soustavy jsou **organismy** termodynamicky?","**Velmi složité otevřené soustavy** s vysokou hierarchickou uspořádaností, schopné udržovat se, autoreprodukce a vývoje."]
-]);
-vetAdd("vet-bio","bio-",3002,"Biologie A2 – Obecné charakteristiky živých soustav, tok látek, energie, informace",
-"charakteristiky|tok látek|tok energie|tok informace",[
-["Vyjmenuj **obecné charakteristiky živých soustav**.","**Ohraničenost v prostoru a čase, nukleoproteinové složení, vysoká organizovanost (nízká entropie), signalizace, reprodukce, ontogeneze, fylogeneze, otevřenost, autoregulace, metabolismus.**"],
-["Proč jsou živé soustavy **otevřené**?","**Vyměňují s okolím látky, energii a informace** – jinak by se podle 2. termodynamické věty rozpadly. § Udržují stacionární stav, ne rovnováhu."],
-["Jakou energii buňka využívá k práci?","**Volnou (Gibbsovu) energii.** § Část se vždy mění v teplo (2. termodynamická věta), proto je nutný trvalý přísun energie."],
-["Kde je uložena **vnitřní paměť** buňky a co zahrnuje?","**V DNA** – informace o struktuře a funkci buňky, replikaci a expresi genetické informace."],
-["Jak buňka **přijímá informace z okolí**?","**Signálními drahami** – transdukce extracelulárního signálu na intracelulární a převod na efektorové mechanismy."]
-]);
-vetAdd("vet-bio","bio-",3003,"Biologie A3 – Holobiotní systémy, mikrobiom",
-"holobiont|mikrobiom|funkce|čísla",[
-["Co je **holobiotní systém**?","**Makroorganismus + spolužijící mikrobiota + parazitární makroorganismy.**"],
-["Co zahrnuje **mikrobiom**?","**Viry, bakterie, archea, jednobuněčná eukaryota, houby a kvasinky** kolonizující tělo."],
-["Která bakterie dominuje v **pochvě** a proč?","**Laktobacily (Lactobacillus crispatus)** – tvoří kyselinu mléčnou → pH kolem 4,5, brání patogenům."],
-["Jaká flóra převládá v **tlustém střevě**?","**Striktně anaerobní bakterie (Bacteroides, Bifidobacterium, Eubacterium…)**, přes 2000 druhů, 1–2 kg."],
-["Jaké **prospěšné funkce** má střevní mikrobiom?","**Rozklad celulózy, tvorba vitaminů B a K, kolonizační rezistence proti patogenům, stimulace imunity (hlavně do 3 let), 10–20 % energie.**"],
-["Jaká **rizika** přináší porušený mikrobiom (např. po ATB)?","**Autoimunity, obezita, poruchy neurotransmiterů; léčba fekální transplantací.**"],
-["Kolik je v těle člověka **vlastních a bakteriálních buněk**?","**Vlastních cca 3×10^13, bakteriálních cca 10^13 (podobný řád).**"]
-]);
-vetAdd("vet-bio","bio-",3004,"Biologie A4 – Buněčná teorie",
-"historie|teze|chemické složení",[
-["Kdo poprvé pozoroval **buňky** a pojmenoval je?","**Robert Hooke (Micrographia) – korek z komůrek, „cellula“.** Leeuwenhoek pozoroval bakterie, prvoky, spermie."],
-["Co zformulovali **Schleiden a Schwann**?","**Všechny mnohobuněčné organismy (rostliny, živočichové) jsou složeny z buněk.**"],
-["Čí je výrok **„Omnis cellula e cellula“**?","**Rudolf Virchow – buňka vzniká jen z buňky.**"],
-["Jaké tři **minimální jednotky** je buňka?","**Strukturní, funkční a reprodukční jednotka živých soustav.** § Organely samy žít nemohou."],
-["Proč jsou mitochondrie a chloroplasty **semiautonomní**?","**Mají vlastní genetickou informaci, ale bez buňky nepřežijí.**"],
-["Které prvky jsou **makrobiogenní** a jejich zastoupení?","**C, H, O, N, S, P (až 95 % hmotnosti) + K, Na, Cl, Ca, Mg, Fe.** Oligobiogenní (Cu, Mn, Co, Se, I, Zn…) jen asi 0,1 %."],
-["Jaké je **látkové složení** buňky?","**Voda 70 %, proteiny 15 %, NK 7 %, polysacharidy 2 %, fosfolipidy 2 %, ionty a malé molekuly 4 %.**"],
-["Seřaď **vazby** podle síly.","**Kovalentní (376 kJ/mol) > iontová (13 ve vodě) > vodíkové můstky (4) > van der Waals (0,4).**"]
-]);
-vetAdd("vet-bio","bio-",3005,"Biologie A5 – J. E. Purkyně a jeho význam v biologii",
-"život|objevy",[
-["Kdy žil **J. E. Purkyně** a kde působil?","**1787–1869; Praha, 1823–1850 Vratislav (fyziologie), poté Praha.**"],
-["Jaké **objevy** udělal Purkyně v oku a kůži?","**Princip oftalmoskopie (oční pozadí), subjektivní zrakový prostor, kožní lišty → základ daktyloskopie.**"],
-["Co jsou **Purkyňova vlákna** a **Purkyňovy buňky**?","**Vlákna převodního systému srdce; buňky mozečku.**"],
-["Co znamená spis **Histiogeniae plantarum atque animalium** (Purkyně + Valentin)?","**Popis analogie stavby rostlin a živočichů – buňka je základní stavební jednotka (cena Francouzské akademie, 1833).**"],
-["Jaký termín zavedl Purkyně pro obsah buňky?","**Protoplasma.**"],
-["Čím přispěl Purkyně k **farmakologii** a **češtině**?","**Pokusy na vlastním těle (kafr, opium…); prosadil časopis Živa v češtině.**"]
-]);
-vetAdd("vet-bio","bio-",3006,"Biologie A6 – Modelové organismy",
-"prokaryota|eukaryota|drosophila|kultury",[
-["Které jsou **hlavní modelové organismy**?","**E. coli; Saccharomyces cerevisiae; Tetrahymena; Arabidopsis thaliana; Drosophila melanogaster; Caenorhabditis elegans; Mus musculus; člověk.**"],
-["Proč je **Drosophila** modelový organismus?","**Snadný chov, krátká generační doba (~9 dnů), početné potomstvo, malý genom (~116 Mb), karyotyp 2n = 8.**"],
-["Kdo zavedl Drosophila do genetiky?","**T. H. Morgan (od 1909, USA).**"],
-["Co je **in vivo** a **in vitro**?","**In vivo = v živém organismu; in vitro = buňky, tkáně nebo orgány mimo tělo v pufrovaném živném roztoku.**"],
-["Co je **buněčná linie** a příklad?","**Primární kultura, která přežívá roky in vitro (např. HeLa); uniformitu zajišťuje klonování.**"],
-["K čemu se využívají **buněčné a tkáňové kultury**?","**Vývoj a testování léků, vakcín, toxicity, teratogenů, diagnostika; omezují pokusy na zvířatech.**"]
-]);
-vetAdd("vet-bio","bio-",3007,"Biologie A7 – Chemická evoluce, hypotézy o vzniku života",
-"časová osa|Oparin|moderní pohled|požadavky",[
-["Kdy vznikl **vesmír, Země a první mikrofosilie**?","**Vesmír 13,7 mld. let; Země 4,5 mld.; chemická evoluce 4 mld.; první mikrofosilie 3,7 mld. let.**"],
-["Jak se poznají **stopy života** v nejstarších horninách?","**Poměr izotopů C12 : C13 – organismy preferují lehčí C12.**"],
-["Co tvrdí **Oparinova–Haldaneova teorie**?","**První atmosféra byla redukční (H, N, pára, CH4, NH3, bez O2); elektrické výboje vytvořily organické látky → „primordiální polévka“.**"],
-["Kdo to experimentálně potvrdil?","**Urey a Miller 1953 – vznik aminokyselin (hlavně glycin).** Oró syntetizoval purinové báze z HCN a NH3."],
-["Jak moderní výzkum **zpochybňuje Oparina**?","**První atmosféra nebyla redukční (hlavně CO2).**"],
-["Co jsou **hydrotermální průduchy** a jejich typy?","**Černý kuřák: voda 350–400 °C se sulfidy; bílý kuřák: 30–350 °C se sulfáty.** Možné místo vzniku života."],
-["Jak vznikly **membránové váčky**?","**Samoorganizací lipidů (nejdřív jednoduché lipidy, pak fosfolipidy).**"],
-["Jaké **dvě složky** musí mít živý systém?","**Metabolickou (dynamickou) a reprodukční (replikativní – DNA/RNA).**"]
-]);
-vetAdd("vet-bio","bio-",3008,"Biologie A8 – Replikativní ribozymový hypercyklus, eobionti, vývoj metabolismu",
-"svět RNA|etapy|období atmosféry",[
-["Co je **hypotéza světa RNA**?","**RNA předcházela v evoluci DNA i proteinům: RNA je nositel informace i katalyzátor (ribozym).**"],
-["Který **ribozym** byl objeven první?","**RNáza P (endonukleáza P) – sestřih tRNA.**"],
-["Co je **replikativní ribozymový hypercyklus**?","**První živá soustava (replikátor, není buňka) – RNA katalyzuje vlastní replikaci a mutace vedou k akumulaci informace.**"],
-["Co je **probiont**?","**Soustava po integraci proteosyntézy do RNA systému a vzniku DNA genomu.** Základ darwinistické evoluce."],
-["Co jsou **acytota**?","**Samoreplikující se systémy bez buňky: viry, viroidy, plazmidy, transpozony, satelitní DNA, eobionti.**"],
-["Jaká **období atmosféry** se střídala?","**CO2 → metan (metanogenní archea, 3,7 mld.) → O2 (od ~2,5 mld.).** ¶ Dnes 78 % N2, 21 % O2, 0,04 % CO2."],
-["Co předcházelo zvýšení O2 v atmosféře?","**Oxidace Fe2+ na Fe3+ v oceánech (sinice).**"]
-]);
-vetAdd("vet-bio","bio-",3009,"Biologie A9 – Extraterestrický původ života",
-"panspermie|meteority|Drake|vesmír",[
-["Co je **panspermie**?","**Hypotéza, že život (nebo jeho stavební látky) přišel na Zemi z kosmu.**"],
-["Který meteorit obsahuje **přes 14 000 molekul včetně 70 AK**?","**Murchison (1969, Austrálie).** Obsahuje i puriny a pyrimidiny."],
-["Co je **ALH 84001**?","**Marsovský meteorit (4,5 mld. let) nalezený v Antarktidě; struktury podobné bakteriím, sporné.**"],
-["Co vyjadřuje **Drakeova rovnice**?","**Odhad počtu komunikativních civilizací v galaxii – součin parametrů (hvězdy, planety, život, inteligence, životnost).**"],
-["Která tělesa Sluneční soustavy jsou kandidáty na **život**?","**Mars, Europa (Jupiter), Enceladus (Saturn), Titan.** Venuše – spekulace o fosfanu."],
-["Která exoplaneta má **nejvyšší index podobnosti Zemi (ESI)**?","**Proxima b (u Proxima Centauri).**"]
-]);
-vetAdd("vet-bio","bio-",3010,"Biologie A10 – Tři výchozí vývojové linie organismů",
-"domény|LUCA|archea vs bakterie",[
-["Jaké jsou **tři domény života**?","**Bacteria, Archaea, Eukarya.**"],
-["Na čem je **doména** založena?","**Na molekulární evoluci – porovnání sekvence 16S rRNA (prokaryota) a 18S rRNA (eukaryota).**"],
-["Co je **LUCA**?","**Last Universal Common Ancestor – poslední univerzální společný předek; předcházel mu progenot.**"],
-["V čem jsou **archea podobná eukaryím**?","**Replikace, transkripce, translace, složení lipidů, struktura stěny.**"],
-["V čem jsou **archea podobná bakteriím**?","**Prokaryotní buňka, geny v operonech, většina fyziologie.**"],
-["Kolik druhů **bakterií** je klasicky popsáno?","**Cca 14 000 (odhad 10 milionů).**"]
-]);
-/* Biologie a genetika – okruh A 11–19 */
-vetAdd("vet-bio","bio-",3011,"Biologie A11 – Prokaryota: buňka prokaryotická, eubakterie, archea",
-"prokaryotní buňka|eubakterie|Gram|archea",[
-["Jaká je **velikost a genom** prokaryotní buňky?","**1–10 µm; jeden cirkulární chromozom (dsDNA) v nukleoidu bez jaderné membrány, bez introny, geny v operonech.**"],
-["Jaké **ribozomy** mají prokaryota?","**70S.** ¶ Eukaryota 80S."],
-["Co je **pirelulozom**?","**DNA uzavřená v dvojité membráně u Planctomycetes (Pirellula marina) – možný základ jádra eukaryot.**"],
-["Z čeho je **buněčná stěna eubakterií**?","**Z peptidoglykanu (mureinu).** Výjimka: mykoplazmata (bez stěny)."],
-["Která aminokyselina **zahajuje translaci u bakterií**?","**N-formylmetionin.** ¶ Archea a eukaryota: metionin."],
-["Jak se liší **Gram-pozitivní a Gram-negativní** bakterie?","**G+: silná vrstva peptidoglykanu, barví se modrofialově (krystalová violeť + KI). G−: tenká vrstva + vnější membrána s lipopolysacharidy, po odbarvení ethanolem se barví červeně (safranin).**"],
-["Uveď příklady **G+ a G−** bakterií.","**G+: Staphylococcus, Streptococcus, Enterococcus, Bacillus, Listeria, Clostridium; G−: E. coli, Salmonella, Haemophilus, Klebsiella, Proteus, Helicobacter.**"],
-["Jak se dělí bakterie **podle tvaru**?","**Koky (diplo-, strepto-, tetra-, stafylokoky), tyčinky (bacily, klostridie), zakřivené (vibria, spirily, spirochety), větvící (mykobakterie).**"],
-["Co jsou **faktory virulence**?","**Adheziny, agresiny, impediny, invaziny, moduliny – určují patogenitu bakterie.**"],
-["Co jsou **cyanobakterie**?","**Oxygenní fototrofní bakterie (fotosyntéza s uvolněním O2), s fykobiliny; vodní květ při přemnožení.**"],
-["Jak se liší **membrána archeí** od bakterií?","**Éterová vazba glycerol–mastná kyselina (bakterie esterová); stěna bez mureinu, může mít pseudomurein.**"],
-["Co je podobné mezi **archei a eukaryoty**?","**Replikace, transkripce, translace; zahajovací aminokyselina metionin; introny v genech pro tRNA a rRNA.**"],
-["Jaké jsou **skupiny archeí**?","**Extrémně halofilní (9–23 % NaCl), metanogenní (CO2 → CH4, např. v bachoru), hypertermofilní (až 110 °C, redukce síry).**"]
-]);
-vetAdd("vet-bio","bio-",3012,"Biologie A12 – Eukaryota, endosymbiotická teorie, evoluce eukaryotické buňky",
-"endosymbióza|důkazy|buňka|jádro",[
-["Co tvrdí **endosymbiotická teorie**?","**Mitochondrie vznikly endosymbiózou aerobní bakterie (protomitochondrie), chloroplasty endosymbiózou sinice (protochloroplast) v prabuňce eukaryot.**"],
-["Jaké jsou **důkazy** endosymbiotického původu organel?","**Vlastní kruhový genofor, 70S ribozomy, translace jako u bakterií (formylmetionin), podobnost rRNA malé podjednotky, dvě membrány.**"],
-["Co je **sekundární endosymbióza**?","**Pohlcení eukaryotní fototrofní buňky (např. ruduchy) heterotrofním eukaryotem → chloroplasty se 3–4 membránami, někdy nukleomorf.**"],
-["Co je **nukleomorf**?","**Zbytek jádra eukaryotního symbionta mezi membránami sekundárního chloroplastu (např. skrytěnky).**"],
-["Kdy vznikla **mnohobuněčná eukaryota**?","**Před cca 700 mil. let;** diverzifikace jednobuněčných eukaryot před 2–1,2 mld. let."],
-["Jaká je **velikost** eukaryotní buňky a **ribozomy**?","**10–100 µm (5–20 µm); 80S ribozomy (první AK metionin).**"],
-["Z čeho je **buněčná stěna** rostlin, hub, živočichů?","**Rostliny celulóza, houby chitin, živočichové žádná.**"],
-["Jaká je **struktura jádra**?","**Dvojitá membrána s póry, chromatin (lineární DNA + histony), jadérko (geny pro rRNA a tRNA).**"],
-["Kdy je **jadérko** přítomno?","**V interfázi; na počátku mitózy mizí, v telofázi vzniká znovu.**"],
-["Které **složky cytoskeletu** má eukaryotní buňka?","**Aktinová mikrofilamenta, intermediární filamenta, mikrotubuly.**"]
-]);
-vetAdd("vet-bio","bio-",3013,"Biologie A13 – Moderní fylogeneze eukaryot",
-"superskupiny",[
-["Jaké jsou **superskupiny eukaryot** (moderní systém)?","**Opisthokonta, Amoebozoa, Excavata, Archaeplastida, SAR/Chromalveolata (umělá), Rhizaria.**"],
-["Co charakterizuje **Opisthokonta**?","**Jeden zadní (posteriorní) bičík, ploché kristy; patří sem živočichové a houby (monofyletická).**"],
-["Co patří do **Archaeplastida**?","**Ruduchy, zelené řasy, rostliny a Glaucophyta – primární plastid.**"],
-["Co charakterizuje **Excavata**?","**Cytostom (buněčná ústa) s bičíkem, jednobuněčné; možný kořen eukaryot.**"],
-["Co je **Amoebozoa**?","**Amébovitý pohyb panožkami (Entamoeba, Acanthamoeba, hlenky).**"],
-["Jaká data se dnes používají pro **fylogenezi**?","**Sekvence SSU rDNA (18S) a multigenové fylogenomické analýzy.**"]
-]);
-vetAdd("vet-bio","bio-",3014,"Biologie A14 – Eukaryotní buňky rostlin, hub a živočichů",
-"rostlina|houba|živočich",[
-["Jaké **struktury má rostlinná buňka** navíc?","**Celulózovou stěnu, plastidy (chloroplasty, leukoplasty, chromoplasty), centrální vakuolu s tonoplastem, plasmodesmy.**"],
-["Co jsou **plasmodesmy**?","**Kanálky v buněčné stěně spojující protoplasty sousedních buněk (desmotubulus) – symplast.**"],
-["Jaké **funkce** má centrální vakuola?","**Regulace osmotického tlaku (turgor), zásobní funkce, deponie odpadů, enzymy, růst buňky.**"],
-["Co jsou **antokyany** a jak závisí barva na pH?","**Vakuolární barviva: červená (kyselé pH), fialová (neutrální), modrá (zásadité).**"],
-["Jaká je **stěna a zásobní látka u hub**?","**Chitinová stěna; zásobní glykogen; hyfy → mycelium; reducenti (heterotrofní).**"],
-["V čem se **živočišná buňka liší od rostlinné**?","**Nemá buněčnou stěnu, chloroplasty a velkou vakuolu; více organických látek, méně vody.**"]
-]);
-vetAdd("vet-bio","bio-",3015,"Biologie A15 – Nebuněčné formy života (viry, viroidy, priony)",
-"viry|bakteriofág|taxonomie|viroidy|priony",[
-["Z čeho se skládá **virion**?","**Nukleová kyselina (DNA nebo RNA) + proteinová kapsida (kapsomery) = nukleokapsida; obalené viry mají navíc membránový obal.**"],
-["Co jsou **peplomery**?","**Glykoproteinové hroty na povrchu obalených virů – určují antigenní vlastnosti.**"],
-["Jaká je **velikost** virů?","**Desítky až stovky nm; nejmenší bakteriofág R17 – 3500 nukleotidů; Mimivirus – 800 000 nukleotidů, až 900 genů.**"],
-["Jaká je **struktura bakteriofága**?","**Ikozahedrální hlavička s NK + helikální dutý bičík (pochva) s vlákny.**"],
-["Co je **profág**?","**Fág integrovaný do genomu bakterie (lyzogenní stav); při stresu se aktivuje a buňku lyzuje.**"],
-["Podle čeho se **klasifikují viry**?","**Velikost a morfologie, přítomnost obalu, typ NK (ss/dsRNA/DNA, polarita), symetrie kapsidy (helikální/ikozahedrální), hostitel.**"],
-["Co znamená **+RNA** virus?","**Genom má stejnou polaritu jako mRNA – může být přímo translatován.**"],
-["Které nemoci způsobují **retroviry, herpesviry, orthomyxoviry**?","**Retroviridae – AIDS; Herpesviridae – opar, mononukleóza; Orthomyxoviridae – chřipka; Paramyxoviridae – spalničky, příušnice.**"],
-["Co jsou **viroidy**?","**Malé cirkulární RNA bez obalu, nekódují protein, replikují se v jádře hostitele (rostlinné choroby).**"],
-["Co jsou **virusoidy (satelity)**?","**Krátké NK závislé na pomocném viru, zabalené v jeho kapsidě; nekódují protein, replikace v cytoplazmě.**"],
-["Co jsou **priony**?","**Infekční proteiny bez NK – konformační změna PrPC (α-šroubovice) na PrPSc (β-skládaný list).**"],
-["Jaké nemoci způsobují **priony**?","**Spongiformní encefalopatie: Creutzfeldt-Jakob (člověk), scrapie (ovce, kozy), BSE (skot), FSE (kočky).**"]
-]);
-vetAdd("vet-bio","bio-",3016,"Biologie A16 – Endoplazmatické retikulum, Golgiho aparát",
-"ER|Golgi",[
-["Jak vypadá **drsné ER** a k čemu slouží?","**Ploché váčky s ribozomy; syntéza proteinů pro export a membránové proteiny.**"],
-["Co dělá **hladké ER**?","**Syntéza lipidů, detoxikace, zásobárna Ca2+.**"],
-["Jaká je **struktura Golgiho aparátu**?","**Systém plochých cisteren (u rostlin diktyozom); popsal Camillo Golgi 1898.**"],
-["Jaká je **funkce Golgiho aparátu**?","**Chemická modifikace látek z ER (glykosylace, sulfatace, proteolýza) a třídění sekretů do sekreční dráhy.**"]
-]);
-vetAdd("vet-bio","bio-",3017,"Biologie A17 – Mitochondrie",
-"stavba|funkce|původ",[
-["Jaká je **stavba mitochondrie**?","**Dvě membrány, mezimembránový prostor, vnitřní membrána zprohýbaná v kristy, matrix s cirkulární dsDNA bez histonů.**"],
-["Jaká je **funkce mitochondrie**?","**Buněčné dýchání – oxidace MK a cukrů, oxidativní fosforylace (syntéza ATP na vnitřní membráně).**"],
-["Jaký je **původ mitochondrie**?","**Endosymbióza aerobní bakterie (P. Portier 1918; blízký Paracoccus).**"]
-]);
-vetAdd("vet-bio","bio-",3018,"Biologie A18 – Chloroplast",
-"stavba|funkce",[
-["Jaká je **stavba chloroplastu**?","**Dvě membrány, stroma, tylakoidy (chlorofyl) v granech, vlastní cirkulární DNA.**"],
-["Kde probíhá **světelná a temnostní fáze** fotosyntézy?","**Světelná na tylakoidní membráně (fotofosforylace, ATP); fixace CO2 ve stromatu.**"],
-["Jaký je **původ chloroplastu**?","**Endosymbióza sinice (Merežkovskij 1905, symbiogeneze).**"]
-]);
-vetAdd("vet-bio","bio-",3019,"Biologie A19 – Lysozomy, autofagie, peroxizomy",
-"lysozomy|autofagie|peroxizomy",[
-["Co obsahují **lysozomy**?","**Cca 40 kyselých hydroláz (pH 5): proteázy, nukleázy, glykosidázy, fosfolipázy…**"],
-["Co je **vakuola** jako funkční ekvivalent lysozomu?","**Rostliny, houby, prvoci; pulzující vakuola reguluje osmoregulaci u sladkovodních eukaryot.**"],
-["Co je **autofagie**?","**Lysozomální degradace vlastních proteinů, poškozených organel a mikroorganismů (katepsiny).**"],
-["Jak vzniká **autolysozom**?","**Fagofor (dvouvrstevná membrána) → autofagozom → splynutí s lysozomem = autolysozom.**"],
-["Co je **autofagická programovaná smrt**?","**Při velkém poškození organely se zničí celá buňka; při malém jen organela.**"],
-["Co dělá **peroxizom**?","**Oxidační enzymy a kataláza (rozklad H2O2); původně snižoval toxický kyslík.**"]
-]);
-/* Biologie a genetika – okruh A 20–28 */
-vetAdd("vet-bio","bio-",3020,"Biologie A20 – Voda v buňce a osmotické jevy",
-"voda|osmóza",[
-["Kolik **vody** obsahují organismy a jaká je její vazba?","**60–90 % hmotnosti; polární kovalentní vazby O–H, molekuly spojeny vodíkovými můstky.**"],
-["Jaké jsou **funkce vody** v buňce?","**Rozpouštědlo, transport, účast v reakcích (hydrolýza), homeostáza (acidobazická, osmotická), termoregulace (vysoká tepelná kapacita).**"],
-["Které látky jsou **hydrofilní a hydrofobní**?","**Hydrofilní: alkoholy, sacharidy, NK, většina proteinů; hydrofobní: uhlovodíky, triacylglyceroly, membránové lipidy.**"],
-["Co je **osmóza**?","**Průnik vody polopropustnou membránou do prostředí s vyšší koncentrací rozpuštěných látek.**"],
-["Jak se chová **živočišná buňka v hypotonickém** a **hypertonickém** prostředí?","**Hypotonické: voda dovnitř, buňka praská (plazmoptýza; erytrocyty – osmotická hemolýza). Hypertonické: voda ven, buňka se svraští (plazmorhiza).**"],
-["Jak se chová **rostlinná buňka** v hypotonickém a hypertonickém prostředí?","**Hypotonické: roste turgor, stěna brání prasknutí. Hypertonické: plazmolýza – membrána se odděluje od stěny.**"]
-]);
-vetAdd("vet-bio","bio-",3021,"Biologie A21 – Biopolymery: bílkoviny (struktura, funkce)",
-"stavba|struktura|funkce|degradace",[
-["Jaká je **vazba mezi aminokyselinami**?","**Peptidová (kovalentní, kondenzace s uvolněním H2O): aminoskupina jedné AK + karboxyl druhé.**"],
-["Co je **N-konec a C-konec** řetězce?","**N-konec: volná NH2 skupina; C-konec: COOH; zápis od N k C.**"],
-["Jaké jsou **čtyři struktury bílkovin**?","**Primární: pořadí AK; sekundární: α-helix, β-sheet (vodíkové můstky); terciární: 3D uspořádání celého řetězce; kvartérní: uspořádání více podjednotek.**"],
-["Kdo určil **první primární strukturu** bílkoviny?","**Frederick Sanger 1953 – inzulin.**"],
-["Co je **denaturace**?","**Narušení sekundární a terciární struktury (teplota nad 40–50 °C, extrémní pH, těžké kovy) – ztráta funkce.** Primární struktura zůstává."],
-["Jaké jsou **funkce bílkovin**?","**Stavební, enzymatická, informační (hormony, receptory, imunoglobuliny, represory), transportní.**"],
-["Jak enzym **urychluje reakci**?","**Snižuje aktivační energii; vysoká specifita (funkční a substrátová).**"],
-["Co je **alosterické centrum**?","**Místo, kde se ligand (efektor) váže a mění aktivitu enzymu – inhibice nebo aktivace (zpětná vazba).**"],
-["Kde se **degradují** bílkoviny?","**V lysozomech (autofagie, chaperony) a v proteasomu.**"],
-["Kde probíhá **syntéza bílkovin**?","**Na ribozomech – u eukaryot volné nebo vázané na drsné ER, u prokaryot volně v cytoplazmě.**"]
-]);
-vetAdd("vet-bio","bio-",3022,"Biologie A22 – Proteom, proteomika",
-"definice|metody|využití",[
-["Co je **proteom** a čím se liší od genomu?","**Soubor všech proteinů buňky v daném čase; na rozdíl od genomu je proměnlivý podle vnitřních a vnějších faktorů.**"],
-["Co studuje **proteomika**?","**Globální expresi, strukturu, lokalizaci, posttranslační modifikace, interakce a funkci proteinů.**"],
-["Jaké **metody** proteomika používá?","**Hmotnostní spektrometrie, PAGE, izoelektrická fokusace, 2D elektroforéza, western blot, imunoprecipitace, průtoková cytometrie.**"],
-["Co je **izoelektrický bod**?","**pH, při kterém protein nenese výsledný náboj a v elektrickém poli se nepohybuje.**"],
-["Jak se využívá **klinická proteomika**?","**Hledání markerů v moči, slinách, krvi pro včasnou diagnostiku, prognózu, terapii; farmakoproteomika.**"],
-["Jaký je cíl **HUPO**?","**Identifikace všech proteinů kódovaných lidským genomem.**"]
-]);
-vetAdd("vet-bio","bio-",3023,"Biologie A23 – Biopolymery: polysacharidy",
-"stavba|funkce",[
-["Co je **glykosidová vazba**?","**Vazba mezi OH skupinami dvou monosacharidů (kondenzace, odštěpení H2O); α nebo β podle anomeru.**"],
-["Z čeho se skládají **maltóza, laktóza, sacharóza**?","**Maltóza = glukóza + glukóza; laktóza = glukóza + galaktóza; sacharóza = glukóza + fruktóza.**"],
-["Jaká je **zásobní látka** živočichů a rostlin?","**Živočichové glykogen, rostliny škrob (globulární polysacharidy).**"],
-["Co je **celulóza**?","**Lineární β-polymer glukózy bez větvení; stěna rostlin, nejrozšířenější organická látka na Zemi.**"],
-["Co je **chitin**?","**Polymer N-acetylglukosaminu; kostra hmyzu, stěna hub.**"],
-["Co jsou **glykoproteiny a glykolipidy**?","**Komplexní oligosacharidy vázané na protein/lipid – sliz, chrupavky, buněčné membrány, antigenní struktury.**"]
-]);
-vetAdd("vet-bio","bio-",3024,"Biologie A24 – Biopolymery: lipidy",
-"stavba|funkce",[
-["Z čeho jsou tvořeny **triacylglyceroly**?","**Z glycerolu esterifikovaného třemi mastnými kyselinami (většinou C16–C18).**"],
-["Jak ovlivní **dvojné vazby** vlastnosti MK?","**Nenasycené MK (dvojné vazby) mají nižší bod tání.**"],
-["Jaká je **funkce fosfolipidů**?","**Stavba biomembrán (amfifilní).**"],
-["Jaký je **energetický význam** tuků?","**Cca 6× více energie na hmotnost než glukóza (v tukových kapénkách).**"],
-["Jakou **signální funkci** mají lipidy?","**Steroidní hormony (cholesterol, testosteron); lipofilní vitaminy A, D, E, K.**"]
-]);
-vetAdd("vet-bio","bio-",3025,"Biologie A25 – Získávání energie buňkou",
-"zdroje|typy výživy",[
-["Jaké jsou **zdroje energie** buňky?","**Fotony (světlo), oxidace organických molekul, oxidace anorganických látek (chemosyntéza).**"],
-["Jak se dělí organismy podle **zdroje energie**?","**Fototrofní (světlo) a chemotrofní (oxidace látek).**"],
-["Jak se dělí organismy podle **zdroje uhlíku**?","**Autotrofní (CO2) a heterotrofní (organické látky).**"],
-["Čím se liší **oxygenní a anoxygenní fototrofie**?","**Oxygenní: sinice, řasy, rostliny, chlorofyl a/b/c, uvolňují O2. Anoxygenní: purpurové/zelené bakterie, bakteriochlorofyl, bez O2.**"],
-["Co je **rodopsin** u archeí?","**Světlo zachycující pigment (retinal) – bakteriorodopsin pumpuje protony → ATP, bez fotosyntézy.**"],
-["Jaký typ výživy má **člověk**?","**Chemo-heterotrofní.**"],
-["Co je **chemo-autotrofie**?","**Energie z oxidace anorganických látek (H2S, NH3, Fe2+), uhlík z CO2.**"]
-]);
-vetAdd("vet-bio","bio-",3026,"Biologie A26 – Fotosyntéza, oxygenní fotosyntéza",
-"fáze|rovnice",[
-["Jaká je **celková rovnice fotosyntézy**?","**6 CO2 + 6 H2O + světlo → C6H12O6 + 6 O2.**"],
-["Co probíhá v **první (světelné) fázi**?","**Zachycení energie světla, fotolýza vody (uvolnění O2), tvorba ATP a NADPH.**"],
-["Co probíhá v **druhé (temnostní) fázi**?","**Fixace CO2 (Calvinův cyklus) – syntéza cukrů ze CO2 za využití ATP a NADPH.**"],
-["Které vlnové délky využívá **fotosyntetická fosforylace**?","**Hlavně 680 a 700 nm (fotosystémy II a I).**"],
-["Odkud pochází **kyslík** uvolňovaný při fotosyntéze?","**Z rozkladu vody (fotolýza), ne z CO2.**"]
-]);
-vetAdd("vet-bio","bio-",3027,"Biologie A27 – Respirace, získávání energie z organických molekul",
-"respirace|exergonické vs endergonické",[
-["Jaká je **celková rovnice respirace**?","**C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + energie (ATP + teplo).**"],
-["Co je **oxidace**?","**Ztráta elektronů (adice kyslíku, odstranění vodíku); u biologických oxidací postupné řízené „spalování“.**"],
-["Jaký je rozdíl mezi **exergonickou a endergonickou** reakcí?","**Exergonická: −ΔG, uvolňuje energii, probíhá samovolně. Endergonická: +ΔG, probíhá jen spřažená s exergonickou (např. s hydrolýzou ATP).**"],
-["Proč buňka používá **spřažení s ATP**?","**ATP dodá energii (−30,5 kJ/mol), která umožní jinak nevýhodné reakce (např. syntéza sacharózy).**"]
-]);
-vetAdd("vet-bio","bio-",3028,"Biologie A28 – Anabolismus, katabolismus, katalýza, aktivované nosiče",
-"anabolismus|katabolismus|nosiče",[
-["Co je **anabolismus** a **katabolismus**?","**Anabolismus: syntéza molekul za spotřeby energie; katabolismus: odbourávání živin za uvolnění energie (část jako teplo).**"],
-["Jak působí **enzymy**?","**Snižují aktivační energii (urychlení až 10^14×), vysoce specifické.**"],
-["Jaké jsou **aktivované nosičové molekuly**?","**ATP, GTP, NADH, FADH2, NADPH, acetyl-CoA.**"],
-["Co nese **NADH** a **NADPH**?","**Dva vysokoenergetické elektrony (2 e−); NADH hlavně v katabolismu, NADPH v anabolismu.**"],
-["Co je **nejdůležitější makroergní nosič**?","**ATP (ΔG = −30,5 kJ/mol).**"],
-["Jak probíhá **syntéza biopolymerů a jejich rozklad**?","**Kondenzace: A–H + HO–B + E → A–B + H2O (endergonická); hydrolýza: A–B + H2O → A–H + HO–B (exergonická).**"],
-["Proč mají nosiče adenin či guanin a ribózu?","**Pozůstatek světa RNA – RNA byly první katalyzátory.**"]
-]);
-/* Biologie a genetika – okruh A 29–42 */
-vetAdd("vet-bio","bio-",3029,"Biologie A29 – Katabolismus: trávení, rozklad monomerů, vznik acetyl-CoA",
-"trávení|glykolýza|fermentace",[
-["Kde probíhá **trávení** na úrovni organismu a buňky?","**Extracelulárně ve střevech, intracelulárně v lysozomech.**"],
-["Co je **výsledek glykolýzy** a kde probíhá?","**V cytosolu: 1 glukóza (6C) → 2 pyruváty (3C), 2 ATP (substrátová fosforylace) a 2 NADH; 10 reakcí.**"],
-["Jak vzniká **acetyl-CoA** z pyruvátu?","**V mitochondrii: pyruvát → CO2 + acetyl (2C) + CoA = acetyl-CoA.**"],
-["Co jsou **fermentace**?","**Anaerobní dráhy získání energie podobné glykolýze v cytosolu (mléčné, alkoholové).**"],
-["Proč je **glykolýza evolučně stará**?","**Vznikla před uvolněním kyslíku fotosyntetickými organismy – energie u anaerobů.**"]
-]);
-vetAdd("vet-bio","bio-",3030,"Biologie A30 – Katabolismus: acetyl-CoA a uložení energie do ATP",
-"Krebsův cyklus|výtěžek|zásoby",[
-["Co se děje s **acetyl-CoA** v mitochondrii?","**Vstupuje do Krebsova cyklu (citrátový cyklus) → CO2; energie ukládána do NADH, FADH2 a GTP/ATP.**"],
-["Co poskytne **1 acetyl-CoA** v Krebsově cyklu?","**3 NADH, 1 FADH2 a 1 ATP/GTP (substrátová fosforylace).**"],
-["Kolik **ATP** poskytne 1 glukóza?","**Cca 30 ATP (glykolýza 2 + oxidativní fosforylace); účinnost využití 40–50 %, zbytek teplo.**"],
-["Jak se **ukládají** přebytky živin?","**Cukry jako glykogen, mastné kyseliny v tukových kapénkách; glykogen vystačí asi na 1 den, tuk na měsíc.**"]
-]);
-vetAdd("vet-bio","bio-",3031,"Biologie A31 – Chemiosmotické spřažení v mitochondriích",
-"řetězec|ATP syntáza|regulace",[
-["Co je **elektrontransportní řetězec**?","**Komplexy ve vnitřní mitochondriální membráně (NADH-dehydrogenáza, cyt b–c1, cytochromoxidáza) přenášející e− na O2 a pumpující H+ do mezimembránového prostoru.**"],
-["Co je **konečný akceptor elektronů**?","**Kyslík – vzniká H2O.**"],
-["Jaký je **protonový gradient** v mitochondrii?","**pH 7 vně (mezimembránový prostor), pH 8 v matrix (10× nižší koncentrace H+).**"],
-["Jak vzniká **ATP** při oxidativní fosforylaci?","**Protony tečou zpět do matrix přes ATP-syntázu (chemiosmotické spřažení) a pohánějí syntézu ATP.**"],
-["Jak se **reguluje dýchání**?","**Fosfofruktokináza (fruktóza-6-P → fruktóza-1,6-bisP): aktivuje AMP, inhibuje ATP a citrát.**"]
-]);
-vetAdd("vet-bio","bio-",3032,"Biologie A32 – Chemiosmotické spřažení v chloroplastech",
-"fotofosforylace|živočichové",[
-["Kde se **generují vysokoenergetické elektrony** při fotosyntéze?","**Absorpcí světla chlorofylem ve fotosystémech I a II na tylakoidní membráně.**"],
-["Jaká je **protonová pumpa** chloroplastu?","**Cytochrom b6f komplex.**"],
-["Jaký je **gradient pH** v chloroplastu?","**Lumen tylakoidu pH ~3, stroma pH 8; protony tečou ATP-syntázou do stromatu.**"],
-["Uveď příklady **fotosyntézy u živočichů**.","**Mořský plž Elysia chlorotica (chloroplasty z řasy Vaucheria), axolotl s řasou Oophila, praploštěnec Symsagittifera roscoffensis.**"]
-]);
-vetAdd("vet-bio","bio-",3033,"Biologie A33 – Cytoskelet eukaryot a prokaryot",
-"eukaryota|prokaryota",[
-["Co je **cytoskelet** a jeho funkce?","**Síť proteinových vláken: tvar buňky, uspořádání, pohyb, transport organel a látek.**"],
-["Které **tři vlákna** tvoří cytoskelet eukaryot?","**Aktinová mikrofilamenta, intermediární filamenta, mikrotubuly.**"],
-["Jaký **cytoskelet** mají bakterie?","**Homology: FtsZ (tubulin), MreB (aktin); šroubovicová vlákna pod membránou.**"],
-["Co dělá **MreB** u E. coli?","**Udržuje tyčinkovitý tvar; při jeho inaktivaci je buňka kulatá.**"]
-]);
-vetAdd("vet-bio","bio-",3034,"Biologie A34 – Střední (intermediární) filamenta",
-"stavba|typy|funkce",[
-["Jaká je **tloušťka a stavba** středních filament?","**10 nm; fibrilární proteiny: α-helix → dimer → tetramer → 8 tetramerů = vlákno.**"],
-["Jaká je **funkce** středních filament?","**Mechanická pevnost (nejodolnější vlákna), vnitřní kostra buňky; nepodílejí se na pohybu!**"],
-["Které **proteiny** tvoří střední filamenta?","**Keratiny (epitely), vimentin (pojivo), desmin (svaly), neurofilamenta (neurony), laminy (jaderná lamina).**"],
-["Kde se **středními filamenty ukotvují** buňky?","**V desmozomech.**"]
-]);
-vetAdd("vet-bio","bio-",3035,"Biologie A35 – Mikrotubuly",
-"stavba|dynamika|funkce",[
-["Jaká je **stavba mikrotubulu**?","**Trubice (25 nm) z 13 protofilament z heterodimerů α- a β-tubulinu; polární (− a + konec).**"],
-["Kde mikrotubuly **vyrůstají**?","**Z centrosomu (MTOC), pólů vřeténka a bazálních tělísek; − konec ukotvený.**"],
-["Co je **dynamická nestabilita**?","**Dimer s GTP se připojuje a stabilizuje, s GDP se odpojuje – mikrotubul roste nebo se zkracuje.**"],
-["Jaké **funkce** mají mikrotubuly?","**Mitotické vřeténko, řasinky a bičíky, vnitrobuněčný transport (kinesin, dynein).**"]
-]);
-vetAdd("vet-bio","bio-",3036,"Biologie A36 – Centrosom",
-"stavba|funkce",[
-["Z čeho se skládá **centrosom**?","**Dvě centrioly kolmo k sobě + centrosféra + astrosféra (radiální mikrotubuly); chybí u rostlin a hub.**"],
-["Jaká je **funkce centrosomu**?","**Nukleace mikrotubulů (γ-tubulinové prstence); dva centrosomy tvoří póly dělicího vřeténka.**"],
-["Co jsou **bazální tělíska**?","**Zmnožené centrioly (200–300) u řasinkového epitelu – kotví řasinky.**"]
-]);
-vetAdd("vet-bio","bio-",3037,"Biologie A37 – Aktinová filamenta",
-"stavba|funkce",[
-["Jaká je **stavba aktinového filamenta**?","**7 nm; polymer globulárního aktinu, polární (+/−); dynamický (ATP).**"],
-["Jaké **funkce** mají aktinová filamenta?","**Améboidní a svalový pohyb, fagocytóza, kontraktilní prstenec při cytokinezi, buněčný kortex.**"]
-]);
-vetAdd("vet-bio","bio-",3038,"Biologie A38 – Molekulové motory",
-"typy|směr",[
-["Které **motory** jdou po mikrotubulech a kterým směrem?","**Kinesiny: − → + (od centrosomu k periferii, antegrádně); dyneiny: + → − (k centrosomu, retrográdně).**"],
-["Co dělá **myosin I a II**?","**Myosin I (monomer): transport váčků, améboidní pohyb. Myosin II (dimer): svalový stah a kontraktilní prstenec.**"],
-["Co motory přeměňují?","**Chemickou energii (ATP) na mechanickou práci.**"]
-]);
-vetAdd("vet-bio","bio-",3039,"Biologie A39 – Svalový pohyb",
-"sarkomera|kosterní svalstvo|hladké svalstvo",[
-["Co je **sarkomera**?","**Kontraktilní jednotka myofibrily z aktinových a myosinových vláken (2 µm stažená, 3 µm natažená).**"],
-["Jak se sarkomera **zkracuje**?","**Aktinová vlákna se posunují podél myosinových (cyklus hlavičky, 1 ATP, posun o 5 nm).**"],
-["Jaký je **průběh stahu** kosterního svalu?","**Acetylcholin → akční potenciál → T-systém → uvolnění Ca2+ ze sarkoplazmatického retikula → Ca2+ se váže na troponin C → tropomyosin uvolní místa pro myosin II → stah.**"],
-["Co ukončí **stah**?","**Zpětné čerpání Ca2+ vápenatými pumpami; troponin a tropomyosin se vrátí do klidové polohy.**"],
-["Čím se liší **hladký sval**?","**Ca2+ vede k fosforylaci myosinu II; pomalejší stah, řízen více signály (adrenalin, serotonin, prostaglandiny).**"]
-]);
-vetAdd("vet-bio","bio-",3040,"Biologie A40 – Bičíkový a řasinkový pohyb",
-"kinocilie|bakterie",[
-["Jaká je **stavba kinocilie**?","**Axonema 9+2 (9 periferních dvojic + 2 centrální mikrotubuly), zakotvená v bazálním tělísku, kryta membránou.**"],
-["Jak vzniká **pohyb kinocilie**?","**Dyneinová ramena klouzají mezi sousedními mikrotubuly → ohyb; silový úder a návrat.**"],
-["Čím se liší **řasinky a bičíky**?","**Řasinky: mnohočetné, kratší (nálevníci, řasinkový epitel); bičíky: 1–8, delší (spermie, bičenky).**"],
-["Z čeho je **bakteriální bičík** a jak se pohybuje?","**Z proteinu flagelin; rotuje (rotor v membráně) pohonem protonového gradientu; flagelin je antigen.**"],
-["Jak se liší **umístění bičíků u bakterií**?","**Monotrichální/lofotrichální (jeden konec), amfitrichální (oba konce), peritrichální (celý obvod).**"]
-]);
-vetAdd("vet-bio","bio-",3041,"Biologie A41 – Améboidní pohyb",
-"průběh",[
-["Jak probíhá **améboidní pohyb**?","**Polymerace aktinu vysune panožku (lamelipodium, filopodium) → přilnutí integriny → kontrakce zadní části myosinem → přelití cytoplazmy.**"],
-["Kde se vyskytuje **améboidní pohyb**?","**U měňavek a u makrofágů při fagocytóze.**"]
-]);
-vetAdd("vet-bio","bio-",3042,"Biologie A42 – Biomembrány, model tekuté mozaiky, membránové proteiny",
-"lipidy|model|proteiny",[
-["Jaká je **struktura biomembrány**?","**Lipidová dvojvrstva (5 nm) – hydrofilní hlavičky ven, hydrofobní konce dovnitř + membránové proteiny.**"],
-["Co říká **model tekuté mozaiky**?","**Fosfolipidy a proteiny se v membráně volně pohybují (laterální difuze, rotace, vzácně flip-flop).**"],
-["Co ovlivňuje **tekutost membrány**?","**Teplota, délka a nasycenost mastných kyselin a cholesterol (zvyšuje pevnost, snižuje tekutost).**"],
-["Jak vypadá **asymetrie dvojvrstvy**?","**Vně fosfatidylcholin, sfingomyelin, glykolipidy; uvnitř fosfatidylserin, fosfatidylinositol, fosfatidylethanolamin.**"],
-["Kde se **syntetizuje membrána** a cukerné zbytky?","**Lipidy v ER; cukerné zbytky glykolipidů v Golgiho aparátu.**"],
-["Jaké jsou **funkce membránových proteinů**?","**Přenašeče (Na+/K+-ATPáza), spojníky (integriny), receptory (PDGF), enzymy (adenylátcykláza).**"],
-["Jaká je **struktura transmembránových proteinů**?","**α-helix nebo β-soudek (válcovitý β-list).**"]
-]);
-/* Biologie a genetika – okruh A 43–53 */
-vetAdd("vet-bio","bio-",3043,"Biologie A43 – Zesílení plazmatické membrány",
-"kortex|glykokalyx|stěna|ECM",[
-["Co je **buněčný kortex**?","**Síť vláknitých proteinů pod cytosolovou stranou membrány (např. spektrin v erytrocytech).**"],
-["Z čeho je **glykokalyx**?","**Glykoproteiny a proteoglykany na vnější straně membrány eukaryot; váže vodu (slizový povrch).**"],
-["Jaké **funkce** má glykokalyx?","**Ochrana, kluzký povrch, rozpoznávání buněk (vajíčko–spermie, imunita), adheze buněk.**"],
-["Které buňky mají **buněčnou stěnu**?","**Bakterie, houby, rostliny.**"],
-["Co je **extracelulární matrix**?","**Mezibuněčná hmota živočichů – hlavně kolagen, fibronektin, GAG; spojena s integriny.**"]
-]);
-vetAdd("vet-bio","bio-",3044,"Biologie A44 – Membránový přenos",
-"difuze|proteiny|pasivní|aktivní",[
-["Co prochází **prostou difuzí** přes membránu?","**Malé nepolární a nenabité molekuly: O2, CO2, N2, H2O, ethanol, látky rozpustné v tucích.**"],
-["Jaké jsou **membránové transportní proteiny**?","**Kanálové (póry, 1000× rychlejší) a přenašečové (carrier; konformační změna).**"],
-["Jak se **řídí iontové kanály**?","**Napětím, ligandem nebo mechanicky.**"],
-["Jaký je rozdíl mezi **uniportem, symportem a antiportem**?","**Uniport: jedna látka; symport: dvě látky stejným směrem; antiport: dvě látky opačným směrem.**"],
-["Co je **pasivní transport (usnadněná difuze)**?","**Po koncentračním/elektrochemickém spádu bez spotřeby energie.**"],
-["Co je **aktivní transport**?","**Proti spádu, vyžaduje energii: pumpa s hydrolýzou ATP, spřažený transport, světlem poháněná pumpa.**"],
-["Který přenos umí **proti koncentračnímu spádu**?","**Pouze přenašečové proteiny (aktivní transport).**"]
-]);
-vetAdd("vet-bio","bio-",3045,"Biologie A45 – Spřažený transport a Na+/K+ pumpa",
-"pumpa|spřažení",[
-["Jak pracuje **Na+/K+-ATPáza**?","**Čerpá 3 Na+ ven a 2 K+ dovnitř proti spádu za hydrolýzy ATP (cca 30 % ATP buňky).**"],
-["Proč je Na+/K+ pumpa **důležitá**?","**Udržuje osmotickou rovnováhu a gradient Na+, který pohání spřažený transport (glukóza, AK) a vzruchy.**"],
-["Co je **spřažený transport** u živočichů?","**Symport látky do buňky využívá energii gradientu Na+ vytvořeného pumpou.**"],
-["Co dělá **Ca2+ pumpa**?","**Vyčerpává Ca2+ z cytosolu (nízká klidová koncentrace).**"]
-]);
-vetAdd("vet-bio","bio-",3046,"Biologie A46 – Spřažený transport a protonová pumpa",
-"pumpa",[
-["Kde působí **protonová pumpa H+-ATPáza**?","**Bakterie, houby, rostliny – čerpá H+ ven za hydrolýzy ATP (okyselení okolí).**"],
-["Jak se využije **protonový gradient**?","**Symport H+ s jinými látkami do buňky (cukry, AK).**"],
-["Čím se liší **spřažení u živočichů a rostlin**?","**Živočichové Na+ gradient (Na+/K+ pumpa); bakterie, houby, rostliny H+ gradient (H+-ATPáza).**"]
-]);
-vetAdd("vet-bio","bio-",3047,"Biologie A47 – Endocytóza a exocytóza",
-"endocytóza|exocytóza",[
-["Co je **endocytóza**?","**Příjem tekutin a částic vchlípením membrány → endozomy → lysozomy.**"],
-["Jaký je rozdíl mezi **pinocytózou a fagocytózou**?","**Pinocytóza: tekutiny, váčky <150 nm, všechny buňky. Fagocytóza: pevné částice, >250 nm, makrofágy, granulocyty, prvoci.**"],
-["Co je **exocytóza**?","**Splynutí sekrečního váčku s plazmatickou membránou a výdej obsahu; vyžaduje Ca2+ a ATP.**"],
-["Co je **konstitutivní a regulovaná sekrece**?","**Konstitutivní: plynulé uvolňování bez váčků (kolagen, protilátky). Regulovaná: ukládání váčků a uvolnění po signálu (Ca2+).**"]
-]);
-vetAdd("vet-bio","bio-",3048,"Biologie A48 – Vezikulární transport (klathrin, SNARE)",
-"sekreční dráha|klathrin|SNARE",[
-["Jak vypadá **hlavní sekreční dráha**?","**Ribozomy na drsném ER → ER → transportní váčky → Golgi → exocytóza.**"],
-["Které proteiny tvoří **klathrinový váček**?","**Receptor nákladu, adaptin (váže receptory), klathrin (síť – triskelion), dynamin (odškrcení za GTP).**"],
-["Co je **adresová sekvence**?","**Skupina AK, která směřuje protein do určité organely; bez ní zůstává v cytosolu.**"],
-["Jak váček **splyne s cílem**?","**SNARE proteiny: v-SNARE (váček) a t-SNARE (cíl) jsou komplementární → fúze.**"],
-["Proč buňka **zdvojuje** membránové organely před dělením?","**Aby každá dceřiná buňka dostala kompletní sadu organel.**"]
-]);
-vetAdd("vet-bio","bio-",3049,"Biologie A49 – Buněčná signalizace",
-"typy|příklady|quorum sensing",[
-["Jaké jsou **formy extracelulární signalizace**?","**Endokrinní, parakrinní, autokrinní, dotyková, dutým spojem, neuronová.**"],
-["Příklady **endokrinní a parakrinní** signalizace?","**Endokrinní: adrenalin z dřeně nadledvin přes krev; parakrinní: histamin z mastocytů, NO z endotelu (z argininu).**"],
-["Co je **autokrinní signalizace**?","**Buňka je zdrojem i příjemcem (estradiol u folikulárních buněk).**"],
-["Co je **dotyková signalizace**?","**Signál (protein) v membráně jedné buňky váže receptor sousední (delta–notch u embrya).**"],
-["Co jsou **plasmodesmy a nanotrubičky**?","**Plasmodesmy: cytoplazmatické můstky rostlin; nanotrubičky (50–200 nm s aktinem): spojení živočišných buněk.**"],
-["Jak reagují **různé buňky na stejný signál**?","**Různě – závisí na receptorech: acetylcholin – srdce zpomalí, kosterní sval se stáhne, slinná žláza sekretuje.**"],
-["Které signály jsou **hydrofilní vs. hydrofobní**?","**Hydrofilní (proteiny) – membránové receptory; hydrofobní (steroidy, NO) – intracelulární receptory.**"],
-["Co je **quorum sensing**?","**Signalizace bakterií závislá na hustotě populace (Vibrio fischeri – luminiscence); řídí biofilm a virulenci.**"],
-["Jaké **signální molekuly** používají bakterie?","**G−: N-acyl-homoserinlaktony; G+: oligopeptidy.**"],
-["Jaká jsou **stadia biofilmu**?","**Přichycení → růst → rozptyl → zánik; v matrici z polysacharidů.**"]
-]);
-vetAdd("vet-bio","bio-",3050,"Biologie A50 – Extracelulární signály (hormony, cytokiny, neurotransmitery)",
-"hormony|cytokiny|vezikuly",[
-["Jaké jsou **typy hormonů**?","**Deriváty AK (adrenalin), peptidové a proteinové (inzulin, oxytocin), steroidní (testosteron, estrogen, progesteron).**"],
-["Co jsou **cytokiny**?","**Proteiny řídící proliferaci, diferenciaci a přežití buněk, imunitu (interleukiny, interferony, TNF).**"],
-["Co dělají **interferony** a **TNF**?","**Interferony: odolnost k virům; TNF: inhibice dělení, navození buněčné smrti.**"],
-["Co je **PDGF**?","**Destičkový růstový faktor z trombocytů – stimuluje proliferaci při hojení ran.**"],
-["Jaká je funkce **erytropoetinu**?","**Stimuluje proliferaci a diferenciaci erytrocytů.**"],
-["Které látky jsou **neurotransmitery**?","**Acetylcholin, adrenalin, noradrenalin, dopamin.**"],
-["Jak se liší **mikrovezikuly, exozomy a apoptotická tělíska**?","**Mikrovezikuly 0,1–1 µm – pučení z membrány; exozomy 30–100 nm – z endozomů; apoptotická tělíska 1–4 µm – zbytky apoptotické buňky.**"]
-]);
-vetAdd("vet-bio","bio-",3051,"Biologie A51 – Typy receptorů na povrchu buněk",
-"iontové kanály|G-proteiny|enzymové",[
-["Jaké jsou **tři typy povrchových receptorů**?","**Spojené s iontovými kanály, s G-proteiny, s enzymy.**"],
-["Jak působí **receptory spojené s iontovým kanálem**?","**Ligand otevře kanál (Na+, K+, Ca2+) → depolarizace → nervový vzruch (nervy, svaly).**"],
-["Jak vypadá **G-protein**?","**Trimer (α, β, γ) vázaný na GTP; receptor prochází membránou 7×; aktivace výměnou GDP za GTP, vypnutí hydrolýzou GTP na α.**"],
-["Jak působí **enzymové receptory**?","**Nejčastěji receptorové tyrozinkinázy – fosforylují tyrozin intracelulárních proteinů.**"],
-["Která **rodina receptorů** je největší?","**Receptory spojené s G-proteiny.**"]
-]);
-vetAdd("vet-bio","bio-",3052,"Biologie A52 – Neuronová extracelulární signalizace",
-"membránový potenciál|akční potenciál|synapse",[
-["Jaký je **klidový membránový potenciál** neuronu?","**Cca −70 mV (uvnitř záporný).**"],
-["Co se děje při **akčním potenciálu**?","**Vtok Na+ → depolarizace (0 až +20 mV); následně výtok K+ → repolarizace.**"],
-["Jak se přenese signál přes **synapsi**?","**Depolarizace → otevření napěťových Ca2+ kanálů → Ca2+ spustí splynutí váčků s membránou → uvolnění acetylcholinu → receptor cílové buňky.**"],
-["Co je **místní potenciál**?","**Malá změna potenciálu šířící se na krátkou vzdálenost (na rozdíl od akčního).**"]
-]);
-vetAdd("vet-bio","bio-",3053,"Biologie A53 – Vnitrobuněčná signální kaskáda",
-"funkce|kinázy",[
-["Jaké jsou **funkce signální kaskády** v pořadí?","**Přenos, transdukce na intracelulární podobu, zesílení, rozdělení, modulace signálu.**"],
-["Co dělají **proteinkinázy a fosfatázy**?","**Kinázy fosforylují (aktivují) proteiny s ATP; fosfatázy defosforylují (inaktivují).**"],
-["Jaký je **výsledek kaskády**?","**Změny cytoskeletu, regulace genové exprese a metabolických drah.**"],
-["Jak rychlá je reakce kaskády?","**Sekundy až minuty.**"]
-]);
-/* Biologie a genetika – okruh A 54–62 */
-vetAdd("vet-bio","bio-",3054,"Biologie A54 – Aktivace A-kinázy",
-"dráha",[
-["Jak probíhá **aktivace A-kinázy**?","**G-protein → adenylátcykláza → cAMP z ATP (2. posel) → proteinkináza A → fosforylace proteinů (rychlá odpověď) a genových regulačních proteinů (pomalá).**"],
-["Jak se **inaktivuje cAMP**?","**cAMP-fosfodiesterázou na AMP.**"]
-]);
-vetAdd("vet-bio","bio-",3055,"Biologie A55 – Aktivace CaM-kinázy",
-"dráha",[
-["Jak se **aktivuje CaM-kináza**?","**G-protein → fosfolipáza C → štěpí PIP2 na IP3 + DAG → IP3 otevře Ca2+ kanály v ER → Ca2+ + kalmodulin → CaM-kináza.**"],
-["Co je **kalmodulin**?","**Protein vázající 4 ionty Ca2+; po vazbě mění konformaci a aktivuje CaM-kinázu.**"]
-]);
-vetAdd("vet-bio","bio-",3056,"Biologie A56 – Aktivace C-kinázy",
-"dráha",[
-["Jak se **aktivuje C-kináza**?","**G-protein → fosfolipáza C → IP3 (uvolní Ca2+ z ER) + DAG; Ca2+ + DAG aktivují proteinkinázu C.**"],
-["Čím se liší **dráha C-kinázy od CaM-kinázy**?","**Společný začátek (PLC → IP3 + DAG); C-kináza vyžaduje Ca2+ + DAG, CaM-kináza Ca2+–kalmodulin.**"]
-]);
-vetAdd("vet-bio","bio-",3057,"Biologie A57 – Aktivace proteinkinázy III (dráha Ras)",
-"dráha|onkogeny",[
-["Jak vypadá **kaskáda Ras**?","**Receptorová tyrozinkináza → adaptorový protein → Ras-aktivující protein → Ras (malý GTP-protein) → proteinkinázy I → II → III.**"],
-["Proč je **Ras** význam pro rakovinu?","**Mutace zvyšující aktivitu Ras (30 % lidských nádorů) → nekontrolovaná proliferace.**"]
-]);
-vetAdd("vet-bio","bio-",3058,"Biologie A58 – Buněčný cyklus",
-"fáze|prokaryota",[
-["Jak se **dělí prokaryota**?","**Binárním dělením (E. coli 20 min).**"],
-["Jaké jsou **fáze buněčného cyklu** eukaryot?","**Interfáze (G1, S, G2; 90 % času) a M-fáze (mitóza + cytokineze); klidová G0.**"],
-["Co probíhá v **G1, S a G2**?","**G1: růst buňky, množení organel, hlavní kontrolní bod; S: replikace DNA a duplikace centrosomu; G2: příprava na mitózu, vznik vřeténka.**"],
-["Co je **G0-fáze**?","**Klidová, nedělící se (nervové, svalové buňky).**"],
-["Jak se dělí **organely** při mitóze?","**Mitochondrie a chloroplasty zdvojí počet; ER a Golgi se fragmentují a rozdělí.**"],
-["Co je **kontraktilní prstenec**?","**Aktin + myosin II pod membránou – cytokineze živočišných buněk.**"]
-]);
-vetAdd("vet-bio","bio-",3059,"Biologie A59 – Mitóza a její fáze",
-"význam|fáze|cytokineze",[
-["Jaký je **význam mitózy**?","**Růst mnohobuněčných organismů, nepohlavní rozmnožování; vznikají geneticky identické dceřiné buňky.**"],
-["Co probíhá v **profázi**?","**Mizí jadérka, kondenzace chromozomů, centrosomy se rozcházejí, vznik kinetochorů a vřeténka; jaderná membrána ještě existuje.**"],
-["Co probíhá v **prometafázi**?","**Rozpad jaderného obalu, vazba kinetochorových mikrotubulů na kinetochory.**"],
-["Co probíhá v **metafázi**?","**Chromozomy se seskupí v ekvatoriální rovině.**"],
-["Co probíhá v **anafázi**?","**Separáza odstraní koheziny (sekurin uvolní separázu) → sesterské chromatidy se oddělí a rozcházejí k pólům (kinesiny, dyneiny).**"],
-["Co probíhá v **telofázi**?","**Dekondenzace chromozomů, nový jaderný obal, jadérka, zánik vřeténka.**"],
-["Jaké **tři typy mikrotubulů** tvoří vřeténko?","**Astrální (volné), kinetochorové a polární.**"],
-["Co je **fragmoplast**?","**Rostliny a houby: přepážka z polárních mikrotubulů, váčky Golgiho vytvářejí novou stěnu.**"],
-["Co je **anafázový most**?","**Porucha: sesterské chromatidy spojené v místě telomer se neoddělí.**"]
-]);
-vetAdd("vet-bio","bio-",3060,"Biologie A60 – Regulace buněčného cyklu (cykliny, CDK)",
-"kontrolní body|CDK|p53",[
-["Kde jsou **kontrolní body** buněčného cyklu?","**G1 (velikost, DNA, prostředí), G2 (replikace DNA kompletní), M (připojení chromatid k vřeténku).**"],
-["Jaká je role **CDK a cyklinů**?","**CDK (cyklin-dependentní kinázy) jsou aktivní jen s cykliny; koncentrace cyklinů cyklicky kolísá a určuje, který krok se spustí.**"],
-["Jak působí **p53 a p21**?","**Po poškození DNA p53 zvýší transkripci p21, který inhibuje cyklin–CDK → zastavení v G1; mutace p53 vedou k rakovině.**"],
-["Co je **buněčné stárnutí**?","**Ztráta schopnosti dělení po určitém počtu cyklů (zkracování telomer).**"],
-["Jak se **reguluje počet buněk** u mnohobuněčných?","**Signály ostatních buněk – růstové faktory.**"]
-]);
-vetAdd("vet-bio","bio-",3061,"Biologie A61 – Programovaná buněčná smrt, apoptóza, kaspázy",
-"apoptóza|kaspázy|projevy",[
-["Jaký je **význam apoptózy**?","**Tvarování orgánů (prsty), vyvažování proliferace, ochrana před patogeny, odstraňování poškozených buněk.**"],
-["Co jsou **kaspázy**?","**Specifické proteázy štěpící proteiny za kyselinou asparagovou; klíčová kaspáza 3 (efektor), kaspáza 9 (po cytochromu c).**"],
-["Jak se spouští **vnitřní (mitochondriální) dráha**?","**Uvolnění cytochromu c z mitochondrie → aktivace kaspázy 9.**"],
-["Jaká je **vnější dráha**?","**Receptory smrti (TNF) → aktivace kaspáz.**"],
-["Co je **granzym B**?","**Proteináza z cytotoxických T-lymfocytů spouštějící apoptózu.**"],
-["Jak štěpí **DNA** endonukleázy v apoptóze?","**Mezi nukleosomy na fragmenty 200 bp a násobky (žebříček).**"],
-["Jaké jsou **projevy apoptózy**?","**Smrštění buňky, pyknóza (kondenzace chromatinu), fragmentace DNA, apoptotická tělíska fagocytovaná okolím, bez zánětu.**"],
-["Co se děje s **fosfatidylserinem**?","**Přesune se na vnější stranu membrány – signál pro fagocytózu.**"],
-["Kolik buněk umírá apoptózou u **C. elegans**?","**131 z 1090 (zůstává 959).**"]
-]);
-vetAdd("vet-bio","bio-",3062,"Biologie A62 – Nekróza, kalpainy, buněčný stres, stresové proteiny",
-"nekróza|stres",[
-["Co je **nekróza**?","**Zánik buňky po akutním poškození – buňka bobtná, praská, obsah vyteče a způsobí zánět; zapojeny kalpainy (proteázy aktivované Ca2+).**"],
-["Čím se liší **nekróza a apoptóza**?","**Nekróza: bobtnání, prasknutí, zánět. Apoptóza: smrštění, apoptotická tělíska, bez zánětu.**"],
-["Jaké jsou **stresory**?","**Fyzikální (teplota, UV, ionizující záření), chemické (jedy, těžké kovy, fotoncidy).**"],
-["Jak působí **UV záření**?","**Nejúčinnější 260 nm – tvorba tyminových dimerů brání replikaci a transkripci.**"],
-["Jaké jsou **účinky stresorů**?","**Cytocidní (nekróza), cytostatický, mitoklastický, genotoxický.**"],
-["Co jsou **stresové proteiny**?","**Např. HSP60 – chrání proteiny před denaturací při tepelném šoku.**"]
-]);
-/* Biologie a genetika – okruh A 63–69 */
-vetAdd("vet-bio","bio-",3063,"Biologie A63 – Vývoj evolučních teorií",
-"úrovně|druh|historie",[
-["Jaké jsou **úrovně evoluce**?","**Mikroevoluce (změny v populaci), speciace (vznik druhů), makroevoluce (vznik vyšších taxonů).**"],
-["Co říká **biologický koncept druhu** (Dobzhansky, Mayr)?","**Druh je uzavřené reprodukční společenství s jedinečným genofondem a nikou; RIM brání hybridizaci.** § Neplatí pro nepohlavní organismy."],
-["Jaký je rozdíl mezi **morfologickým, ekologickým a fylogenetickým** druhem?","**Morfologický: podle vzhledu/typového jedince; ekologický: podle niky; fylogenetický: jedna linie stromu života podle genomu.**"],
-["Co tvrdil **Cuvier**?","**Teorii kataklyzmat; neuznával proměnu druhů.**"],
-["Co je **lamarckismus**?","**Lamarck (1809, Philosophie zoologique): organismy se mění vůlí a vlivem prostředí; získané znaky se dědí (žirafí krk).** § Chybná dědičnost získaných vlastností."],
-["Kdo byl **Lysenko**?","**Sovětský agronom, odmítal Mendela a prosazoval extrémní lamarckismus (vliv i v ČSR v 50. letech).**"],
-["Kdo ovlivnil **Darwina geologicky**?","**Hutton a Lyell – uniformitarismus.**"]
-]);
-vetAdd("vet-bio","bio-",3064,"Biologie A64 – Mikroevoluce, makroevoluce",
-"mikroevoluce|makroevoluce",[
-["Co je **mikroevoluce**?","**Krátkodobá změna v populaci (variabilita + selekce); zdroj novinek – mutace.**"],
-["Příklady **mikroevoluce**?","**Rezistence na antibiotika a pesticidy, průmyslový melanismus drsnokřídlece březového.**"],
-["Co je **makroevoluce**?","**Procesy nad druhem – vznik a vývoj vyšších taxonů; zdroj novinek – speciace.**"],
-["Co je **adaptivní radiace**?","**Rychlé štěpení linie na mnoho druhů po obsazení nové adaptivní zóny (klíčová inovace).**"],
-["Co je **preadaptace**?","**Znak vzniklý pro jinou funkci, později využitelný (peří z termoregulace pro let).**"],
-["Co je **koevoluce**?","**Vzájemně podmíněná evoluce druhů: predátor–kořist, rostlina–opylovač, Batesovské mimikry.**"]
-]);
-vetAdd("vet-bio","bio-",3065,"Biologie A65 – Speciace",
-"typy",[
-["Co je **anageneze**?","**Fyletická speciace – změny v neštěpící se linii.**"],
-["Co je **kladogeneze**?","**Štěpná speciace – vznik nových druhů reprodukční izolací.**"],
-["Jaké jsou **typy kladogeneze**?","**Alopatrická vikariantní (bariéra rozdělí areál), peripatrická (malá okrajová populace), sympatrická (bez geografické bariéry, např. cichlidy Malawi).**"],
-["Co je **syngeneze**?","**Splývání linií – hybridogeneze, symbiogeneze.**"],
-["Co je **stazigeneze**?","**Dlouhá neměnnost linie (živé fosilie – latimérie, haterie); teorie přerušované rovnováhy.**"],
-["Co je **transgeneze**?","**Vznik taxonu přenosem znaků mezi druhy (zubr evropský – bizon + pratur).**"]
-]);
-vetAdd("vet-bio","bio-",3066,"Biologie A66 – Darwinismus",
-"teze|osobnosti",[
-["Jaké jsou **hlavní teze darwinismu**?","**Společný původ (divergence), náhodná dědičná variabilita, omezené zdroje a boj o přežití (Malthus), gradualismus, přírodní výběr, pohlavní výběr.**"],
-["Jaké **knihy** napsal Darwin?","**O původu druhů přírodním výběrem (1859); O původu člověka a pohlavním výběru (1871).**"],
-["Kdo **dospěl ke stejným závěrům** jako Darwin?","**Alfred Russel Wallace (1858) – společné referáty v Linnéově společnosti.**"],
-["Co jsou **Darwinovy pěnkavy**?","**13 druhů na Galapágách odvozených od jednoho předka podle potravní specializace (dnes Darwinovy tangary).**"],
-["Kdo byli **Darwinovi obhájci a oponenti**?","**Obhájci: T. H. Huxley („Darwinův buldok“), Haeckel; oponent: Richard Owen.**"]
-]);
-vetAdd("vet-bio","bio-",3067,"Biologie A67 – Současný neodarwinismus",
-"neodarwinismus|postneodarwinismus",[
-["Co je **neodarwinismus**?","**Moderní syntetická teorie (J. Huxley 1942; Fisher, Dobzhansky, Mayr) – darwinismus doplněný o Mendelovu genetiku a populační genetiku.**"],
-["Co je **punktuacionalismus**?","**Eldredge a Gould: nespojitá evoluce (přerušované rovnováhy) – změny po speciaci a dlouhá stáze.**"],
-["Co je **genocentrické pojetí** evoluce?","**Dawkins (Sobecký gen): selektována je alela, kritériem je nárůst její frekvence.**"],
-["Co je **evolučně stabilní strategie**?","**Maynard Smith a Price: teorie her – úspěch není maximalizace fitness, ale stabilní strategie.**"]
-]);
-vetAdd("vet-bio","bio-",3068,"Biologie A68 – Základní mechanismy evoluce",
-"mechanismy",[
-["Jaký je **základ evoluce**?","**Změna (mutace, rekombinace) a výběr.**"],
-["Jak působí **náhodné změny**?","**K horšímu je selekce vyřadí, k lepšímu upřednostní, neutrální toleruje.**"],
-["Jaké jsou **hlavní mechanismy evoluce**?","**Selekce (přírodní, pohlavní, rodičovská, umělá), genetický drift, genový tok, mutace, speciace, extinkce.**"],
-["Co je **genetický draft**?","**Svezení se (hitchhiking) – selekce na sousední lokus; selektivní vymetení.**"]
-]);
-vetAdd("vet-bio","bio-",3069,"Biologie A69 – Člověk jako zdroj evolučních změn",
-"vliv člověka",[
-["Jak člověk **ovlivňuje evoluci**?","**Mění prostředí (odlesňování, eroze, znečištění vzduchu, půdy, vody, radioaktivita), fragmentuje ekosystémy, zavádí mutageny, zasahuje do genomů (GMO).**"],
-["Jaký je **efekt fragmentace ekosystémů**?","**Teoreticky podporuje mikroevoluci, ve skutečnosti vede k extinkcím a ztrátě biodiverzity.**"],
-["Proč člověk **zvyšuje genetickou variabilitu**?","**Zaváděním nových genotoxinů (mutagenů).**"]
-]);
-/* Biologie a genetika – okruh B 1–11 (oid 3101+) */
-vetAdd("vet-bio","bio-",3101,"Biologie B1 – Genetika, definice, historie, členění",
-"definice|historie|členění",[
-["Co je **genetika**?","**Nauka o dědičnosti (heredita) a proměnlivosti (variabilita).**"],
-["Co objevil **Mendel**?","**1856–1863: pokusy s hrachem – základní zákony dědičnosti.**"],
-["Co předpověděli **Sutton a Boveri** (1902)?","**Chromozomovou teorii dědičnosti.**"],
-["Co ukázal **T. H. Morgan** (1910)?","**Geny jsou na chromozomech (Drosophila).**"],
-["Kdo prokázal, že **DNA je nositelem genů**?","**Avery a spol. (1944).**"],
-["Kdo objevil **strukturu DNA**?","**Watson, Crick, Wilkins, Franklinová (1953).**"],
-["Co objevili **Jacob a Monod** (1961)?","**Operonový model regulace genové exprese u bakterií.**"],
-["Kdo vynalezl **sekvenování a PCR**?","**Sanger (1977, sekvenování); Mullis (1986, PCR).**"],
-["Který **genom** byl sekvenován jako první (virus, eubakterie, eukaryot)?","**Fág φX174 (1977), Haemophilus influenzae (1995), Saccharomyces cerevisiae (1996).**"],
-["Kdy byla naklonována **ovce Dolly** a sekvenován **lidský genom**?","**Dolly 1997; lidský genom „working draft“ 2001.**"],
-["Jak se **dělí genetika**?","**Klasická (mendelismus, nemendelistická dědičnost, kvantitativní znaky), molekulární a populační.**"]
-]);
-vetAdd("vet-bio","bio-",3102,"Biologie B2 – Nukleové kyseliny: stavba, typy, konformace",
-"stavba|typy",[
-["Z čeho se skládá **nukleotid**?","**Fosfát + pentóza (ribóza/deoxyribóza) + dusíkatá báze; nukleosid = cukr + báze.**"],
-["Které jsou **purinové a pyrimidinové báze**?","**Puriny: A, G; pyrimidiny: C, T (DNA), U (RNA).**"],
-["Jaká vazba spojuje **nukleotidy**?","**Fosfodiesterová (5′ fosfát jednoho s 3′ OH druhého).**"],
-["Čím se liší **DNA od RNA** chemicky?","**DNA má deoxyribózu a thymin, RNA ribózu a uracil.**"],
-["Jaké jsou **typy RNA**?","**tRNA, rRNA, mRNA, siRNA/miRNA, ribozymová, virová.**"],
-["Jak se **množí NK**?","**Replikace (DNA → DNA), transkripce (DNA → RNA), translace (RNA → protein).**"]
-]);
-vetAdd("vet-bio","bio-",3103,"Biologie B3 – Nukleové kyseliny: funkce jednotlivých typů",
-"RNA|DNA",[
-["Jaká je **struktura tRNA**?","**~80 nt, částečně dvouvláknová – jetelový list s antikodonem a místem vazby AK.**"],
-["Co je **rRNA** a jaké je její zastoupení?","**Ribozomální RNA; 70–80 % buněčné RNA, součást ribozomů.**"],
-["Co dělá **mRNA**?","**Přenáší informaci z DNA k ribozomům (matrice pro translaci).**"],
-["Co jsou **siRNA a miRNA**?","**Krátké (21–23 nt) interferující RNA – tlumení genové exprese (RNA-silencing).**"],
-["Jaká je **struktura DNA**?","**Pravotočivá antiparalelní dvoušroubovice; A–T dva vodíkové můstky, C–G tři; 10 bp na otočku.**"],
-["Kolik % buňky tvoří **DNA a RNA**?","**DNA ~1 %, RNA ~6 %.**"]
-]);
-vetAdd("vet-bio","bio-",3104,"Biologie B4 – Univerzální genetický kód",
-"kodon|výjimky",[
-["Kolik má **genetický kód** kodonů?","**64 kodonů: 61 kóduje AK, 3 stopkodony (UAA, UAG, UGA).**"],
-["Který kodon je **iniciační**?","**AUG – metionin (u bakterií N-formylmetionin) + start translace.**"],
-["Co je **univerzální** na kódu?","**U většiny organismů mají kodony stejný význam; existují výjimky (mitochondrie).**"],
-["Co kóduje UGA a UAG výjimečně?","**UGA selenocystein (SeCys), UAG pyrolysin (Pyl) u některých organismů.**"],
-["Co je **degenerace** kódu?","**Jedna AK může být kódována více kodony.**"]
-]);
-vetAdd("vet-bio","bio-",3105,"Biologie B5 – Buněčný genom a genomika",
-"lidský genom|jiné genomy",[
-["Co je **buněčný genom**?","**Veškerá DNA buňky (genová i negenová).**"],
-["Jak velký je **lidský genom**?","**~3000 Mb, ~20 000 genů kódujících proteiny, několik tisíc genů pro RNA.**"],
-["Kolik % genomu **sdílejí dva lidé**?","**99,5 %.**"],
-["Co ukázal **projekt ENCODE**?","**Přepisuje se i ~75 % negenové DNA (regulační oblasti).**"],
-["Jaký je **genom E. coli**?","**4,6 Mb, ~2350 genů.**"]
-]);
-vetAdd("vet-bio","bio-",3106,"Biologie B6 – Gen, negenové oblasti DNA",
-"gen|alela|negenová DNA",[
-["Co je **gen**?","**Úsek polynukleotidu s informací pro polypeptid nebo funkční RNA.**"],
-["Jak vypadá **strukturní gen eukaryot**?","**Exony (kódující) a introny (nekódující); primární transkript prochází sestřihem.**"],
-["Co je **alela**, **lokus**?","**Alela: konkrétní forma genu; lokus: místo genu na chromozomu.**"],
-["Jaký je rozdíl mezi **homozygotem a heterozygotem**?","**Homozygot: stejné alely (AA, aa); heterozygot: různé (Aa).**"],
-["Co je **neúplná dominance (semidominance)**?","**Dominantní alela se projeví odlišně v homozygotní a heterozygotní sestavě.**"],
-["Co patří do **negenových oblastí DNA**?","**Regulační sekvence, transpozony, retroelementy (SINE, LINE), repetitivní DNA (mikro-, minisatelity).**"],
-["Kolik je **negenové DNA** u člověka?","**Cca 42 % (u savců až 90 %).**"]
-]);
-vetAdd("vet-bio","bio-",3107,"Biologie B7 – Prokaryotické (bakteriální) chromozomy",
-"chromozom|plazmid",[
-["Jak vypadá **bakteriální chromozom**?","**Jeden kružnicový chromozom v nukleoidu, téměř holá DNA, sbalená HLP (histone-like) proteiny.**"],
-["Co jsou **plazmidy**?","**Malé kružnicové DNA, nezbytné pro přežití nejsou, mohou nést rezistenci k antibiotikům.**"],
-["Kde začíná **replikace** bakterií?","**V jednom replikačním počátku (ori).**"]
-]);
-vetAdd("vet-bio","bio-",3108,"Biologie B8 – Mitochondriální a chloroplastové chromozomy",
-"mtDNA|cpDNA|maternální dědičnost",[
-["Jak vypadá **lidská mtDNA**?","**Kružnicová, 16 569 bp: 13 genů proteinů, 2 rRNA, 22 tRNA; 5–10 kopií na mitochondrii.**"],
-["Proč je mtDNA **dědičná po matce**?","**Vajíčko má ~100 000 mitochondrií; mitochondrie spermie jsou po oplození ubikvitinované a zničeny v proteasomech.**"],
-["Jaký je **chloroplastový genom**?","**Až 180 000 bp, 20–80 kopií, kóduje rRNA, tRNA a ~100 proteinů; maternální dědičnost.**"]
-]);
-vetAdd("vet-bio","bio-",3109,"Biologie B9 – Eukaryotické chromozomy, jaderný genofor",
-"kondenzace|centromera telomera|polytenní",[
-["Jaké jsou **specifické sekvence chromozomu**?","**Replikační počátky, centromera (kinetochor) a telomery (repetice chránící konce).**"],
-["Co je **telomerasa**?","**Dosyntetizuje repetice na koncích chromozomů; řeší problém konce váznoucího řetězce.**"],
-["Co je **nukleosom**?","**Histonový oktamer (2×H2A, H2B, H3, H4) + 146 bp DNA (celkem ~200 bp).**"],
-["Jaké jsou **stupně kondenzace**?","**1. nukleosomy (korálky); 2. 30nm vlákno (histon H1); 3. smyčky; 4. mitotický chromozom (50 000× kratší).**"],
-["Co jsou **polytenní chromozomy**?","**Obrovské vícevláknové chromozomy po opakované replikaci (slinné žlázy larev dvoukřídlých); disky a pufy (Balbianiho prstence).**"],
-["Jak se dělí **lidské chromozomy**?","**Denverská klasifikace – skupiny A–G podle velikosti a polohy centromery.**"]
-]);
-vetAdd("vet-bio","bio-",3110,"Biologie B10 – Transpozice prokaryot, transpozony",
-"transpozice",[
-["Co je **transpozice**?","**Přesun DNA sekvence z jednoho místa genomu na jiné (inter- nebo intramolekulární).**"],
-["Jaké jsou **bakteriální transpozony**?","**IS-elementy (jen geny pro transpozici) a Tn-elementy (navíc geny např. pro rezistenci).**"],
-["Jaký je **efekt transpozice**?","**Zpravidla inaktivace genu, do kterého se vloží.**"],
-["Jaké typy transpozice mají **prokaryota**?","**Konzervativní a replikativní.**"]
-]);
-vetAdd("vet-bio","bio-",3111,"Biologie B11 – Transpozice eukaryot, retroelementy",
-"genom člověka|retroelementy|vliv",[
-["Jaké je **složení lidského genomu**?","**Exony 1 %, introny a regulace 25 %, transpozony 44 % (LINE 20, SINE 13, LTR 8, DNA transpozony 3), repetice 15 %, jedinečné nekódující 15 %.**"],
-["Co jsou **endogenní retroviry (LTR retrotranspozony)**?","**Zbytky retrovirů integrované v genomu jako provirus; inaktivní v zárodečných buňkách se dědí.**"],
-["Co je **LINE a SINE**?","**LINE: kódují reverzní transkriptázu; SINE: bez enzymu (využívají LINE), např. ALU (~300 bp, 10,7 % genomu).**"],
-["Příklady **DNA transpozonů**?","**VSG geny trypanozom, P-elementy drosophil, elementy McClintockové (zbarvení kukuřice).**"],
-["Jaký je **vliv transpozonů na evoluci**?","**Mutagenita (poškození genů, regulací), přestavby chromozomů, duplikace genetické informace.**"]
-]);
-/* Biologie a genetika – okruh B 12–21 */
-vetAdd("vet-bio","bio-",3112,"Biologie B12 – Repetitivní DNA (mikrosatelity, minisatelity)",
-"mikrosatelity|minisatelity",[
-["Co jsou **mikrosatelity (STR, SSR)**?","**Krátké (2–6 bp) tandemové repetice; vysoce mutačně proměnlivé; nejčastěji (AC)n u savců.**"],
-["Co jsou **minisatelity (VNTR)**?","**Delší (15–35 bp) tandemové repetice s variabilním počtem opakování; základ DNA fingerprintingu.**"],
-["K čemu se **využívají**?","**Identifikace jedinců, populací, druhů, testy paternity.**"],
-["Jaká je **funkce** satelitů?","**Váží regulační proteiny (enhancery) a ovlivňují genovou expresi.**"]
-]);
-vetAdd("vet-bio","bio-",3113,"Biologie B13 – DNA barcoding a detekce biodiverzity",
-"princip",[
-["Co je **DNA barcoding**?","**Identifikace druhu podle krátké konzervativní sekvence DNA (jako čárový kód).**"],
-["Které **geny** se používají?","**16S rRNA pro bakterie a archea, 18S rRNA pro eukaryota, další konzervativní úseky.**"],
-["Co je **metabarcoding**?","**Paralelní sekvenování směsi DNA z prostředí (HTS) – hodnocení biodiverzity celých společenstev.**"],
-["Co ukázal barcoding o prokaryotech?","**Minimálně 10 mil. druhů, popsáno jen ~14 000.**"]
-]);
-vetAdd("vet-bio","bio-",3114,"Biologie B14 – Cytogenetika, karyotyp, vyšetření chromozomů, FISH",
-"karyotyp|morfologie|metody",[
-["Co je **karyotyp a idiogram**?","**Karyotyp: soubor chromozomů druhu/jedince seřazený podle velikosti; idiogram: schematický obraz.**"],
-["Co je **euchromatin a heterochromatin**?","**Euchromatin: málo kondenzovaný, transkripčně aktivní; heterochromatin: silně kondenzovaný, inaktivní.**"],
-["Jak se dělí chromozomy podle **polohy centromery**?","**Metacentrické, submetacentrické, akrocentrické, telocentrické; ramena p (krátké) a q (dlouhé).**"],
-["Jak se připraví **vyšetření karyotypu**?","**Kultivace lymfocytů (fytohemaglutinin stimuluje mitózu) → kolchicin zastaví metafázi → hypotonizace → barvení (Giemsa).**"],
-["Co je **G-pruhování**?","**Trypsin + Giemsa; tmavé pruhy bohaté na A–T, světlé na C–G.**"],
-["Co je **FISH**?","**Fluorescenční in situ hybridizace – fluorescenčně značená sonda váže komplementární úsek; detekuje geny i v nedělících se jádrech.**"],
-["Proč je **vyšší riziko** u starších matek?","**Nondisjunkce v meióze roste s věkem (po 35 letech) – doporučeno prenatální vyšetření.**"],
-["Jaké jsou **důsledky chromozomových změn**?","**Spontánní potraty, vývojové vady, mentální retardace, poruchy reprodukce.**"]
-]);
-vetAdd("vet-bio","bio-",3115,"Biologie B15 – Změny počtu chromozomů (euploidie, aneuploidie)",
-"euploidie|aneuploidie|syndromy",[
-["Co je **nondisjunkce**?","**Chybný rozchod chromozomů v meióze – příčina změn počtu.**"],
-["Co je **euploidie vs. aneuploidie**?","**Euploidie: změna počtu celých sad (polyploidie); aneuploidie: změna počtu jednotlivých chromozomů (2n±1).**"],
-["Co je **autopolyploidie a allopolyploidie**?","**Auto: zmnožení sad jednoho druhu (brambor 4n); allo: sady od více druhů (pšenice 6n).**"],
-["Kde je **polyploidie** častá?","**U rostlin (~80 % krytosemenných); u živočichů vzácná (ryby, obojživelníci).**"],
-["Jak vzniká **triploidní lín**?","**Chladový šok – oocyt si ponechá pólové tělísko (2n) + spermie (n) → 3n; sterilní, větší.**"],
-["Co je **Downův syndrom**?","**Trisomie 21 (47, +21), četnost 1/700.**"],
-["Co je **Edwardsův a Patauův syndrom**?","**Trisomie 18 (1/5000) a 13 (1/15 000) – těžké vady, většina dětí umírá v prvním roce.**"],
-["Co je **Turnerův syndrom**?","**45, X0 – ženy, neplodné, málo vyvinuté sekundární pohlavní znaky, intelekt v normě.**"],
-["Co je **Klinefelterův syndrom**?","**47, XXY – muži, neplodní, gynekomastie, malá varlata, 1/2000.**"],
-["Co je **trisomie X (metafemale)**?","**47, XXX – ženy, často bez příznaků, vysoký vzrůst, snížená plodnost.**"],
-["Co je **Jacobsův syndrom**?","**47, XYY – muži, vysoký vzrůst, akné, zpravidla fenotypově normální.**"]
-]);
-vetAdd("vet-bio","bio-",3116,"Biologie B16 – Strukturální aberace chromozomů",
-"typy|syndromy",[
-["Jaké jsou **typy strukturních aberací**?","**Delece, duplikace, inverze, inzerce, translokace.**"],
-["Co je **delece**?","**Chybí část chromozomu (terminální na konci, intersticiální uvnitř ramene).**"],
-["Co je **inverze**?","**Vyštěpení, otočení a začlenění úseku – pericentrická (zahrnuje centromeru), paracentrická.**"],
-["Co je **translokace**?","**Přesun části chromozomu na jiný – balancovaná/nebalancovaná, reciproká, robertsonská.**"],
-["Co je **robertsonská translokace**?","**Fúze dvou akrocentrických chromozomů po ztrátě krátkých ramen; počet chromozomů nižší, genetická informace zachována.**"],
-["Co je **syndrom cri du chat**?","**Delece krátkého raménka chromozomu 5; pláč podobný mňoukání, mikrocefalie, těžká retardace.**"],
-["Co je **DiGeorgův syndrom**?","**Delece 22q11; hypoplazie brzlíku a příštítných tělísek, vady srdce, rozštěpy.**"]
-]);
-vetAdd("vet-bio","bio-",3117,"Biologie B17 – Jaderný kompartment, jaderný skelet",
-"jádro",[
-["Z čeho se skládá **jaderný obal**?","**Dvě membrány s jadernými póry (transport), vnější navazuje na ER.**"],
-["Co je **jaderná lamina**?","**Síť laminů (A, B, C – střední filamenta) pod vnitřní membránou; opora jádra, kotvení chromatinu.**"],
-["Co je **jadérko**?","**Oblast aktivní transkripce rRNA a sestavování ribozomů; v interfázi.**"],
-["Jak je **chromatin v jádře** uspořádán?","**Každý chromozom má své území; lamina kotví heterochromatin k jadernému obalu.**"]
-]);
-vetAdd("vet-bio","bio-",3118,"Biologie B18 – Plazmidy",
-"typy|význam",[
-["Co jsou **plazmidy**?","**Mimochromozomové kružnicové dsDNA bakterií a nižších eukaryot nesoucí fakultativní geny.**"],
-["Co je **F plazmid**?","**Fertilitní – kóduje pilus a umožňuje konjugaci (horizontální přenos genů).**"],
-["Co je **R plazmid**?","**Nese geny rezistence k antibiotikům a těžkým kovům.**"],
-["Co jsou **Col a Ti plazmidy**?","**Col: kódují koliciny usmrcující jiné bakterie; Ti: přenos do rostlinných buněk – nádory.**"],
-["Jak se plazmidy **využívají**?","**Vektory pro klonování DNA.**"]
-]);
-vetAdd("vet-bio","bio-",3119,"Biologie B19 – Ribozomy, polysomy",
-"stavba|místa",[
-["Jaká je **velikost ribozomů**?","**Prokaryota 70S (50S + 30S); eukaryota 80S (60S + 40S).**"],
-["Z čeho se skládá **ribozom**?","**rRNA a proteiny (cca 1 : 1).**"],
-["Jaká jsou **vazebná místa ribozomu**?","**Místo pro mRNA a tRNA místa A (aminoacyl), P (peptidyl), E (exit).**"],
-["Co je **polysom**?","**Řetězec ribozomů na jedné mRNA – současná translace.**"],
-["Kde jsou **ribozomy** v buňce?","**Volné v cytoplazmě, vázané na ER a jaderný obal, v matrix mitochondrií a stromatu chloroplastů.**"]
-]);
-vetAdd("vet-bio","bio-",3120,"Biologie B20 – Exprese genetické informace, centrální dogma",
-"dogma|paměť",[
-["Co je **centrální dogma** molekulární biologie?","**DNA → RNA (transkripce) → protein (translace).**"],
-["Co je **epigenetická informace**?","**Negenová informace – metylace DNA, acetylace histonů, sbalování chromatinu.**"],
-["Jaké vlastnosti musí mít **buněčná paměť**?","**Velká kapacita, stabilita, dostupnost, zdvojitelnost a schopnost doplňování (evoluce).**"]
-]);
-vetAdd("vet-bio","bio-",3121,"Biologie B21 – Transkripce (iniciace, elongace, terminace)",
-"jednotka|iniciace|elongace|terminace",[
-["Z čeho se skládá **transkripční jednotka**?","**Promotor, strukturní gen, terminátor.**"],
-["Jak probíhá **iniciace transkripce**?","**RNA-polymeráza se naváže na promotor, rozvine DNA a od startu syntetizuje RNA na matricovém řetězci.**"],
-["Čím se liší **RNA-polymerázy** prokaryot a eukaryot?","**Bakterie 1 typ (σ-faktor); eukaryota 3 typy (I, II, III) a potřebují transkripční faktory (TFIID, TFIIB).**"],
-["Jakým směrem se **syntetizuje RNA**?","**5′ → 3′, čte se matricový řetězec 3′ → 5′.**"],
-["Co je **terminace**?","**Po přepisu terminátoru se RNA-polymeráza oddělí od DNA.**"]
-]);
-/* Biologie a genetika – okruh B 22–29 */
-vetAdd("vet-bio","bio-",3122,"Biologie B22 – Posttranskripční úpravy RNA",
-"mRNA|rRNA|tRNA",[
-["Jak se upravuje **pre-mRNA** u eukaryot?","**5′ čepička (7-metylguanosin), 3′ polyA ocas (100–200 A), sestřih (splicing) – odstranění intronů.**"],
-["Jaká je **funkce čepičky a polyA**?","**Export z jádra, ochrana před nukleázami, rozpoznání ribozomem.**"],
-["Co je **spliceosom**?","**Komplex snRNP, který vystřihuje introny a spojuje exony.**"],
-["Co je **alternativní sestřih**?","**Z jedné pre-mRNA vznikají různé mRNA (např. IgM).**"],
-["Jak vzniká **rRNA**?","**V jadérku z pre-rRNA (procesom); prokaryota 3 druhy, eukaryota 4 druhy rRNA.**"],
-["Jak se upravuje **tRNA**?","**Odstranění vedoucí sekvence, metylace bazí, vystřižení intronů, přidání CCA na 3′ konec.**"],
-["Proč prokaryota **nemají posttranskripční úpravu**?","**Nemají introny; translace začíná přímo na vznikající mRNA.**"]
-]);
-vetAdd("vet-bio","bio-",3123,"Biologie B23 – Translace, proteosyntéza",
-"kód|aparát|iniciace|elongace|terminace",[
-["Jaké **vlastnosti** má genetický kód?","**Tripletový, nepřekrývající se, degenerovaný (redundantní), jednoznačný, univerzální.**"],
-["Co je **polycistronická mRNA**?","**Prokaryota: jedna mRNA kóduje více polypeptidů (operon).** ¶ Eukaryota: monocistronická."],
-["Co dělá **aminoacyl-tRNA-syntetáza**?","**Napojí správnou AK na tRNA (20 enzymů); energie vazby se využije na peptidovou vazbu.**"],
-["Jak probíhá **iniciace translace**?","**Iniciační faktory + iniciační tRNA (Met) + mRNA na malé podjednotce → připojí se velká podjednotka (GTP).**"],
-["Jak probíhá **elongace**?","**tRNA vstoupí do místa A, peptidyltransferáza (23S rRNA – ribozym) vytvoří peptidovou vazbu, translokace A → P → E; elongační faktory a GTP.**"],
-["Jak probíhá **terminace**?","**Stopkodon (UAA, UAG, UGA) rozpozná uvolňovací faktor (ne tRNA) → polypeptid se uvolní.**"],
-["Kde translace probíhá?","**V cytoplazmě na ribozomech (volné a vázané na ER).**"]
-]);
-vetAdd("vet-bio","bio-",3124,"Biologie B24 – Posttranslační modifikace proteinů",
-"modifikace|chaperony",[
-["Jaké jsou **posttranslační modifikace**?","**Deformylace, odštěpení AK a peptidů, metylace, fosforylace, glykosylace, disulfidové můstky, odstranění signální sekvence.**"],
-["Co jsou **chaperony**?","**Proteiny (např. HSP) pomáhající správnému skládání a bránící nežádoucím vazbám.**"],
-["Jaký je **význam modifikací**?","**Biologická funkčnost proteinu; vznik sekundární, terciární a kvartérní struktury.**"]
-]);
-vetAdd("vet-bio","bio-",3125,"Biologie B25 – Regulace genové exprese u prokaryot",
-"operon",[
-["Co jsou **konstitutivní a adaptivní geny**?","**Konstitutivní: trvale exprimované; adaptivní: regulované na úrovni transkripce.**"],
-["Co je **operon**?","**Skupina genů řízená společným promotorem a operátorem, přepisovaná do jedné mRNA.**"],
-["Jak působí **represor**?","**Alosterický protein; navázaný na operátor zastaví transkripci.**"],
-["Jak se regulují **katabolické a anabolické enzymy**?","**Katabolické: indukce substrátem; anabolické: represe konečným produktem.**"],
-["Co je **riboswitch (aptamerová funkce mRNA)**?","**mRNA váže malou molekulu a mění konformaci → reguluje expresi.**"]
-]);
-vetAdd("vet-bio","bio-",3126,"Biologie B26 – Regulace genové exprese u eukaryot",
-"úrovně",[
-["Na jakých **úrovních** se reguluje eukaryotní exprese?","**Genom (chromatin, metylace), transkripce, posttranskripční (sestřih), transport mRNA, translace, posttranslační (proteolýza).**"],
-["Jak ovlivňují **acetylace histonů a metylace DNA** expresi?","**Acetylace histonů dekondenzuje chromatin (aktivace); metylace DNA gen vypíná.**"],
-["Co je **TATA box a Inr**?","**Promotorové sekvence, kam se vážou transkripční faktory (TFIID, TFIIB); Inr je nejjednodušší funkční promotor.**"],
-["Co jsou **enhancery a silencery**?","**Enhancery zesilují transkripci, silencery tlumí.**"],
-["Co je **alternativní sestřih**?","**Více různých mRNA z jednoho genu (např. IgM).**"],
-["Jak se **degradují proteiny**?","**Ubikvitinace → proteasom (ATP).**"]
-]);
-vetAdd("vet-bio","bio-",3127,"Biologie B27 – RNA-silencing, siRNA",
-"RNAi|siRNA|miRNA",[
-["Co je **RNA interference**?","**Sekvenčně specifické umlčení genu homologní dsRNA (21–23 nt).**"],
-["Co dělá **Dicer**?","**RNA endonukleáza štěpící dsRNA na siRNA/miRNA.**"],
-["Co je **RISC**?","**RNA-induced silencing complex: siRNA + endonukleáza; naváže se na mRNA a degraduje ji.**"],
-["Čím se liší **siRNA a miRNA**?","**siRNA: obrana proti virům a transpozonům; miRNA: regulace běžných genů (cca 1/3 lidských genů).**"],
-["Jaké je **terapeutické využití**?","**Potlačení mutovaných genů a virů (první úspěch 2004 – myš se spinocerebelární ataxií).**"]
-]);
-vetAdd("vet-bio","bio-",3128,"Biologie B28 – Ubikvitinace",
-"princip|enzymy",[
-["Co je **ubikvitinace**?","**Značení proteinů k degradaci: alespoň 4 ubikvitiny → proteasom; vyžaduje ATP, jen u eukaryot.**"],
-["Jak probíhá **kaskáda enzymů E1, E2, E3**?","**E1 aktivuje ubikvitin, E2 ho přenáší, E3 (ubikvitin-ligáza, stovky typů) zajišťuje specifitu a připojí další ubikvitiny.**"],
-["Co dělá **proteasom**?","**Odštěpí ubikvitiny (recyklace) a štěpí protein na krátké peptidy.**"],
-["K čemu jsou **inhibitory proteasomu**?","**Léčba nádorů (inhibice NF-κB), regulace zánětu.**"],
-["Co jsou **DUB**?","**Deubikvitinující enzymy – chrání omylem označené proteiny.**"]
-]);
-vetAdd("vet-bio","bio-",3129,"Biologie B29 – Epigenetika, epigenetické značky, genomový imprinting",
-"epigenetika|imprinting",[
-["Co je **epigenetika**?","**Studium stabilních (dědivých) změn genové exprese bez změny sekvence DNA.**"],
-["Které jsou **epigenetické značky**?","**Metylace DNA (inhibice), modifikace histonů (acetylace, metylace, ubikvitinace, fosforylace), nekódující RNA.**"],
-["Co jsou **writers, readers, erasers**?","**Enzymy/proteiny: writers připojují značky, readers je čtou, erasers je odstraňují.**"],
-["Co je **genomový imprinting**?","**Alela se chová různě podle původu (mateřská/otcovská) – metylace při gametogenezi.**"],
-["Příklady **imprintingu u člověka**?","**Mikrodelece 15q11–q13: otcovská delece → Prader-Willi (obezita, retardace); mateřská → Angelman (smích, ataxie).**"],
-["Příklad **imprintingu u hybridů**?","**Mezek (osel × kobyla) vs. mula; liger (lev × tygřice) vs. tigon.**"]
-]);
-/* Biologie a genetika – okruh B 30–37 */
-vetAdd("vet-bio","bio-",3130,"Biologie B30 – Replikace DNA: průběh",
-"princip|vidlička|konec|telomery",[
-["Jaký je **princip replikace**?","**Semikonzervativní: každý řetězec slouží jako matrice pro komplementární nové vlákno; vznikají 2 identické molekuly.**"],
-["Jak začíná **replikace**?","**Iniciační proteiny se vážou na replikační počátek (bohatý na A–T), helikáza rozvíjí DNA, SSB proteiny brání zpětnému spárování, topoizomeráza uvolňuje nadšroubovicové vinutí.**"],
-["Proč je replikační počátek bohatý na **A–T**?","**Dvě vodíkové vazby – snadněji se rozpojí.**"],
-["Co je **replikační vidlička**?","**Místo rozvinutí DNA (tvar Y), kde pracuje replikační aparát.**"],
-["Co dělá **DNA-polymeráza a primáza**?","**Polymeráza syntetizuje DNA vždy 5′ → 3′ (+ proofreading); primáza vytvoří RNA primer (~10 nt) pro start.**"],
-["Co je **vedoucí a váznoucí řetězec**?","**Vedoucí: kontinuálně, 1 primer; váznoucí (opožďující): po částech – Okazakiho fragmenty (každý s vlastním primerem).**"],
-["Jak dlouhé jsou **Okazakiho fragmenty**?","**Prokaryota 1000–2000 b, eukaryota 100–200 b.**"],
-["Jak se **spojí fragmenty**?","**RNA primery odstraní nukleáza, mezery dosyntetizuje opravná polymeráza, ligáza spojí fragmenty.**"],
-["Proč se **zkracují telomery**?","**Poslední primer váznoucího řetězce nemá templát → konec chromozomu se při každé replikaci zkrátí.**"],
-["Co dělá **telomeráza**?","**Dosyntetizuje telomerické repetice podle vlastní RNA matrice; aktivní v kmenových a nádorových buňkách (HeLa).**"],
-["Jaká je **rychlost** replikace?","**Prokaryota ~1000 b/s s jedním počátkem; eukaryota ~100 b/s s mnoha počátky (člověk ~10 000).**"]
-]);
-vetAdd("vet-bio","bio-",3131,"Biologie B31 – Replikace DNA: oprava chyb",
-"zdroje chyb|reparace",[
-["Jaká je **chybovost polymerázy** a jak se zlepšuje?","**Cca 1 chyba na 10^7 bp; proofreading (3′→5′ exonukleáza) a mismatch repair snižují na ~10^-9.**"],
-["Co je **proofreading**?","**Polymeráza kontroluje poslední připojený pár a chybný nukleotid odstraní 3′→5′ nukleázovou aktivitou.**"],
-["Jaké jsou **spontánní poškození DNA**?","**Depurinace, deaminace cytosinu na uracil, UV – tyminové dimery.**"],
-["Jak funguje **mismatch repair**?","**Rozpozná chybně spárovaný nový řetězec, nukleáza vystřihne chybnou část, polymeráza ji dosyntetizuje, ligáza zacelí.**"],
-["Proč je DNA **dobře opravitelná**?","**Má dva řetězce – druhý je templát.**"]
-]);
-vetAdd("vet-bio","bio-",3132,"Biologie B32 – Replikace DNA: helikáza, polymeráza, primáza, nukleáza, ligáza",
-"enzymy",[
-["Co dělá **DNA-helikáza**?","**Rozvíjí dvoušroubovici za hydrolýzy ATP.**"],
-["Co dělá **DNA-polymeráza**?","**Syntetizuje DNA z dNTP ve směru 5′ → 3′, potřebuje matrici a primer (3′ konec).**"],
-["Co dělá **DNA-primáza**?","**RNA-polymeráza syntetizující krátký RNA primer.**"],
-["Jaký je rozdíl mezi **exonukleázou a endonukleázou**?","**Exonukleáza štěpí od konců, endonukleáza uvnitř řetězce.**"],
-["Co dělá **DNA-ligáza**?","**Spojuje fragmenty fosfodiesterovou vazbou (Okazakiho fragmenty).**"]
-]);
-vetAdd("vet-bio","bio-",3133,"Biologie B33 – Replikace DNA: prokaryota vs. eukaryota",
-"rozdíly",[
-["Kolik má **replikačních počátků** prokaryota a eukaryota?","**Prokaryota 1 (kružnicový chromozom); eukaryota mnoho (člověk cca 10 000).**"],
-["Jak se liší **rychlost a Okazakiho fragmenty**?","**Prokaryota 1000 b/s, fragmenty 1000–2000 b; eukaryota 100 b/s, fragmenty 100–200 b.**"],
-["Jaký je problém **lineárních chromozomů**?","**Zkracování konců – řeší telomery a telomeráza; kružnicová DNA prokaryot problém nemá.**"],
-["Kde replikace probíhá?","**Prokaryota v cytoplazmě; eukaryota v jádře (a v mitochondriích, chloroplastech).**"]
-]);
-vetAdd("vet-bio","bio-",3134,"Biologie B34 – Mutace, mutageneze",
-"dělení|mutageny",[
-["Co je **mutace**?","**Změna genotypu oproti normálu.**"],
-["Jak se dělí mutace **podle vzniku**?","**Spontánní (chyba replikace/reparace, ~10^-7) a indukované (mutageny).**"],
-["Jak se dělí mutace **podle úrovně**?","**Genové, chromozomové, genomové.**"],
-["Jak se dělí mutace **podle buněk**?","**Somatické (nepřenášejí se, nádory) a gametické (přenos do potomstva).**"],
-["Jak se dělí mutace **podle významu pro evoluci**?","**Výhodné, nevýhodné, neutrální.**"],
-["Jaké jsou **mutageny**?","**Fyzikální (UV, ionizující záření), chemické (alkylační látky, benzo(a)pyren, interkalátory), biologické (viry, transpozony).**"],
-["Co jsou **promutageny**?","**Neškodné látky, mutagenní až po metabolické aktivaci.**"],
-["Co je **karcinogeneze**?","**Poškození DNA karcinogeny → nádorová transformace.**"]
-]);
-vetAdd("vet-bio","bio-",3135,"Biologie B35 – Genové mutace",
-"bodové mutace|posun",[
-["Co jsou **bodové mutace**?","**Změny jednoho nukleotidu (substituce).**"],
-["Jaký je rozdíl mezi **tranzicí a transverzí**?","**Tranzice: purin ↔ purin nebo pyrimidin ↔ pyrimidin; transverze: purin ↔ pyrimidin.**"],
-["Co je **adice (inzerce) a delece**?","**Přidání/ztráta nukleotidů; počet nedělitelný 3 → posun čtecího rámce (frameshift), násobek 3 → prodloužení/zkrácení bez posunu.**"],
-["Jaké jsou **následky substituce**?","**Podle pozice v kodonu: tichá, záměnná (missense), nesmyslná (nonsense).**"]
-]);
-vetAdd("vet-bio","bio-",3136,"Biologie B36 – Metody molekulární biologie",
-"izolace NK|kvantifikace|elektroforéza",[
-["Jak se **izolují nukleové kyseliny**?","**Rozrušení stěn (lysozym, detergenty), odstranění kontaminant (proteinázy, nukleázy), fenolová extrakce + precipitace ethanolem, nebo adsorpce na silikát (kity).**"],
-["Jak se **kvantifikuje NK** spektrofotometricky?","**Absorbance při 260 nm; čistota z poměru A260/A280 (proteiny snižují, RNA zvyšuje).**"],
-["Jak funguje **fluorescenční detekce**?","**Interkalační barviva (EtBr, SybrGreen) fluoreskují pod UV úměrně množství NK; informují i o fragmentaci.**"],
-["Jaké **enzymy** se používají?","**Polymerázy (reverzní transkriptáza → cDNA), nukleázy (exo-, endonukleázy), ligázy, metylázy, kinázy.**"],
-["Jak funguje **elektroforéza NK**?","**Záporně nabité NK putují v elektrickém poli k anodě; menší fragmenty rychleji; agaróza 100–50 000 bp, polyakrylamid 10–1000 bp.**"],
-["Jak určíme **velikost fragmentů**?","**Srovnáním s velikostním standardem na gelu.**"]
-]);
-vetAdd("vet-bio","bio-",3137,"Biologie B37 – PCR (polymerázová řetězová reakce)",
-"princip|fáze|směs|využití",[
-["Co je **PCR**?","**Metoda in vitro pro amplifikaci vybraného úseku DNA (Mullis 1983, Nobelova cena).**"],
-["Jaké jsou **tři fáze cyklu PCR**?","**Denaturace (94–95 °C), nasedání primerů – annealing (55–65 °C), elongace (72 °C).**"],
-["Co obsahuje **reakční směs**?","**Templátová DNA, dva primery (10–30 nt), dNTP, Mg2+, termostabilní polymeráza (Taq), pufr.**"],
-["Odkud pochází **Taq polymeráza**?","**Z Thermus aquaticus (horké prameny); odolá 95 °C.**"],
-["Kolik kopií vznikne?","**2^n po n cyklech (exponenciálně).**"],
-["Jak se **detekuje produkt**?","**Elektroforézou.**"],
-["K čemu se PCR **využívá**?","**Diagnostika patogenů, prenatální diagnostika, detekce mutací, sekvenování, klonování, forenzní analýza.**"]
-]);
-/* Biologie a genetika – okruh B 38–45 */
-vetAdd("vet-bio","bio-",3138,"Biologie B38 – DNA fingerprinting, RFLP",
-"restriktázy|RFLP|využití",[
-["Co jsou **restrikční endonukleázy**?","**Bakteriální enzymy štěpící dsDNA sekvenčně specificky v restrikčním místě; chrání bakterii před fágy (vlastní DNA chrání metylace).**"],
-["Co je **RFLP**?","**Polymorfismus délek restrikčních fragmentů – různé sekvence DNA mají různá restrikční místa → jiný soubor fragmentů.**"],
-["Jak probíhá **RFLP analýza**?","**Izolace DNA (nebo PCR amplifikace úseku) → štěpení restrikčním enzymem → gelová elektroforéza → porovnání vzorce.**"],
-["Co je **DNA fingerprinting**?","**Profil DNA jedince (RFLP, minisatelity VNTR, mikrosatelity STR).**"],
-["K čemu se využívá?","**Identifikace jedinců a druhů, testy paternity, kriminalistika, diagnostika chorob, příbuznost.**"],
-["Jaké **další metody** polymorfismu existují?","**AFLP, SSLP, CFLP, SSCP, DSCP.**"]
-]);
-vetAdd("vet-bio","bio-",3139,"Biologie B39 – Sekvenování DNA",
-"Sanger|NGS|využití",[
-["Co je **sekvenování**?","**Stanovení pořadí nukleotidů v DNA.**"],
-["Jaký je **princip Sangerovy metody**?","**Syntéza DNA s malým množstvím dideoxynukleotidů (ddNTP) bez 3′-OH – blokují prodlužování; vzniká soubor fragmentů končících danou bází; elektroforéza podle délky.**"],
-["Jak funguje **automatické sekvenování**?","**Čtyři fluorescenčně značené ddNTP, kapilární elektroforéza, laserová detekce fluorescence.**"],
-["Co je **NGS (HTS)**?","**Next generation sequencing – masivní paralelní sekvenování milionů fragmentů; metagenomika.**"],
-["K čemu se sekvenování využívá?","**Fylogenetika (rRNA), antropologie (mtDNA, Y), forenzní věda, GMO, diagnostika, genová terapie.**"]
-]);
-vetAdd("vet-bio","bio-",3140,"Biologie B40 – Klonování DNA",
-"klon|vektor|postup",[
-["Co je **klon**?","**Soubor geneticky identických buněk nebo organismů ze společného předka.**"],
-["Jaké **typy klonování** existují?","**Embryonální (jednovaječná dvojčata), transnukleární (přenos jádra somatické buňky), molekulární (klonování DNA).**"],
-["Co je **rekombinantní DNA**?","**Cizí DNA spojená s klonovacím vektorem.**"],
-["Co je **klonovací vektor**?","**Kružnicová DNA schopná autonomní replikace (plazmid, virus) s restrikčními místy a selekčním markerem.**"],
-["Jaký je **postup klonování DNA**?","**Příprava rekombinantní DNA → přenos do hostitelské buňky → selekce transformantů (např. antibiotikum).**"],
-["K čemu se využívá?","**Izolace a amplifikace genů, heterologní exprese (inzulin), transgenní organismy.**"]
-]);
-vetAdd("vet-bio","bio-",3141,"Biologie B41 – Mendel a Mendelova pravidla",
-"Mendel|pravidla|podmínky",[
-["Kdo byl **Mendel** a s čím experimentoval?","**Brněnský augustinián, pokusy s hrachem (1854–1865); zakladatel genetiky, matematický (statistický) přístup.**"],
-["Jaká jsou **Mendelova pravidla**?","**I. Uniformita F1; II. identita reciprokých křížení; III. čistota vloh a jejich štěpení (segregace); IV. volná kombinovatelnost vloh.**"],
-["Co říká **pravidlo uniformity**?","**Křížením dvou čistých homozygotů vznikají uniformní heterozygotní potomci F1.**"],
-["Jaký je **štěpný poměr F2**?","**Fenotypově 3 : 1 (dominantní : recesivní), genotypově 1 : 2 : 1.**"],
-["Jaké jsou **podmínky platnosti** Mendelových pravidel?","**Monogenní dědičnost, autozomální geny, každý gen na jiném chromozomu (bez vazby).**"],
-["K čemu slouží **χ² test**?","**Ověření shody pozorovaných a očekávaných štěpných poměrů.**"]
-]);
-vetAdd("vet-bio","bio-",3142,"Biologie B42 – Variabilita, fenotyp, genotyp, genofond, znaky",
-"variabilita|genotyp|znaky",[
-["Jaké jsou **zdroje genetické variability**?","**Mutace; rekombinace (crossing-over, volná segregace, kombinace gamet), u bakterií horizontální přenos.**"],
-["Co je **genotyp, fenotyp a genofond**?","**Genotyp: soubor alel jedince; fenotyp: pozorovatelné znaky; genofond: alelový fond populace.**"],
-["Co je **subjektem evoluce**?","**Populace (druh, subspecie), ne jedinec.**"],
-["Jaký je rozdíl mezi **kvalitativními a kvantitativními znaky**?","**Kvalitativní (barva očí) – major geny, málo genů, bez vlivu prostředí; kvantitativní (výška, tlak) – minor geny, desítky genů + prostředí.**"],
-["Co je **penetrace**?","**Podíl jedinců s genotypem, u nichž se fenotyp projeví (1,0 = vždy; neúplná < 1,0).**"],
-["Co je **expresivita**?","**Míra/rozdílnost projevu genu u nositelů (vliv prostředí, modifikující geny; siamská kočka a teplota).**"],
-["Jak vzniká **modré oko**?","**SNP v HERC2 (chr. 15) snižuje expresi OCA2 → méně melaninu; G/G homozygot má oči modré.**"]
-]);
-vetAdd("vet-bio","bio-",3143,"Biologie B43 – Mendelismus, generace křížení (P, F1, F2, B1)",
-"generace",[
-["Co je **P generace**?","**Parentální – dva odlišní homozygoti (AA × aa).**"],
-["Co je **F1 a F2 generace**?","**F1: potomci P generace (heterozygoti Aa); F2: křížení F1 × F1.**"],
-["Co je **B1 (zpětné křížení)**?","**Křížení F1 s rodičem (homozygotem recesivním nebo dominantním); testovací křížení s recesivním homozygotem.**"],
-["Co studuje **mendelismus**?","**Pravidelnou dědičnost kvalitativního znaku: Mendelova pravidla, vazba vloh, vazba na pohlaví, genové interakce.**"]
-]);
-vetAdd("vet-bio","bio-",3144,"Biologie B44 – Genové interakce",
-"typy",[
-["Co jsou **genové interakce**?","**Spolupůsobení 2 a více genů na jednom znaku (porušení monogenní dědičnosti).**"],
-["Co je **epistáze**?","**Gen epistatický potlačuje projev hypostatického; dominantní (dominantní alela) nebo recesivní (recesivní homozygot).**"],
-["Co je **komplementarita**?","**Znak se vytvoří až při přítomnosti dominantních alel obou genů.**"],
-["Co je **kumulativní duplicita**?","**Účinky se sčítají; s dominancí 3 fenotypy, bez dominance 5 fenotypů.**"],
-["Co je **nekumulativní duplicita**?","**Stačí jedna dominantní alela, další intenzitu neovlivní (2 fenotypy).**"],
-["Co je **inhibice**?","**Dominantní alela inhibitoru potlačí jiný gen, sama bez fenotypového efektu.**"],
-["Co jsou **letální geny**?","**Dominantní letální vymizí z populace; recesivní letální přežívá u heterozygotů (umírají aa).**"]
-]);
-vetAdd("vet-bio","bio-",3145,"Biologie B45 – Vazba vloh, Morganovy zákony, chromozomové mapy",
-"vazba|Morgan|mapa",[
-["Co je **vazba genů**?","**Geny na stejném chromozomu se dědí společně (vazbová skupina); porušuje podmínku nezávislého rozchodu.**"],
-["Co jsou **Morganovy zákony**?","**I. Geny jsou na chromozomech uspořádány lineárně; II. počet vazbových skupin = počet párů homologních chromozomů.**"],
-["Co určuje **sílu vazby**?","**Vzdálenost genů: blíže = silnější vazba, méně crossing-overu; vyjadřuje se v centimorganech (1 cM = 1 % rekombinací).**"],
-["Co je **cis a trans fáze**?","**Cis: dominantní alely obou genů na jednom chromozomu (AB/ab); trans: dominantní a recesivní na jednom (Ab/aB).**"],
-["Co je **testovací křížení**?","**Křížení heterozygota s recesivním homozygotem – z fenotypů potomků určíme genotypové kombinace a frekvenci rekombinací.**"]
-]);
-/* Biologie a genetika – okruh B 46–59 */
-vetAdd("vet-bio","bio-",3146,"Biologie B46 – Dědičnost vázaná na pohlaví, podmíněná, ovládaná, ovlivněná",
-"sex-linked|sex-limited|sex-controlled|sex-influenced",[
-["Co je **dědičnost vázaná na pohlaví (sex-linked)**?","**Geny na gonozomech (X, Y); porušuje autozomální podmínku Mendelových pravidel.**"],
-["Co je **holandrická dědičnost**?","**Gen na heterologním úseku Y – dědí se z otce na syny (chlupatost uší).**"],
-["Co je **dědičnost křížem**?","**Gen na X: recesivní alela otce (XY) se projeví u vnuků přes dceru; u hemofilie, barvy očí octomilek.**"],
-["Co je **hemizygot**?","**Jedinec s jednou alelou genu (muž pro X geny) – projeví se i recesivní alela.**"],
-["Co je **neúplná vazba na pohlaví**?","**Geny na homologních částech X a Y – rekombinace je možná, crossing-over je však často blokován.**"],
-["Co je **dědičnost pohlavím podmíněná (sex-limited)**?","**Autozomální geny, projev jen u jednoho pohlaví z anatomických důvodů (kryptorchismus).**"],
-["Co je **dědičnost pohlavím ovládaná (sex-controlled)**?","**Autozomální geny, jejich projev řídí pohlaví – znak jen u jednoho pohlaví (vousy).**"],
-["Co je **dědičnost pohlavím ovlivněná (sex-influenced)**?","**Autozomální geny; v heterozygotní sestavě ovlivněn pohlavím, znak u obou pohlaví (plešatost).**"]
-]);
-vetAdd("vet-bio","bio-",3147,"Biologie B47 – Nemendelistická dědičnost, maternální dědičnost",
-"maternální dědičnost|maternální efekt",[
-["Co je **maternální (matroklinní) dědičnost**?","**Geny mimo jádro (mtDNA, cpDNA) – potomek dědí znak jen po matce; neplatí Mendelova pravidla.**"],
-["Příklady **mitochondriálních chorob**?","**Leberova optická neuropatie, Kearns-Sayerův syndrom; přenos jen po mateřské linii.**"],
-["Co je **panašování nocenky**?","**Chloroplastová dědičnost – potomci mají barvu listů podle matky; nerovnoměrné rozdělení plastidů → zelené, žluté, panašované.**"],
-["Co je **maternální efekt**?","**Fenotyp potomka závisí na genotypu matky (produkty jaderných genů matky v oocytu); např. vinutí ulity plovatky.**"],
-["Čím se liší **maternální efekt a maternální dědičnost**?","**Efekt: jaderné geny matky určují fenotyp bez ohledu na genotyp potomka. Dědičnost: geny v cytoplazmatických genoforech (mtDNA).**"]
-]);
-vetAdd("vet-bio","bio-",3148,"Biologie B48 – Populační genetika: charakteristiky populací",
-"pojmy",[
-["Co je **populace** z genetického hlediska?","**Soubor jedinců jednoho druhu, kteří se kříží na daném místě a čase a mají plodné potomky.**"],
-["Co je **genofond a gametový fond**?","**Genofond: veškerá genetická informace populace; gametový fond: všechny gamety populace.**"],
-["Co je **alelová a genotypová frekvence**?","**Relativní četnost alely, respektive genotypu v populaci.**"],
-["Co je **heterozygotnost populace**?","**Podíl heterozygotů.**"],
-["Co je **panmixie**?","**Neomezené, náhodné křížení v populaci – každá gameta má stejnou šanci se setkat s jakoukoli opačného pohlaví.**"]
-]);
-vetAdd("vet-bio","bio-",3149,"Biologie B49 – Hardy-Weinbergův zákon",
-"zákon|podmínky",[
-["Jak zní **Hardy-Weinbergova rovnice**?","**p² + 2pq + q² = 1; p = frekvence alely A, q = frekvence a, p + q = 1; p² = AA, 2pq = Aa, q² = aa.**"],
-["Co říká **Hardy-Weinbergův zákon**?","**Ve velké panmiktické populaci se alelové a genotypové frekvence nemění mezi generacemi.**"],
-["Jaké jsou **podmínky platnosti**?","**Velká populace, panmixie, bez selekce, mutací, genetického driftu a toku genů (migrace).**"],
-["Jak spočítáme **frekvenci heterozygotů** při znalosti recesivních homozygotů?","**q = √(q²), p = 1 − q, heterozygoti = 2pq.**"]
-]);
-vetAdd("vet-bio","bio-",3150,"Biologie B50 – Vliv rozmnožování a mutací na genetickou strukturu populace",
-"rozmnožování|mutace",[
-["Jaký je vliv **příbuzenské plemenitby (inbreedingu)**?","**Zvyšuje homozygotnost, snižuje heterozygotnost – vyšší výskyt recesivních vad (inbrední deprese); frekvence alel se nemění.**"],
-["Jaký je vliv **náhodného křížení (panmixie)**?","**Udržuje genotypové frekvence v HW rovnováze.**"],
-["Jak působí **mutace** na populaci?","**Vnášejí nové alely – zdroj variability; frekvence mutací je nízká (~10^-7), samy mění frekvence alel jen pomalu.**"]
-]);
-vetAdd("vet-bio","bio-",3151,"Biologie B51 – Genetický drift a tok genů",
-"drift|tok genů",[
-["Co je **genetický drift**?","**Náhodné změny frekvencí alel, nezpůsobené selekcí; nejsilnější v malých populacích; vede k fixaci nebo ztrátě alely.**"],
-["Jaké jsou **příklady driftu**?","**Efekt zakladatele (nová malá populace) a efekt hrdla láhve (náhlé zmenšení populace).**"],
-["Co je **tok (migrace) genů**?","**Přenos alel mezi populacemi migrací jedinců – vyrovnává rozdíly mezi populacemi, zvyšuje variabilitu v příjemci.**"]
-]);
-vetAdd("vet-bio","bio-",3152,"Biologie B52 – Selekce, fitness, výhoda heterozygotnosti",
-"selekce|fitness",[
-["Co je **fitness**?","**Evoluční zdatnost – relativní reprodukční úspěšnost genotypu.**"],
-["Co je **výhoda heterozygotnosti (heterozygotní superdominance)**?","**Heterozygot má větší zdatnost než oba homozygoti – udržuje nevýhodnou alelu v populaci.**"],
-["Příklad **výhody heterozygota**?","**Srpkovitá anémie: HbS homozygot je nemocný, heterozygot je odolnější vůči malárii.**"]
-]);
-vetAdd("vet-bio","bio-",3153,"Biologie B53 – Genetika kvantitativního znaku, polygenní dědičnost",
-"kvantitativní znaky|polygeny",[
-["Co jsou **kvantitativní (metrické) znaky**?","**Znaky s plynulou proměnlivostí (hmotnost, výška, obsah tuku v mléce); dědí se polygenně.**"],
-["Jak vypadá **rozložení četností**?","**Normální (Gaussova) křivka – extrémy nejvzácnější, střed nejčastější.**"],
-["Jak se rozkládá **fenotypová variance**?","**VP = VG + VE (genetická + prostředí); VG zahrnuje aditivní, dominanční a interakční složky.**"],
-["Co jsou **polygeny**?","**Geny s malým aditivním účinkem; po křížení nejsou zjevné štěpné poměry (hodnocení statistikou – průměr, směrodatná odchylka).**"]
-]);
-vetAdd("vet-bio","bio-",3154,"Biologie B54 – Fenotypová variabilita, heritabilita, heteróza",
-"heritabilita|heteróza",[
-["Co je **heritabilita (h²)**?","**Podíl genetické variability na celkové fenotypové variabilitě znaku (0–1).**"],
-["Jaké jsou **hranice heritability**?","**Nízká < 0,2; střední 0,2–0,5; vysoká > 0,5.**"],
-["Jaký je rozdíl mezi **heritabilitou v širším a užším smyslu**?","**Širší: VG/VP (vše genetické); užší: VA/VP (jen aditivní složka – relevantní pro šlechtění).**"],
-["Jak se **heritabilita odhaduje**?","**Srovnání rodičů a potomků, sourozenců, jednovaječných a dvojvaječných dvojčat, selekčními experimenty.**"],
-["Co je **heteróza**?","**Hybridní efekt: F1 kříženců je lepší než oba rodiče (kladná); horší při inbreedingu (záporná).**"]
-]);
-vetAdd("vet-bio","bio-",3155,"Biologie B55 – Determinace pohlaví u živočichů",
-"typy|SRY|prostředí",[
-["Co je **homogametické a heterogametické pohlaví**?","**Homogametické má dva stejné gonozomy (XX), heterogametické různé (XY) nebo jen jeden (X0).**"],
-["Jaký je **savčí typ** determinace?","**Gen SRY na Y spouští vývoj varlat; XY samec, XX samice.**"],
-["Co je **gen DMRT1**?","**Evolučně starší gen samčí determinace; u ptáků na chromozomu Z (ZZ samec, ZW samice).**"],
-["Jak je to u **drosophily**?","**Rozhoduje počet X chromozomů (gen doublesex): XXY samice, X0 samec.**"],
-["Jak je to u **včel a hlístic**?","**Včela: n samec, 2n samice (gen scd). C. elegans: X0 samec, XX hermafrodit.**"],
-["Jak je to u **želv a krokodýlů**?","**Teplotní determinace: nízká teplota samci, vysoká samice (želvy; krokodýli naopak středně vysoká = samci).**"]
-]);
-vetAdd("vet-bio","bio-",3156,"Biologie B56 – Pohlavní rozmnožování, rekombinace při rozmnožování",
-"definice|teorie",[
-["Z čeho se skládá **pohlavní rozmnožování**?","**Meióza (haploidní gamety s rekombinovanou DNA) + syngamie (splynutí gamet) → zygota.**"],
-["Mají **prokaryota** pohlavní rozmnožování?","**Ne; výměna DNA probíhá konjugací, transformací, transdukcí.**"],
-["Jaké jsou **teorie vzniku pohlavního rozmnožování**?","**Reparační (oprava DNA při UV a O2), teorie redukce genomu, teorie s viry; výhoda: kombinace genů a výběr výhodných.**"]
-]);
-vetAdd("vet-bio","bio-",3157,"Biologie B57 – Pohlavní chromozomy X a Y",
-"X|Y|lyonizace",[
-["Jaký je **lidský chromozom Y**?","**Nejmenší, 60 Mb, 78 genů; 5 % homologní s X (PAR), klíčový gen SRY.**"],
-["Proč Y **degeneruje**?","**Nemůže opravovat chyby rekombinací s homologem; brání se palindromy a zdvojováním sekvencí.**"],
-["Co je **lyonizace**?","**Inaktivace jednoho X u samic savců v rané embryogenezi (M. Lyon); inaktivní X zůstává kondenzovaný.**"],
-["Co je **Barrovo tělísko**?","**Pohlavní chromatin = inaktivovaný X, 1 µm, při jaderné membráně; ženy 20–70 % buněk bukální sliznice, muži 0–3 %.**"]
-]);
-vetAdd("vet-bio","bio-",3158,"Biologie B58 – Meióza a rekombinace při gametogenezi",
-"meióza I|meióza II|rekombinace|gametogeneze",[
-["Co je **výsledek meiózy**?","**Z jedné diploidní buňky 4 geneticky různé haploidní buňky.**"],
-["Co je **meióza I**?","**Redukční dělení – rozchází se homologní chromozomy (heterotypické); jedna S fáze před ní.**"],
-["Co je **meióza II**?","**Ekvační (homeotypické) – rozchází se sesterské chromatidy, bez replikace DNA.**"],
-["Jaké jsou **stadia profáze I**?","**Leptotene, zygotene (synapse, tetráda, synaptonemální komplex), pachytene (crossing-over, chiazmata), diplotene, diakineze.**"],
-["Které **dva mechanismy rekombinace** jsou v meióze?","**Crossing-over (profáze I) a nezávislá segregace homologních chromozomů (anafáze I).**"],
-["Co je **interkineze**?","**Mezifáze mezi dělením I a II bez S fáze.**"],
-["Jak probíhá **spermatogeneze a oogeneze**?","**Spermiogeneze – zrání spermií, ~74 dnů. Oogeneze: meióza začíná prenatálně, profáze I trvá 12–45 let, sekundární oocyt se zastaví v metafázi II do oplození.**"]
-]);
-vetAdd("vet-bio","bio-",3159,"Biologie B59 – Horizontální přenos genetické informace u bakterií",
-"konjugace|transformace|transdukce|význam",[
-["Co je **horizontální přenos genů**?","**Přenos genů mezi jedinci bez rozmnožování; vždy jednosměrně donor → recipient.**"],
-["Co je **konjugace**?","**Přenos DNA při přímém kontaktu přes pilus a konjugační kanál (plazmidy, transpozony) – přenáší rezistence a virulenci.**"],
-["Co je **transformace**?","**Aktivní příjem volné DNA z prostředí a její rekombinace do genomu.**"],
-["Co je **transdukce**?","**Přenos DNA bakteriofágem; obecná (náhodná sekvence) a specializovaná (rekombinace fág–bakterie).**"],
-["Jaký je **význam horizontálního přenosu**?","**Rychlé šíření rezistence k ATB, adaptace, zdroj variability.**"],
-["Jaké **nevýhody** má horizontální přenos?","**Větší genom = delší replikace; přenesený gen nemusí být funkční nebo může interferovat s vlastním.**"],
-["Které geny se **nepřenášejí**?","**Geny s životně důležitou funkcí (membrána, centrální metabolismus, transkripce a translace).**"]
+/* Biologie a genetika (VETUNI, 1. ročník) – verze 3 (10. 12. 2026): vysvětlující otevřené karty podle skript L. Noskové 2015/16, ověřeno proti aktuálním poznatkům. u = opraveno proti skriptům, d = doplněno. ID bio3-{oid}-NNN; Biologie N = 3000+N, Genetika N = 3100+N, doplňky 3080, 3081, 3190. */
+vetAdd("vet-bio","bio3-",3001,"Biologie 1 – Definice a podstata života, princip hierarchických systémů živých soustav",
+"8 vlastností živého|hraniční případy (viry, rikettsie)|hierarchický systém, prvek|vztahy horizontální a vertikální|stavebnicový princip|víceúrovňová regulace|vývoj názorů",[
+["Vysvětli, podle čeho poznáme, že je systém **živý**.","Živé soustavy nemají jednu rozhodující vlastnost, ale **soubor vlastností, které platí současně**:|• časová a prostorová ohraničenost, **otevřenost** vůči okolí|• jednotný chemický základ (**nukleové kyseliny + proteiny**)|• **vysoká organizovanost** (nízká entropie)|• samostatná existence, **autoregulace**, **autoreprodukce** a schopnost **vývoje**§Jednotlivě najdeme některé z vlastností i u neživého (krystal roste, oheň „metabolizuje“), teprve dohromady definují život."],
+["Proč říkáme, že podstata života není ve zvláštní chemii, ale v **organizaci**?","Buňky jsou složené z běžných prvků (C, H, O, N, P, S), které se vyskytují i v neživé přírodě. Živé je **uspořádání molekul** a jejich vzájemné vztahy.|• živé udržuje **nízkou entropii** – vysoký stupeň uspořádanosti|• tuto uspořádanost platí stálým **přísunem energie**§Po smrti přísun energie ustane, uspořádanost se rozpadá a systém se postupně rozloží až na molekuly."],
+["Rozeber **hraniční případy** mezi živým a neživým.","• **Viry, priony, transpozony** – nemají vlastní metabolismus a samostatně se nerozmnožují → považují se za neživé|• **Rikettsie a chlamydie** – žijí jen uvnitř buněk (kultivace jen v buněčných kulturách), ale mají vlastní metabolické dráhy → jsou to **obligátně intracelulární bakterie**, tedy živé§Rozhoduje samostatný metabolismus a buněčná stavba, ne to, zda organismus potřebuje hostitele.","u"],
+["Vysvětli **princip hierarchických systémů** živé hmoty.","Živé soustavy jsou složené z podsystémů, které jsou samy systémy nižšího řádu (molekula → organela → buňka → tkáň → orgán → organismus → populace).|• **prvek** = nejnižší podsystém, který je pro danou analýzu podstatný; zajímá nás jeho chování, ne vnitřní stavba (pro populaci je prvkem jedinec)|• vztahy jsou **horizontální** (na stejné úrovni) a **vertikální** (mezi úrovněmi)"],
+["Co je **stavebnicový princip** a proč se systémy budují postupně?","• **stavebnicový princip**: z týchž prvků vznikají v různých vztazích kvalitativně odlišné systémy – z 20 aminokyselin nespočet proteinů|• **postupná výstavba** vytváří relativně stabilní mezistupně a umožňuje eliminovat chyby dřív, než se zabudují do vyššího celku§Kdyby se složitý systém skládal najednou, jediná chyba by zničila celý celek."],
+["Vysvětli **víceúrovňovou regulaci** živých soustav.","Podsystémy jsou propojené regulačními obvody **horizontálně i vertikálně**. Většina regulací se vyřeší na nižší úrovni a vyšší centrum dostává jen podstatné informace (**princip redukce informací**).§Mozek neřídí každou buňku – jinak by byl zahlcen. Proto má organismus vrstvenou regulaci (buňka – orgán – nervový a hormonální systém)."],
+["Porovnej **mechanicismus, vitalismus a holismus**.","• **mechanicismus** (Descartes, 17. st.): organismus je složitý stroj, život lze vysvětlit fyzikou a chemií|• **vitalismus**: v živém působí zvláštní „životní síla“ (vis vitalis)|• **holismus**: celek je víc než součet částí – předstupeň dnešního pohledu na hierarchii systémů"]
+]);
+vetAdd("vet-bio","bio3-",3002,"Biologie 2 – Obecné charakteristiky živých soustav, předpoklady existence (tok látek, energie, informace)",
+"7 charakteristik|nukleoproteinové soustavy|tok látek|tok energie, 2. TD věta, stacionární stav|tok informace, signalizace",[
+["Vyjmenuj a stručně vysvětli **obecné charakteristiky** živých soustav.","• časoprostorová ohraničenost|• podobné chemické složení – **nukleoproteinové soustavy** (NK nesou informaci, proteiny ji realizují)|• reakce na podněty|• autoreprodukce – **ontogeneze** (vývoj jedince) a **fylogeneze** (vývoj druhu)|• termodynamická **otevřenost**|• **autoregulace**|• **metabolismus**§Každá z nich jednotlivě se najde i u neživého, v komplexu jen u živého."],
+["Vysvětli, co znamená **tok látek** buňkou.","Buňka je otevřený systém – látky stále přijímá, přeměňuje a vydává.|• příjem: ionty, voda, CO2, živiny|• přeměna: enzymové štěpení a syntézy (metabolismus)|• výdej: odpadní produkty, sekrety|Tok probíhá přes **plazmatickou membránu** oběma směry."],
+["Proč potřebuje buňka **stálý přísun energie**?","Práci může konat jen **volná (Gibbsova) energie**. Při každé přeměně se část energie mění v **teplo**, které práci konat nemůže (**2. termodynamická věta** – entropie roste).|• bez přísunu energie by se uspořádanost buňky rozpadala|• energii buňka přijímá jako **světlo** (fototrofové) nebo **organické látky** (chemotrofové)|• vydává teplo, práci a látky s nižším obsahem energie","u"],
+["Vysvětli rozdíl mezi **stacionárním stavem** a **rovnováhou**.","• **rovnováha** = žádné toky, žádná práce, nulový gradient – pro buňku znamená **smrt**|• **stacionární (ustálený) stav** = stálé toky látek a energie, ale složení buňky zůstává zhruba stejné§Buňka udržuje gradienty (iontové, koncentrační) pumpami a metabolismem. Když zkolabují, buňka se dostane do rovnováhy s okolím a zaniká."],
+["Popiš **tok informace** v buňce a mezi buňkou a okolím.","• **vnitřní paměť** = genetická informace v DNA – uplatňuje se replikací (předání) a expresí (využití)|• **informace z okolí**: signál → receptor → signální dráha → efektor → odpověď buňky|• buňka sama vysílá signály (**mezibuněčná signalizace**)|Na podněty buňka často reaguje tak, že **selektivně zapíná a vypíná** různé geny."]
+]);
+vetAdd("vet-bio","bio3-",3080,"Doplněk 1 – Holobiotní systémy, mikrobiom (mimo skripta Noskové)",
+"holobiont|mikrobiom|funkce|bachor|dysbióza",[
+["Vysvětli pojmy **holobiont** a **mikrobiom**.","• **holobiont** = hostitel + všechny mikroorganismy, které s ním žijí, chápané jako jedna biologická jednotka|• **mikrobiota** = společenstvo bakterií, archeí, virů (hlavně fágů), hub a prvoků v těle; **mikrobiom** = i jejich geny|Hostitel a mikrobi se navzájem ovlivňují – výživa, imunita, odolnost proti patogenům.","d"],
+["Jaké má střevní mikrobiota **funkce** a kolik jí v těle je?","• fermentace vlákniny na **mastné kyseliny s krátkým řetězcem** (výživa enterocytů)|• tvorba **vitaminu K a B**|• **kolonizační rezistence** proti patogenům|• vývoj a ladění imunity|Převládají anaerobní **Bacillota (Firmicutes) a Bacteroidota**. Bakteriálních buněk je zhruba **stejně jako vlastních** (~4×10^13 : 3×10^13), hmotnost asi **0,2 kg**.§Starší údaje („10× víc bakterií“, 1–2 kg) byly vyvráceny (Sender a kol., 2016).","u"],
+["Proč je mikrobiom zásadní pro **přežvýkavce**?","Přežvýkavci nemají celulázu. Bakterie, prvoci a houby v **bachoru** rozkládají celulózu na **těkavé mastné kyseliny** – hlavní zdroj energie zvířete – a vytvářejí **mikrobiální bílkovinu** a vitaminy B.|• metanogenní archea přitom tvoří **metan** (ztráta energie, skleníkový plyn)","d"],
+["Co je **dysbióza** a jak ji lze ovlivnit?","Narušení složení mikrobioty (antibiotika, změna krmení, stres). Souvisí s průjmy, zánětlivými a metabolickými chorobami.|• léčba: úprava výživy, probiotika, u rekurentní infekce C. difficile **fekální transplantace**; u zvířat **transfaunace bachorového obsahu**","d"]
+]);
+vetAdd("vet-bio","bio3-",3003,"Biologie 3 – Buněčná teorie",
+"podstata buněčné teorie|historie (Hooke, Purkyně, Schleiden a Schwann, Virchow)|buňka jako minimální jednotka|buňka jako systém|chemické složení",[
+["Vysvětli, co říká **buněčná teorie**.","• všechny organismy jsou tvořeny **buňkami**|• buňka je **základní a minimální jednotkou** života|• buňka vzniká **jen dělením jiné buňky** (Virchow: „Omnis cellula e cellula“)|• všechny buňky mají podobnou stavbu, chemické složení a biochemické procesy; ve 20. st. doplněno o **univerzální genetický kód**"],
+["Popiš **historii** buněčné teorie.","• **R. Hooke** (17. st.) – v korku pozoroval komůrky, nazval je buňky|• **J. E. Purkyně** – analogie stavby rostlin a živočichů („zrníčka“)|• **Schleiden** (rostliny) a **Schwann** (živočichové) – všechny mnohobuněčné organismy jsou z buněk|• **R. Virchow** – buňka vzniká jen z buňky|Koncem 19. století bylo jasné, že buňky mají společnou stavbu i biochemii."],
+["Proč je buňka **minimální** jednotkou života, a ne organela?","Žádná organela nedokáže žít samostatně – ani **semiautonomní mitochondrie a chloroplasty**. Mají sice vlastní DNA a ribozomy, ale většinu jejich proteinů kóduje **jádro**.|Buňka je také minimální jednotkou **reprodukce** – dělení buňky je jedinou formou rozmnožování.§Mitochondrie během evoluce předaly většinu svých genů do jádra, proto už samy nepřežijí."],
+["Popiš buňku jako **systém** a její chemické složení.","Buňka je **otevřený systém ve stacionárním stavu** s cílem uchovat existenci (autoregulace) a rozmnožit se (autoreprodukce).|• **makrobiogenní prvky**: C, H, O, N, P, S (+ Na, K, Ca, Mg, Cl) – přes 95 % hmotnosti|• stopové: Fe, Cu, Zn, Mn, Co, Se, I|• složení: voda ~70 %, proteiny ~15 %, NK ~7 %, polysacharidy a lipidy po ~2 %, ionty ~4 %","d"]
+]);
+vetAdd("vet-bio","bio3-",3004,"Biologie 4 – Jan Evangelista Purkyně a jeho význam v biologii",
+"život a působiště|objevy ve fyziologii|buněčná teorie|Purkyňovy buňky a vlákna|Živa",[
+["Představ **J. E. Purkyně** – život a působiště.","• 1787–1869; medicínu studoval v Praze|• 1823–1850 profesor fyziologie ve **Vratislavi**, od 1850 v **Praze**|• prosadil český časopis **Živa** (1853) a položil základy vědecké akademie|• zakladatel experimentální fyziologie a histologie"],
+["Jaký byl Purkyňův přínos k **buněčné teorii**?","• zavedl pojem **protoplasma** pro obsah buňky|• popsal živočišné buňky jako „zrníčka s jádrem“ a rostlinné se zřetelnou **buněčnou stěnou**|• upozornil na **analogii stavby rostlin a živočichů** – předběhl Schleidena a Schwanna"],
+["Vyjmenuj Purkyňovy **objevy a pojmy**, které nesou jeho jméno nebo z nich vychází dnešní medicína.","• **Purkyňovy buňky** – velké neurony kůry mozečku|• **Purkyňova vlákna** – převodní systém srdce|• papilární linie prstů → základ **daktyloskopie**|• pozorování očního pozadí → předzvěst **oftalmoskopie**|• setrvačnost zrakového vjemu → princip **kinematografie**|• pokusy s látkami na sobě → **experimentální farmakologie**|• řasinkový pohyb, role HCl při trávení, čidlo závratě v hlavě"]
+]);
+vetAdd("vet-bio","bio3-",3005,"Biologie 5 – Modelové organismy využívané při studiu biologie",
+"definice|požadované vlastnosti|nejpoužívanější organismy|využití",[
+["Co je **modelový organismus** a jaké má mít vlastnosti?","Organismus, na kterém studujeme obecné jevy platné i pro ostatní organismy.|• krátký životní cyklus, **početné potomstvo**|• levný a snadný chov|• rychlé a **reprezentativní** výsledky|• ve zkoumané oblasti „nevýjimečný“§Čím blíž má model k člověku nebo zvířeti, které nás zajímá, tím lépe se výsledky přenášejí – ale tím dražší a pomalejší je pokus."],
+["Vyjmenuj modelové organismy podle skupin a k čemu slouží.","• **E. coli, fág lambda** – molekulární genetika, regulace genů|• **kvasinka S. cerevisiae** – buněčný cyklus, eukaryotní genetika|• **Arabidopsis** – rostliny|• **Drosophila** – klasická genetika (Morgan), vývojové geny|• **C. elegans** – vývoj, apoptóza|• **zebřička** – vývoj orgánů živě|• **myš, potkan** – fyziologie, transgenní a knockout modely nemocí"],
+["Proč je **Drosophila** a **C. elegans** tak oblíbená?","• **Drosophila**: generace ~10 dní, stovky potomků, jen 4 páry chromozomů (2n = 8), obří **polytenní chromozomy** ve slinných žlázách|• **C. elegans**: průhledná, známe osud **každé buňky** (959 somatických jader hermafrodita) – ideální pro studium apoptózy"],
+["Porovnej pokusy **in vivo** a **in vitro**; co je buněčná linie?","• **in vivo** – v živém organismu|• **in vitro** – mimo organismus (zkumavka, kultura)|• **buněčná linie** – buňky dlouhodobě množitelné in vitro, např. **HeLa** z karcinomu děložního hrdla (1951)§In vitro je levnější a přesně kontrolovatelné, ale chybí souhra orgánů – výsledek se musí ověřit in vivo."]
+]);
+vetAdd("vet-bio","bio3-",3006,"Biologie 6 – Chemická evoluce, hypotézy o vzniku života",
+"kde, kdy, jak|časová osa|prvotní atmosféra|Oparin–Haldane, Miller–Urey|syntéza bází z HCN|kondenzační činidla, montmorillonit|hydrotermální průduchy|panspermie",[
+["Popiš **časovou osu** vzniku Země a života.","• vesmír ~**13,8 mld.** let, Země ~**4,54 mld.** let|• prvních ~600 mil. let byla Země příliš horká a bombardovaná|• organické látky se mohly tvořit asi před **4 mld.** let|• buněčný život podle skript před **3,5 mld.** let (stromatolity, mikrofosilie)§Novější data posouvají první život k 3,7–4,1 mld. let a LUCA se odhaduje až na ~4,2 mld. let – je to ale stále sporné.","u"],
+["Jaké podmínky panovaly na **prvotní Zemi** a proč byly důležité?","• atmosféra **bez kyslíku**: H2O, N2, CO2, CO, CH4, NH3, H2|• bez kyslíku nebyla **ozonová vrstva** → na povrch dopadalo UV záření (zdroj energie i nebezpečí)|• zdroje energie: blesky, UV, vulkanismus, hydrotermální prameny§Dnes se soudí, že atmosféra byla spíš slabě redukční (převaha CO2 a N2) než silně redukční, jak předpokládal Miller.","u"],
+["Vysvětli **Oparinovu–Haldaneovu teorii** a **Millerův–Ureyův pokus**.","• **teorie „prvotní polévky“**: v redukční atmosféře vznikaly z jednoduchých látek působením energie organické molekuly, které se hromadily v oceánu|• **Miller a Urey (1953)**: elektrickými výboji ve směsi CH4, NH3, H2 a vody vytvořili **aminokyseliny** (glycin, alanin, Asp, Glu)§Pokus ukázal, že stavební kameny života mohou vzniknout samovolně bez živých organismů."],
+["Jak mohly prebioticky vzniknout **báze nukleových kyselin**?","• **puriny** (adenin) z **kyanovodíku** (HCN)|• **pyrimidiny**: z kyanoacetylenu vzniká **cytosin**, z něj hydrolýzou **uracil**|• báze se ale rychle rozkládají (poločas 19 dní při 100 °C, 100 let při 30 °C) → život spíš vznikal v **chladnějším** prostředí"],
+["Jak se z monomerů mohly vytvořit **polymery** a první membrány?","• **kondenzační činidla** spojovala aminokyseliny a nukleotidy|• jílový minerál **montmorillonit** katalyzoval syntézu oligonukleotidů → cesta ke **světu RNA**|• amfipatické lipidy se samy skládaly do **váčků** → oddělení vnitřního prostředí","u"],
+["Proč jsou **hydrotermální průduchy** kandidátem na místo vzniku života?","Poskytují **energii** (chemický gradient), redukované plyny (H2, H2S), **minerální katalyzátory** (FeS) a jsou chráněné před UV zářením.|• černí kuřáci ~350 °C|• alkalické průduchy (typ Lost City) jsou mírnější a dnes favorizované","d"],
+["Co je **panspermie**?","Hypotéza, že život nebo jeho stavební látky přišly na Zemi z **vesmíru**. Podporuje ji nález organických látek v meteoritech a ve vzorcích asteroidů (viz Doplněk 2)."]
+]);
+vetAdd("vet-bio","bio3-",3007,"Biologie 7 – Ribozymový hypercyklus (replikátor), eobionti, vývoj metabolismu, vznik genetické informace",
+"svět RNA, ribozymy|replikátor, hypercyklus|svět RNP, vznik translace|dsRNA|vznik DNA|eobionti, probionti|vývoj metabolismu a atmosféry",[
+["Vysvětli hypotézu **světa RNA**.","Na počátku byla **RNA nositelem informace i katalyzátorem** – nepotřebovala proteiny ani DNA.|• **ribozymy** = RNA s katalytickou aktivitou (samosestřihové introny, RNáza P, peptidyltransferáza ribozomu)|• některé RNA se dokázaly **samy replikovat**§Důkazem jsou dnešní „molekulární fosilie“ – ribozom katalyzuje peptidovou vazbu svou rRNA a nosiče energie (ATP, NAD, CoA) obsahují ribonukleotidy."],
+["Co je **replikativní hypercyklus** a proč byla chybovost výhodná?","**Hypercyklus** = soustava RNA, které se navzájem katalyzují při replikaci. Ještě to není buňka, ale už podléhá **selekci**.§Nepřesná replikace vytvářela nové varianty RNA; přežívaly a množily se ty nejstabilnější a nejpřesnější – počátek evoluce přírodním výběrem."],
+["Popiš přechod od **světa RNA ke světu RNP** – vznik translace.","1) prvotní **tRNA** přenášely aktivované aminokyseliny|2) velká podjednotka **protoribozomu** fungovala jako vazebný povrch a katalyzátor|3) krátká RNA posloužila jako **matrice**, k níž se aa-tRNA komplementárně vázaly|Vznikla tak syntéza bílkovin řízená matricí; systém stabilizovala **membrána**."],
+["Proč se nositelem informace stala nakonec **DNA**?","• nejdřív vznikla **dvouřetězcová RNA** – chybu v jednom řetězci šlo opravit podle druhého|• **zpětnou transkripcí** RNA → DNA vznikla DNA|• DNA je **chemicky stabilnější** (deoxyribóza, thymin) a replikuje se přesněji|• replikace se oddělila od translace – DNA = archiv, RNA = pracovní kopie"],
+["Co jsou **eobionti a probionti**?","• **eobionti** – první předbuněčné samoreplikující soustavy ohraničené membránou|• **probionti** – soustavy už s proteosyntézou a DNA genomem, přímí předchůdci buněk"],
+["Jak se vyvíjel **metabolismus a atmosféra**?","• první organismy anaerobní, chemotrofní|• **metanogenní archea** měnila CO2 na metan|• **sinice** začaly oxygenní fotosyntézu → O2 nejprve spotřebovala oxidace Fe2+ v oceánech, pak **Velká oxidační událost** (~2,4 mld. let)|• kyslík umožnil **aerobní dýchání** a vznik ozonové vrstvy","u"]
+]);
+vetAdd("vet-bio","bio3-",3081,"Doplněk 2 – Extraterestrický původ života (mimo skripta Noskové)",
+"panspermie|meteority a vzorky asteroidů|kandidáti na život|Drakeova rovnice",[
+["Jaké důkazy podporují, že stavební látky života mohou vznikat **ve vesmíru**?","• meteorit **Murchison** (1969) – přes 70 aminokyselin, puriny a pyrimidiny|• asteroid **Ryugu** (vzorky 2023) – uracil|• asteroid **Bennu** (OSIRIS-REx, 2025) – 14 z 20 proteinogenních aminokyselin a všech 5 bází§To podporuje dodání stavebních látek, ne samotného života; ALH 84001 (marsovský meteorit) biologický původ struktur neprokázal.","d"],
+["Kde ve Sluneční soustavě hledáme **život** a co je Drakeova rovnice?","• kandidáti: **Mars**, měsíce **Europa** (Jupiter), **Enceladus a Titan** (Saturn) – podpovrchová voda nebo organická chemie|• **Drakeova rovnice** odhaduje počet komunikujících civilizací v Galaxii jako součin pravděpodobností (hvězdy → planety → život → inteligence → doba trvání civilizace)","d"]
+]);
+vetAdd("vet-bio","bio3-",3008,"Biologie 8 – Tři výchozí vývojové linie organismů",
+"progenot, LUCA|Bacteria – znaky|Archaea – znaky|Eukarya – znaky|srovnání (stěna, lipidy, introny, první AK)|původ eukaryot z Asgard archeí",[
+["Jaké jsou **tři domény** života a podle čeho se rozlišily?","**Bacteria, Archaea, Eukarya** – rozlišil je **C. Woese** podle sekvencí **16S/18S rRNA**.|• společný předek = **LUCA**; jeho předchůdcem byl hypotetický **progenot** (3,8–4,2 mld. let)§rRNA je ve všech buňkách, mění se pomalu a nese stopu velmi starého větvení."],
+["Porovnej **bakterie a archea**.","• **stěna**: bakterie **peptidoglykan (murein)**; archea pseudomurein nebo proteinová S-vrstva, nikdy murein|• **membrána**: bakterie esterová vazba glycerolu s mastnými kyselinami; archea **éterová vazba s izoprenoidy** (termofilové tetraétery – monovrstva)|• **introny** v genech tRNA/rRNA: bakterie ne, archea ano|• první aminokyselina: bakterie **formylmetionin**, archea **metionin**§Éterové vazby a monovrstva jsou odolnější vůči teplu a kyselinám – proto archea zvládají extrémy.","u"],
+["V čem se archea **podobají eukaryotům** a co to znamená pro původ eukaryot?","Archea mají eukaryotům podobný **replikační, transkripční a translační aparát** (RNA-polymeráza, u některých histony, metionin na začátku translace).|Současná data ukazují, že hostitelská buňka eukaryot pochází z **Asgard archeí**, která pohltila alfaproteobakterii (→ mitochondrie). Strom života je tak spíš **dvoudoménový**.","d"],
+["Porovnej **prokaryota a eukaryota** – velikost, organizace genů, zásobní látky.","• **velikost**: bakterie 1–10 µm, eukaryota ~10–100 µm|• **geny**: prokaryota v **operonech** (polycistronní mRNA), eukaryota jednotlivé geny s introny|• **zásobní látky**: prokaryota glykogen, **poly-β-hydroxybutyrát**, volutin; rostliny škrob; živočichové a houby glykogen|• **mitochondrie a chloroplasty** začínají translaci formylmetioninem – stopa bakteriálního původu","u"]
+]);
+vetAdd("vet-bio","bio3-",3009,"Biologie 9 – Prokaryota: buňka prokaryotická, eubakterie, archea",
+"stavba prokaryotní buňky|tvary bakterií|výživa|G+ / G− / bez stěny|vztah ke kyslíku|rozmnožování|výskyt|skupiny archeí",[
+["Popiš **stavbu prokaryotní buňky**.","• **nukleoid** – kruhová DNA bez jaderné membrány|• cytoplazma se **70S ribozomy**, plazmidy|• plazmatická membrána (probíhá na ní dýchání)|• **buněčná stěna**, případně pouzdro, bičíky, fimbrie|• chybí mitochondrie, plastidy a vnitřní membránové organely"],
+["Vysvětli rozdíl mezi **grampozitivní a gramnegativní** stěnou a jeho praktický význam.","• **G+**: silná vrstva peptidoglykanu s teichoovými kyselinami → po Gramově barvení **fialové** (Staphylococcus, Streptococcus, Bacillus, Clostridium, Listeria)|• **G−**: tenký peptidoglykan + **vnější membrána s lipopolysacharidem** → **červené** (E. coli, Salmonella, Pasteurella, Brucella)|• bez stěny: **mykoplazmata**§LPS je **endotoxin** (horečka, šok) a vnější membrána brání průniku řady antibiotik; mykoplazmata jsou odolná k beta-laktamům, protože nemají co zasáhnout."],
+["Jak dělíme bakterie podle **výživy** a podle vztahu ke **kyslíku**?","• zdroj **uhlíku**: autotrofní (CO2) × heterotrofní (organické látky)|• zdroj **energie**: fototrofní (světlo) × chemotrofní (reakce)|• **kyslík**: obligátně aerobní, obligátně anaerobní, **fakultativně anaerobní** (s O2 dýchají, bez O2 kvasí nebo dýchají anaerobně), aerotolerantní","u"],
+["Popiš **rozmnožování a význam** bakterií.","• **binární dělení**: prodloužení → replikace chromozomu → přepážka → 2 buňky (vzácněji pučení)|• význam: koloběh **dusíku, uhlíku, síry**, úrodnost půdy, trávení (bachor), patogeny, biotechnologie"],
+["Charakterizuj skupiny **archeí** a jejich význam pro veterinu.","• **extrémně halofilní** – solná jezera (≥ 9 % NaCl)|• **metanogenní** – CO2 + H2 → CH4, obligátní anaeroby, žijí v **bachoru** a střevě|• **hypertermofilní** – až ~110–122 °C, metabolismus síry|• **Thermoplasma** – bez stěny|Dnešní dělení: **TACK** (vč. Thermoproteota = dřív Crenarchaeota), **Euryarchaeota, DPANN, Asgard** (skripta: Korarchaeota, Crenarchaeota, Euryarchaeota).§Metanogeny v bachoru znamenají ztrátu asi 2–12 % energie krmiva a produkci skleníkového plynu.","u"]
+]);
+vetAdd("vet-bio","bio3-",3010,"Biologie 10 – Eukaryota, buňka eukaryotická, endosymbiotická teorie, evoluce eukaryotické buňky",
+"stavba eukaryotní buňky|jádro, chromatin|semiautonomní organely|tradiční skupiny|endosymbiotická teorie a důkazy|sekundární endosymbióza",[
+["Popiš **stavbu eukaryotní buňky** a čím se liší od prokaryotní.","• **jádro** ohraničené dvojitou membránou s **chromatinem** (DNA + histony), dělí se mitózou|• **endomembránový systém**: ER, Golgiho aparát, lyzozomy, váčky|• **semiautonomní organely**: mitochondrie, u rostlin plastidy|• **cytoskelet**, **80S ribozomy**|• lineární chromozomy, geny s introny§Vnitřní membrány rozdělily buňku na oddíly (kompartmenty) – mohou v ní současně probíhat i protichůdné děje."],
+["Vysvětli **endosymbiotickou teorii**.","• **mitochondrie** vznikly pohlcením aerobní **alfaproteobakterie**|• **chloroplasty** pohlcením **sinice**|• pohlcená buňka nebyla strávena, žila uvnitř a postupně předala většinu genů jádru|Hostitelem byl podle dnešních dat **archeon z Asgard archeí**, mitochondrie vznikla velmi brzy (skripta mluví o anaerobní „prabuňce“).","u"],
+["Jaké jsou **důkazy** endosymbiotického původu organel?","• **dvě membrány**|• vlastní **kruhová DNA** bez histonů|• **70S ribozomy** a začátek translace **formylmetioninem**|• dělení podobné bakteriálnímu|• rRNA podobná bakteriální|• citlivost na některá **antibiotika** (proto některá ATB působí toxicky i na mitochondrie)"],
+["Co je **sekundární endosymbióza** a proč zajímá veterináře?","Eukaryot pohltí jiného fotosyntetizujícího eukaryota (řasu) → plastid se **3–4 membránami** (rozsivky, obrněnky, výtrusovci).|• u výtrusovců (**Toxoplasma, Eimeria, Plasmodium**) přežívá jako nefotosyntetický **apikoplast** – cíl některých antiparazitik","d"],
+["Jak se tradičně dělila eukaryota a proč to dnes neplatí?","Skripta: **prvoci, chromista, rostliny, houby, živočichové** (pět skupin podle Cavaliera-Smithe).|Molekulární data ukázala, že prvoci i chromista nejsou přirozené (monofyletické) skupiny – dnes se eukaryota dělí do **superskupin** (viz Biologie 11).","u"]
+]);
+vetAdd("vet-bio","bio3-",3011,"Biologie 11 – Fylogeneze eukaryot na základě molekulárních genomických dat",
+"principy moderního systému|monofyletické taxony|superskupiny|Opisthokonta, Amoebozoa, Archaeplastida, SAR, Excavata|aktuální stav (Amorphea, Diaphoretickes)|incertae sedis",[
+["Na čem stojí **moderní systém eukaryot**?","• na **molekulární fylogenetice** (sekvence DNA a proteinů) a ultrastruktuře|• uznává jen **monofyletické** skupiny (společný předek + všichni potomci)|• nejvyšší jednotkou je **superskupina**, tradiční kategorie (říše, kmen) se nepoužívají§¶**Parafyletická** skupina vynechává některé potomky (např. „prvoci“), **polyfyletická** nemá společného předka."],
+["Popiš **5 superskupin** podle skript a jejich zástupce.","• **Opisthokonta** – jeden zadní bičík: živočichové, **houby**, trubénky|• **Amoebozoa** – laločnaté panožky: měňavky, hlenky, Entamoeba|• **Archaeplastida** – primární plastid: ruduchy, zelené řasy, rostliny|• **SAR** – Stramenopiles (rozsivky, hnědé řasy), Alveolata (výtrusovci, obrněnky, nálevníci), Rhizaria (dírkonošci)|• **Excavata** – břišní žlábek: krásnoočka, trypanozomy, Giardia, trichomonády"],
+["Proč jsou houby příbuznější živočichům než rostlinám?","Patří spolu se živočichy do **Opisthokonta** – mají společného předka s jedním zadním tlačným bičíkem (jako spermie).|• další společné znaky: zásobní **glykogen**, **chitin** (u živočichů v kutikule členovců), heterotrofie"],
+["Jak se systém eukaryot **změnil od vydání skript**?","• **Excavata** se ukázala jako nepřirozená → rozpadla se na **Discoba** (Euglenozoa, Naegleria) a **Metamonada** (Giardia, Trichomonas)|• nejvyšší úroveň: **Amorphea** (Opisthokonta + Amoebozoa) a **Diaphoretickes** (SAR, Archaeplastida, Haptista, Cryptista)|• nové malé skupiny (CRuMs, Provora, Hemimastigophora)|• **kořen** stromu eukaryot je stále nejistý","u"],
+["Přiřaď veterinárně významné **parazity** k superskupinám.","• Opisthokonta: **mikrosporidie** (Encephalitozoon) – houby|• Amoebozoa: **Entamoeba**|• SAR (Alveolata): **Toxoplasma, Eimeria, Babesia, Cryptosporidium**|• Discoba: **Trypanosoma, Leishmania**|• Metamonada: **Giardia, Trichomonas, Tritrichomonas foetus**","d"]
+]);
+vetAdd("vet-bio","bio3-",3012,"Biologie 12 – Charakteristika eukaryotické buňky: houby, rostliny, živočichové",
+"eukaryotní × prokaryotní buňka|rostlinná × živočišná buňka|vakuola, plasmodesmy|houby – stavba, výživa, význam",[
+["Porovnej **rostlinnou a živočišnou buňku**.","• **jen rostlinná**: buněčná stěna (celulóza), **plastidy**, velká **centrální vakuola**, plasmodesmy, zásobní škrob|• **jen živočišná**: lyzozomy, centrioly, zásobní glykogen, extracelulární matrix místo stěny§Rostlinná buňka se nehýbe a drží tvar turgorem proti pevné stěně; živočišná je pružná, pohyblivá a tvar jí dává cytoskelet."],
+["Jaké funkce má **centrální vakuola** a co jsou **plasmodesmy**?","• **vakuola**: turgor, sklad zásobních i odpadních látek, barviva (antokyany), hydrolytické enzymy – plní funkci lyzozomů|• **plasmodesmy**: cytoplazmatické kanálky ve stěně, propojují sousední buňky (symplast)"],
+["Charakterizuj **houby** – stavbu, výživu, rozmnožování.","• stavební jednotka **hyfa**, spleť = **mycelium**; kvasinky jednobuněčné|• stěna z **chitinu**, zásobní **glykogen**, bez chlorofylu|• výživa **heterotrofní** – vylučují enzymy do okolí a vstřebávají rozložené látky|• rozmnožování vegetativní, nepohlavními i pohlavními **výtrusy**|• známo ~150 tisíc druhů, odhad 2–4 miliony (skripta: 80–100 tisíc)","u"],
+["Jaký mají houby **ekologický a veterinární** význam?","• **rozkladači**, mutualisté (**mykorhiza**, lišejníky), paraziti|• **mykózy**: dermatofyty (Microsporum, Trichophyton), Aspergillus, Candida|• **mykotoxiny** v krmivu (aflatoxiny – karcinogen jater)|• užitek: antibiotika (penicilin), fermentace (pivo, chléb, siláž)"]
+]);
+vetAdd("vet-bio","bio3-",3013,"Biologie 13 – Nebuněčné formy života: charakteristika virů",
+"definice a velikost|stavba virionu|lytický a lyzogenní cyklus|fáze reprodukce|typy infekce, onkogenní viry|klasifikace (NK, hostitel, Baltimore, ICTV)|retroviry|viroidy, satelity, priony",[
+["Co je **virus** a jak je stavěn **virion**?","**Nebuněčný vnitrobuněčný parazit** bez metabolismu a ribozomů – množí se jen v hostitelské buňce.|• **virion** = kompletní infekční částice mimo buňku|• **nukleová kyselina** (DNA nebo RNA) + bílkovinná **kapsida** z kapsomer = nukleokapsida|• obalené viry mají navíc **lipidový obal** z membrány hostitele s glykoproteiny|• velikost 20–300 nm; obří viry (Mimivirus) ~0,75 µm, ~1000 genů§Obalené viry jsou citlivé na detergenty a dezinfekci (rozruší obal) – neobalené (parvoviry) přežijí v prostředí mnohem déle.","u"],
+["Popiš **fáze reprodukce viru**.","1) **adsorpce** – vazba na receptor (určuje, které buňky virus napadne)|2) **penetrace**|3) **odstranění kapsidy**|4) **replikace** NK a syntéza virových proteinů aparátem buňky|5) **maturace** – sestavení virionů|6) **uvolnění** – lýzou nebo pučením"],
+["Porovnej **lytický a lyzogenní cyklus**.","• **lytický**: virus se namnoží a buňka praskne|• **lyzogenní**: genom fága se začlení do chromozomu bakterie jako **profág**, dědí se dceřiným buňkám a později se může aktivovat|¶U živočišných virů je obdobou **provirus** retrovirů nebo **latentní infekce** herpesvirů.","u"],
+["Jak se viry **klasifikují**?","• podle **NK**: DNA × RNA, ss × ds, + × − polarita|• podle **hostitele**: bakteriofágy, rostlinné, živočišné, mykoviry|• **Baltimoreova klasifikace** – 7 skupin podle způsobu tvorby mRNA (I dsDNA … IV +ssRNA, V −ssRNA, VI retroviry, VII hepadnaviry)|• **ICTV** od 2021 binomická jména druhů a vyšší taxony až po říše (realm)§+ssRNA (koronaviry) se rovnou překládá na ribozomech; −ssRNA (vzteklina, chřipka) musí nejprve přepsat vlastní RNA-polymeráza, kterou si nese ve virionu.","d"],
+["Vysvětli zvláštnost **retrovirů** a uveď veterinární příklady.","Retroviry přepíšou svou RNA **reverzní transkriptázou** do DNA a **integráza** ji vloží do chromozomu (provirus) – infekce je celoživotní.|• **FIV, FeLV** (kočky), **virus leukózy skotu (BLV)**, HIV§Integrovaný provirus se dědí dceřinými buňkami a imunita ho nedokáže odstranit."],
+["Čím se od virů liší **viroidy, satelity a priony**?","• **viroidy** – malá kruhová ssRNA bez kapsidy, nekóduje protein; parazité rostlin|• **satelity** – potřebují pomocný virus (hepatitida D potřebuje HBV)|• **priony** – infekční **proteiny bez NK**: změna konformace PrPC (α-helix) na PrPSc (β-list), která se šíří|Prionové choroby: **scrapie, BSE, CWD** jelenovitých, kočičí FSE, Creutzfeldt-Jakobova nemoc."]
+]);
+vetAdd("vet-bio","bio3-",3014,"Biologie 14 – Endoplazmatické retikulum a Golgiho aparát (komplex)",
+"endomembránový systém|drsné ER – proteosyntéza|hladké ER – lipidy, detoxikace, Ca2+|Golgiho aparát – stavba, polarita|funkce GA (glykosylace, třídění, sekrece)|GA u rostlin a živočichů",[
+["Porovnej **drsné a hladké endoplazmatické retikulum**.","**ER** = síť cisteren navazující na jaderný obal.|• **drsné ER** (s ribozomy): syntéza **sekrečních, membránových a lyzozomálních** proteinů, jejich skládání a začátek glykosylace|• **hladké ER**: syntéza **lipidů a steroidů**, **detoxikace** (cytochrom P450), sklad **Ca2+** (sarkoplazmatické retikulum), glukóza-6-fosfatáza|**Pozor:** skripta chybně uvádějí syntézu bílkovin i v hladkém ER.","u"],
+["Ve kterých buňkách je které ER **výrazně vyvinuté** a proč?","• **drsné ER**: buňky vylučující bílkoviny – **plazmatické buňky** (protilátky), acinární buňky pankreatu, fibroblasty|• **hladké ER**: **hepatocyty** (detoxikace léků), Leydigovy buňky a kůra nadledvin (steroidy), svalová vlákna (Ca2+)§Buňka rozvíjí tu výbavu, kterou její funkce potřebuje – opakované podávání některých léků zvětší hladké ER jater (indukce enzymů)."],
+["Popiš **stavbu a funkci Golgiho aparátu**.","• hromádky plochých cisteren (**diktyozomy**) s váčky|• polarita: **cis** strana k ER (příjem), **trans** strana (trans-Golgiho síť) k membráně (odeslání)|• **funkce**: úprava proteinů z ER (glykosylace, sulfatace), **třídění** a odesílání do lyzozomů, membrány nebo k sekreci|• u rostlin rozptýlené malé diktyozomy, u živočichů nahloučené u jádra"],
+["Jak putují proteiny mezi ER a Golgiho aparátem a dál?","• ER → Golgi: **váčky COPII**; zpětný transport: **COPI**|• z trans-Golgiho sítě: **klathrinové váčky** (např. lyzozomální enzymy označené **manóza-6-fosfátem**)|• dráhy: **konstitutivní sekrece** (stále), **regulovaná sekrece** (granula čekají na signál), dráha do **lyzozomů**","u"]
+]);
+vetAdd("vet-bio","bio3-",3015,"Biologie 15 – Mitochondrie",
+"původ, semiautonomie|výskyt a počet|typy (kristy, tubulární, sakulární)|stavba – membrány, matrix|mtDNA|funkce – ATP, teplo, Ca2+, apoptóza|termogenin",[
+["Popiš **stavbu mitochondrie** a k čemu slouží jednotlivé části.","• **vnější membrána** – hladká, propustná (poriny)|• **vnitřní membrána** – zvrásněná do **krist**, ~80 % proteinů: **dýchací řetězec, ATP-syntáza**, přenašeče, kardiolipin; málo propustná pro ionty|• **mezimembránový prostor** – sem se čerpají protony|• **matrix** – Krebsův cyklus, β-oxidace, oxidace pyruvátu, **mtDNA**, ribozomy§Nepropustnost vnitřní membrány je nutná, aby se udržel protonový gradient pohánějící syntézu ATP."],
+["Na čem závisí **počet a typ** mitochondrií v buňce?","• počet podle **energetické potřeby** – stovky až tisíce (hepatocyt, kardiomyocyt), oocyt statisíce|• **tubulární** kristy v buňkách tvořících steroidy (kůra nadledvin, Leydigovy buňky)|• nemají je **zralé erytrocyty savců**; ptačí erytrocyty (s jádrem) mitochondrie mají","u"],
+["Vysvětli, proč jsou mitochondrie **semiautonomní** a jak se dědí.","• mají vlastní **kruhovou mtDNA** a ribozomy, množí se **dělením**|• lidská mtDNA kóduje jen **37 genů** (13 proteinů dýchacího řetězce a ATP-syntázy, 2 rRNA, 22 tRNA) – ostatní, včetně **enzymů Krebsova cyklu**, kóduje jádro|• dědí se **maternálně** (od matky)|**Pozor:** skripta chybně uvádějí, že mtDNA kóduje enzymy Krebsova cyklu.","u"],
+["Vyjmenuj **funkce mitochondrií** kromě tvorby ATP.","• **Krebsův cyklus**, **β-oxidace** mastných kyselin|• tvorba **tepla**|• **skladování Ca2+**|• řízení **apoptózy** – uvolnění cytochromu c|• části syntézy hemu a steroidů"],
+["Jak vzniká teplo v **hnědém tuku**?","Ve vnitřní membráně je **termogenin (UCP1)** – kanál, kterým se protony vracejí do matrix **mimo ATP-syntázu**. Energie gradientu se neuloží do ATP, ale uvolní jako **teplo** (netřesová termogeneze).|• novorozenci, hibernující zvířata, zvířata v chladu"]
+]);
+vetAdd("vet-bio","bio3-",3016,"Biologie 16 – Chloroplast",
+"plastidy a jejich typy|stavba chloroplastu|chloroplastová DNA|světelná fáze|temnostní fáze (Calvinův cyklus)",[
+["Popiš **stavbu chloroplastu** a kde v něm probíhají jednotlivé děje.","• **dvě obalové membrány**|• **tylakoidy** (váčky) nahloučené do **gran** – v jejich membráně **světelná fáze** (chlorofyl, fotosystémy, ATP-syntáza)|• **stroma** – **Calvinův cyklus** (RuBisCO), kruhová **cpDNA** (~120–160 kb, ~100 genů), 70S ribozomy, škrobová zrna|Původ: **primární endosymbióza sinice**."],
+["Jaké typy **plastidů** existují a co obsahují?","• **chloroplasty** – chlorofyl, fotosyntéza|• **chromoplasty** – karotenoidy (oranžové karoteny, žluté xantofyly) – barva květů a plodů|• **leukoplasty** – bezbarvé zásobní: **amyloplasty** (škrob), **proteinoplasty** (bílkoviny), **elaioplasty** (oleje)|Všechny vznikají z **proplastidů**.|**Pozor:** skripta píší „aminoplasty“ a „protoplasty“ – správně amyloplasty a proteinoplasty.","u"],
+["Vysvětli rozdíl mezi **světelnou a temnostní** fází fotosyntézy.","• **světelná** (tylakoidy): světlo budí chlorofyl → tok elektronů → **NADPH** a **ATP**; rozkladem vody vzniká **O2**|• **temnostní** (stroma, Calvinův cyklus): **RuBisCO** fixuje CO2 a za spotřeby ATP a NADPH vznikají **sacharidy**§„Temnostní“ neznamená, že probíhá ve tmě – světlo přímo nepotřebuje, ale jeho enzymy jsou světlem aktivovány, takže běží hlavně ve dne.","u"]
+]);
+vetAdd("vet-bio","bio3-",3017,"Biologie 17 – Lyzozomy, fagolyzozomy a peroxizomy",
+"lyzozomy – enzymy, pH|vznik (trans-Golgi, M6P)|primární, sekundární, terciární|autofagie × heterofagie|autolýza|střádavá onemocnění|peroxizomy",[
+["Co jsou **lyzozomy** a jak vznikají?","Membránové váčky s ~50 **kyselými hydrolázami** (pH ~4,5–5) – trávení uvnitř buňky.|• enzymy vznikají v **drsném ER**, v Golgiho aparátu dostanou značku **manóza-6-fosfát** a odcházejí váčky z **trans-Golgiho sítě**|• kyselé prostředí udržuje **protonová pumpa** (V-ATPáza)§Kyselé pH je pojistka – kdyby enzym unikl do neutrálního cytosolu, je téměř neaktivní a buňku nestráví.","u"],
+["Popiš **primární, sekundární a terciární** lyzozomy.","• **primární** – čerstvé váčky s enzymy, bez materiálu|• **sekundární (fagolyzozom)** – po splynutí s fagozomem nebo autofagozomem, probíhá trávení|• **terciární (reziduální tělísko)** – nestravitelné zbytky; vyloučí se, nebo zůstanou jako **lipofuscin** (pigment stárnutí)"],
+["Porovnej **autofagii a heterofagii** (autofagozom × heterofagozom).","• **autofagie**: buňka obalí vlastní poškozené organely a proteiny membránou → **autofagozom** → splyne s lyzozomem (Nobelova cena 2016 – Ohsumi)|• **heterofagie**: buňka tráví materiál přijatý zvenčí (fagocytóza) v **heterofagozomu**|**Pozor:** ve skriptech jsou definice autofagozomu a heterofagozomu prohozené.","u"],
+["Co je **autolýza** a co jsou **lyzozomální střádavá onemocnění**?","• **autolýza** – po smrti nebo těžkém poškození buňky uniknou lyzozomální enzymy a buňku samy stráví|• **střádavá onemocnění** – dědičně chybí jeden lyzozomální enzym → jeho substrát se hromadí (např. **α-manosidóza skotu**, GM1 gangliosidóza psů a koček)","d"],
+["Co jsou **peroxizomy** a jaké mají funkce?","• váčky s **oxidázami** (tvoří H2O2) a **katalázou** (rozkládá H2O2 na vodu a kyslík)|• **β-oxidace** mastných kyselin s velmi dlouhým řetězcem, syntéza **plazmalogenů** a žlučových kyselin, detoxikace (alkohol)|• nevznikají z Golgiho aparátu – proteiny se importují z cytosolu, peroxizomy se **dělí** nebo vznikají z ER§Kataláza je nutná, protože peroxid vodíku vznikající při oxidacích je pro buňku jedovatý.","u"]
+]);
+vetAdd("vet-bio","bio3-",3018,"Biologie 18 – Voda v buňce a osmotické jevy",
+"obsah vody|vlastnosti a funkce vody|osmóza, osmotický tlak|izo-, hypo-, hypertonické prostředí|plazmolýza, plazmoptýza, plazmorhiza, turgor|akvaporiny",[
+["Proč je **voda** pro buňku nepostradatelná?","Buňka obsahuje **60–90 % vody** (méně jen spory a semena).|• **polární** molekula s vodíkovými můstky → výborné **rozpouštědlo** iontů a polárních látek|• prostředí a účastník reakcí (**hydrolýza**)|• disociace látek na ionty|• **transport** látek|• velká tepelná kapacita → **termoregulace**"],
+["Vysvětli **osmózu** a **osmotický tlak**.","• **osmóza** = pasivní pohyb **vody** polopropustnou membránou z prostředí s **nižší** koncentrací rozpuštěných látek do prostředí s **vyšší** koncentrací|• **osmotický tlak** = tlak, který by osmózu zastavil; roste s počtem osmoticky aktivních částic|• urychlují ji **akvaporiny** (vodní kanály; ledviny – ADH, Nobelova cena 2003)"],
+["Co se stane s živočišnou a rostlinnou buňkou v **hypotonickém** prostředí?","Venku je **méně** rozpuštěných látek → voda proudí **do buňky**.|• živočišná buňka nabobtná a praskne – **plazmoptýza** (u erytrocytů **hemolýza**)|• rostlinná se nerozpadne, stoupne **turgor** – stěna ji udrží|**Pozor:** skripta popisují koncentraci vody uvnitř a vně obráceně.§Proto se do žíly nesmí podat čistá voda – erytrocyty by hemolyzovaly.","u"],
+["Co se stane s buňkou v **hypertonickém** a **izotonickém** prostředí?","• **hypertonické**: voda z buňky odchází – živočišná se svraští (**plazmorhiza**), u rostlinné se protoplast odtrhne od stěny (**plazmolýza**)|• **izotonické**: osmolarita stejná, čistý tok vody nulový – **0,9 % NaCl** (fyziologický roztok)"]
+]);
+vetAdd("vet-bio","bio3-",3019,"Biologie 19 – Biopolymery: bílkoviny (struktura, funkce)",
+"aminokyseliny, peptidová vazba|struktura 1.–4.|fibrilární × globulární|denaturace|funkce|enzymy, alosterie|průkaz",[
+["Z čeho se skládají **bílkoviny** a jak vzniká peptidová vazba?","• monomery = **aminokyseliny** (–NH2 a –COOH na α-uhlíku, liší se postranním řetězcem)|• **20 standardních** + selenocystein a pyrrolysin|• **peptidová vazba** vzniká kondenzací –COOH jedné AK s –NH2 druhé za odštěpení vody; řetězec má **N-konec a C-konec**|• bílkoviny tvoří asi **polovinu sušiny** buňky"],
+["Vysvětli **čtyři úrovně struktury** bílkovin a co je drží pohromadě.","• **primární** – pořadí AK, určené genem (peptidové vazby)|• **sekundární** – **α-helix, β-list**; vodíkové můstky mezi peptidovými vazbami|• **terciární** – prostorové sbalení řetězce; disulfidové můstky, iontové, vodíkové a **hydrofobní** interakce postranních řetězců|• **kvartérní** – spojení více podjednotek (hemoglobin = 4); převážně nekovalentní, někdy disulfidy§Tvar určuje funkci – a tvar je zakódovaný v primární struktuře. Dnes ho z ní umí předpovědět AI (**AlphaFold**, Nobelova cena 2024).","u"],
+["Co je **denaturace** a jak se liší od vratné změny konformace?","• **denaturace**: rozrušení prostorové struktury (teplo, extrémní pH, těžké kovy, kyseliny) se **ztrátou funkce**; primární struktura zůstává|• **vratná změna konformace** (navázání ligandu, fosforylace) slouží k **regulaci** aktivity|Průkaz: srážení bílkoviny HNO3 – **xantoproteinová reakce** (žluté zbarvení)."],
+["Vyjmenuj **funkce bílkovin** s příklady.","• stavební – kolagen, keratin, cytoskelet|• **enzymová** – katalýza|• informační – hormony (inzulin), receptory|• transportní – hemoglobin, albumin, přenašeče|• obranná – protilátky|• pohybová – aktin, myosin|• zásobní – kasein, ovalbumin|¶**Fibrilární** (kolagen, keratin) jsou vláknité a nerozpustné, **globulární** (enzymy, albumin) kulovité a rozpustné."],
+["Vysvětli, jak pracuje **enzym** a co je **alosterická regulace**.","• enzym váže substrát v **aktivním centru**, snižuje **aktivační energii** a reakci urychlí, sám se nespotřebuje|• je **specifický** pro substrát i typ reakce|• **alosterická regulace**: efektor se naváže mimo aktivní centrum, změní tvar enzymu a tím jeho aktivitu (např. zpětnovazebná inhibice konečným produktem)|Ne všechny biokatalyzátory jsou bílkoviny – existují **ribozymy**.","u"]
+]);
+vetAdd("vet-bio","bio3-",3020,"Biologie 20 – Proteom, proteomika",
+"proteom × genom|proměnlivost proteomu|cíle a přístupy proteomiky|metody|využití",[
+["Vysvětli rozdíl mezi **genomem a proteomem**.","• **genom** = celá genetická informace; ve všech buňkách organismu prakticky **stejný a stálý**|• **proteom** = všechny proteiny buňky nebo tkáně v daném čase; **neustále se mění** podle typu buňky, vývoje, prostředí a nemoci|• proteinů je víc než genů: z ~20 000 lidských genů vznikají díky **alternativnímu sestřihu** a **posttranslačním úpravám** statisíce proteoforem§Jaterní buňka a neuron mají stejný genom, ale úplně jiný proteom – a právě proteom určuje, co buňka dělá.","d"],
+["Co dělá **proteomika** a jakými metodami?","Identifikuje, kvantifikuje a charakterizuje proteiny buňky za daných podmínek, studuje jejich funkce a interakce.|• **2D elektroforéza** – izoelektrická fokusace (podle náboje) + SDS-PAGE (podle velikosti)|• **hmotnostní spektrometrie** – identifikace proteinů|• western blot, proteinové čipy, **bioinformatika**|¶**Izoelektrický bod** = pH, při kterém protein nemá výsledný náboj a v elektrickém poli se nepohybuje."],
+["K čemu se proteomika využívá v **medicíně**?","• srovnání **zdravé × nemocné** (nádorové) tkáně|• hledání **biomarkerů** v krvi a moči pro diagnostiku|• hledání cílových proteinů pro **léky** a sledování jejich účinku|• pochopení mechanismu nemocí"]
+]);
+vetAdd("vet-bio","bio3-",3021,"Biologie 21 – Biopolymery: polysacharidy (struktura, funkce)",
+"monomery, glykosidová vazba α/β|homo- a heteropolymery|zásobní: škrob, glykogen|strukturní: celulóza, chitin|glykosaminoglykany|průkaz",[
+["Jak jsou stavěny **polysacharidy** a jak se dělí?","• monomery: hexózy (glukóza, galaktóza, fruktóza), pentózy, deriváty (glukosamin)|• spojeny **glykosidovou vazbou** (α nebo β)|• **homopolysacharidy** (jeden druh monomeru – škrob, celulóza) × **heteropolysacharidy** (víc druhů – hyaluronan)|• **zásobní** (škrob, glykogen) × **strukturní** (celulóza, chitin)"],
+["Porovnej **škrob a glykogen**.","• **škrob** (rostliny) = **amylóza** (nevětvená šroubovice, α-1,4) + **amylopektin** (větvený, α-1,4 a α-1,6); důkaz **Lugolovým roztokem** (modrá)|• **glykogen** (živočichové, houby) = podobný amylopektinu, ale **víc větvený**|• **jaterní** glykogen udržuje glykemii celého těla, **svalový** slouží jen svalu§Větvení dává mnoho volných konců – enzymy z nich mohou uvolňovat glukózu na mnoha místech najednou, což je rychlé."],
+["Vysvětli, proč býložravec dokáže využít **celulózu** a člověk ne.","**Celulóza** je lineární polymer glukózy s **β-1,4** vazbami – nejhojnější organická látka na Zemi. Savci nemají enzym **celulázu**, který β-vazbu štěpí.|• přežvýkavci ji tráví díky mikroorganismům v **bachoru**, koně a králíci ve **slepém střevě a tračníku**§Zásobní polysacharidy mají α-vazby (snadno štěpitelné), strukturní β-vazby (pevné vlákna spojená vodíkovými můstky).","u"],
+["Porovnej **chitin a glykosaminoglykany**.","• **chitin** – polymer **N-acetylglukosaminu** (β-1,4): kostra členovců, stěna hub|• **glykosaminoglykany** – heteropolysacharidy (kyselina hyaluronová, chondroitinsulfát, heparin) v **mezibuněčné hmotě**, chrupavce a synoviální tekutině; vážou vodu|**Pozor:** skripta chybně řadí sliz a chrupavku k chitinu.","u"]
+]);
+vetAdd("vet-bio","bio3-",3022,"Biologie 22 – Biopolymery: lipidy (struktura, funkce)",
+"vlastnosti a funkce|jednoduché, složené, izoprenoidní|mastné kyseliny – nasycené, nenasycené, esenciální|průkaz|lipoproteiny",[
+["Co jsou **lipidy** a jaké mají funkce?","Látky nerozpustné ve vodě, rozpustné v nepolárních rozpouštědlech.|• **zásoba energie** (~38 kJ/g – dvakrát víc než cukry a bílkoviny)|• tepelná a mechanická **izolace**|• **stavba membrán** (fosfolipidy, cholesterol)|• **signály** (steroidní hormony, eikosanoidy)|• rozpouštědlo vitaminů **A, D, E, K**|Důkaz: **Sudan III** (oranžovočervená)."],
+["Jak se lipidy **dělí**?","• **jednoduché** – estery mastných kyselin s alkoholy: **triacylglyceroly**, vosky|• **složené** – navíc fosfát (**fosfolipidy**) nebo cukr (**glykolipidy**)|• **izoprenoidní (steroidy)** – odvozené od steranu: **cholesterol**, steroidní hormony, žlučové kyseliny, vitamin D"],
+["Porovnej **nasycené a nenasycené** mastné kyseliny; které jsou esenciální?","• **nasycené** (palmitová, stearová) – jen jednoduché vazby, rovný řetězec, pevné tuky|• **nenasycené** (olejová, linolová) – dvojné vazby ohýbají řetězec, nižší bod tání, oleje|• **esenciální**: **linolová (ω-6)** a **α-linolenová (ω-3)**|• **kočka** potřebuje v krmivu i **arachidonovou** – má velmi nízkou aktivitu Δ6-desaturázy§Ohnuté řetězce nenasycených kyselin se nemohou těsně skládat k sobě, proto jsou tekuté a zvyšují tekutost membrán.","u"],
+["Vysvětli **transport lipidů krví** a funkci lipoproteinů.","Volné mastné kyseliny nese **albumin**, ostatní lipidy **lipoproteiny** (jádro z TAG a esterů cholesterolu, povrch z fosfolipidů a apoproteinů).|• **chylomikrony** – tuky z potravy ze střeva|• **VLDL** – z jater do tkání → IDL → **LDL**|• **LDL** – nese cholesterol do periferních tkání (aterogenní)|• **HDL** – odvádí cholesterol z periferie zpět do jater (protektivní)|**Pozor:** skripta popisují LDL a HDL nepřesně jako transport tuků mezi játry a tukovou tkání.","u"]
+]);
+vetAdd("vet-bio","bio3-",3023,"Biologie 23 – Získávání energie buňkou (zdroje energie pro buňku)",
+"na co buňka potřebuje energii|typy výživy|postupné uvolňování energie|anaerobní glykolýza × oxidativní fosforylace|ATP",[
+["Na co buňka **energii** potřebuje a v jaké formě ji umí využít?","• **biosyntézy** (endergonické reakce), **aktivní transport**, **pohyb**, vedení vzruchu, teplo|• využít umí jen **energii chemických vazeb** (ostatní formy se mění v teplo) – výjimkou je **světlo** při fotosyntéze|• chemickou energii mění na mechanickou, elektrickou, světelnou (bioluminiscence) a teplo"],
+["Jak se organismy dělí podle **zdroje energie a uhlíku**?","• **fotoautotrofové** – světlo + CO2 (rostliny, sinice)|• **chemoautotrofové (chemolitotrofové)** – oxidace anorganických látek (H2, S, Fe2+, NH3) + CO2; jen některé bakterie a archea|• **chemoheterotrofové** – energie i uhlík z organických látek (živočichové, houby, většina bakterií)","u"],
+["Proč buňka uvolňuje energii **postupně** a jaký je rozdíl mezi glykolýzou a oxidativní fosforylací?","Najednou uvolněná energie by poškodila buňku a ztratila se jako teplo – proto se živiny oxidují v **řadě kroků**.|• **anaerobní glykolýza** (cytosol): glukóza → 2 pyruvát/laktát, čistě **2 ATP**|• **úplná oxidace** s **oxidativní fosforylací** (mitochondrie): asi **30–32 ATP** (starší údaj 36–38)|U bakterií probíhá oxidativní fosforylace na **plazmatické membráně** (skripta uvádějí mezozomy – ty jsou artefakt fixace).","u"],
+["Proč je **ATP** univerzálním přenašečem energie?","**ATP** = adenin + ribóza + 3 fosfáty se dvěma **makroergními vazbami**.|• jediná reakce (hydrolýza na ADP + Pi) rychle uvolní velkou dávku energie|• malé, pohyblivé, všude k dispozici|• ADP se stále znovu fosforyluje – ATP je „dobíjecí baterie“, ne zásoba"]
+]);
+vetAdd("vet-bio","bio3-",3024,"Biologie 24 – Fotosyntéza, detaily oxygenní fotosyntézy",
+"definice, organismy|rovnice|světelná fáze – fotolýza vody, ATP, NADPH|fotosystémy I a II|Calvinův cyklus, RuBisCO|C4 a CAM|význam",[
+["Popiš **fotosyntézu** – kdo ji provádí a jaká je rovnice.","Endergonický děj, kdy fotoautotrofové využijí světlo k syntéze organických látek z CO2 a vody.|• **6 CO2 + 12 H2O → C6H12O6 + 6 O2 + 6 H2O**|• oxygenní: rostliny, řasy, sinice|• anoxygenní (bez O2, bakteriochlorofyl): některé bakterie|**Kyslík** pochází z rozkladu **vody**, ne z CO2."],
+["Vysvětli průběh **světelné fáze**.","Probíhá v **tylakoidní membráně**.|• **fotosystém II (P680)** pohltí světlo a rozkládá **vodu** → O2, protony, elektrony|• elektrony putují přes **cytochrom b6f** (čerpá protony do lumen) k **fotosystému I (P700)**|• PSI redukuje **NADP+ na NADPH**|• protonový gradient pohání **ATP-syntázu** → ATP|Výsledek: **O2, NADPH, ATP**."],
+["Vysvětli **Calvinův cyklus**.","Ve **stromatu**:|• enzym **RuBisCO** naváže CO2 na ribulóza-1,5-bisfosfát → 2× 3-fosfoglycerát|• ten se za spotřeby ATP a NADPH redukuje na **glyceraldehyd-3-fosfát**|• většina se použije na **regeneraci** ribulózy, zbytek na **cukry**|Na 1 glukózu: **6 CO2, 18 ATP, 12 NADPH**.|**Pozor:** skripta tvrdí, že ze 6 pentóz a 6 CO2 vznikne 6 hexóz – vznikne čistě **jedna**, zbytek se recykluje.","u"],
+["Co jsou **C4 a CAM rostliny** a proč vznikly?","RuBisCO umí kromě CO2 vázat i O2 (**fotorespirace** – ztráta). C4 a CAM rostliny CO2 nejprve předběžně zachytí:|• **C4** (kukuřice) – **prostorově** oddělí zachycení a Calvinův cyklus|• **CAM** (sukulenty) – **časově**: CO2 přijímají v noci, kdy mají otevřené průduchy|Výhoda v horku a suchu.","d"],
+["Jaký má fotosyntéza **globální význam**?","• zdroj **organických látek** pro téměř všechny potravní řetězce|• zdroj **kyslíku** v atmosféře|• původ **fosilních paliv**|• RuBisCO je nejhojnější protein na Zemi"]
+]);
+vetAdd("vet-bio","bio3-",3025,"Biologie 25 – Respirace, detaily získávání energie z organických molekul potravy",
+"respirace jako řízené spalování|dýchací řetězec – přenašeče|cytochromy, cytochrom-c-oxidáza|zdroje NADH a FADH2|rovnice|původ CO2|exergonické × endergonické reakce",[
+["Co je **buněčné dýchání** a jaká je jeho rovnice?","**Řízená postupná oxidace** organických látek, při které elektrony putují přes řadu přenašečů až na **kyslík**.|• **C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + energie** (ATP + teplo)|• **CO2** vzniká **dekarboxylací** (pyruvát, Krebsův cyklus), ne přímou reakcí uhlíku s kyslíkem|• **voda** vzniká na konci dýchacího řetězce redukcí O2"],
+["Popiš **dýchací řetězec** – kde je a jak funguje.","Ve **vnitřní membráně mitochondrií** (u bakterií v plazmatické membráně).|• **NADH a FADH2** (z Krebsova cyklu, β-oxidace, glykolýzy) předají elektrony|• přenašeče seřazené podle **rostoucího redoxního potenciálu**: FMN, FeS centra, **ubichinon**, **cytochromy** (hem s Fe3+/Fe2+), měď|• **cytochrom-c-oxidáza** předá elektrony na **O2** → voda|• energie se využije k čerpání protonů → ATP|**Pozor:** vitamin B12 mezi přenašeče nepatří (chyba ve skriptech).","u"],
+["Proč jsou **kyanid, CO a sulfan** smrtelné?","Blokují **cytochrom-c-oxidázu** – elektrony se nemohou předat kyslíku, dýchací řetězec se zastaví a buňky přestanou tvořit ATP, přestože je v krvi dost kyslíku.","d"],
+["Vysvětli rozdíl mezi **exergonickou a endergonickou** reakcí a jak je buňka propojuje.","• **exergonická** – uvolňuje energii (ΔG < 0), probíhá samovolně (oxidace živin)|• **endergonická** – energii potřebuje (ΔG > 0) – syntézy|• buňka je **spřahuje**: endergonická reakce probíhá zároveň s exergonickou, nejčastěji s **hydrolýzou ATP**"]
+]);
+vetAdd("vet-bio","bio3-",3026,"Biologie 26 – Anabolismus a katabolismus, katalýza, aktivované nosičové molekuly",
+"anabolismus × katabolismus|rovnováha ATP|katalýza enzymy|ATP – vznik a využití|GTP, FAD, NADH, NADPH, acetyl-CoA|evoluční původ nosičů",[
+["Porovnej **anabolismus a katabolismus**.","• **katabolismus** – odbourávání živin (oxidace), **exergonický**, vzniká ATP a redukovaná NADH|• **anabolismus** – **biosyntézy** (proteiny, NK, lipidy, polysacharidy), **endergonický**, spotřebovává ATP a NADPH|• oba jsou propojené přes **ATP** a společné meziprodukty (acetyl-CoA)|Při dostatku živin jde ATP na růst a dělení, při hladovění jen na udržení života."],
+["Jak vzniká **ATP** a kolik energie uvolní jeho hydrolýza?","• **substrátová fosforylace** – přímo v reakci (glykolýza, Krebsův cyklus)|• **oxidativní fosforylace** – dýchací řetězec + ATP-syntáza|• **fotofosforylace** – v chloroplastech|• hydrolýza ATP → ADP: **ΔG°' ≈ −30,5 kJ/mol** (v buňce až −50)|• anaerobně z glukózy **2 ATP**, aerobně ~**30–32 ATP**|**Pozor:** skripta uvádějí 20,3 kJ/mol a úplnou oxidaci chybně nazývají „aerobní glykolýza“.","u"],
+["Porovnej **aktivované nosiče**: NADH, NADPH, FAD, GTP, acetyl-CoA.","• **NADH** – nese elektrony z katabolismu do dýchacího řetězce|• **NADPH** – nese elektrony pro **biosyntézy** a fotosyntézu|• **FAD/FMN** – prostetické skupiny dehydrogenáz, nesou 2 H|• **GTP** – energie pro **translaci**, signalizace (G-proteiny)|• **acetyl-CoA** – aktivovaná octová kyselina; vstup do Krebsova cyklu, výchozí látka syntézy MK a cholesterolu§Oddělení NADH (katabolismus) a NADPH (anabolismus) umožňuje řídit obě dráhy nezávisle."],
+["Proč obsahují nosiče energie **adenin a ribózu**?","Jsou pozůstatkem **světa RNA**, kdy hlavními katalyzátory byly molekuly RNA – nukleotidové „rukojeti“ zůstaly zachovány v ATP, NAD, FAD i CoA."],
+["Jak **enzymy** urychlují reakce?","Snižují **aktivační energii** – reakce proběhne až **10^14×** rychleji. Rovnováhu reakce nemění, jen rychlost, a jsou vysoce **specifické**.|• ATP využívají ligázy (nové vazby), ATPázy (pohyb, pumpy), kinázy (přenos fosfátu)"]
+]);
+vetAdd("vet-bio","bio3-",3027,"Biologie 27 – Katabolismus: trávení, rozklad monomerů a vznik acetyl-CoA",
+"cíle katabolismu|3 fáze katabolismu|trávení|glykolýza|oxidační dekarboxylace pyruvátu|fermentace",[
+["Popiš **tři fáze katabolismu**.","1) **trávení** – hydrolýza makromolekul na monomery (střevo, lyzozomy); energie se nezíská|2) **rozklad monomerů na acetyl-CoA** – glykolýza, β-oxidace, odbourání AK; vzniká NADH a trocha ATP|3) **Krebsův cyklus + oxidativní fosforylace** – úplná oxidace na CO2, většina ATP|Konečné produkty: **CO2, H2O, NH3** (u savců močovina)."],
+["Vysvětli **glykolýzu** a osud pyruvátu.","• **cytosol**, 10 reakcí, bez kyslíku|• glukóza (6C) → **2 pyruváty** (3C) + čistě **2 ATP + 2 NADH**|• **s kyslíkem**: pyruvát jde do mitochondrie → **oxidační dekarboxylace** (pyruvátdehydrogenáza) → **acetyl-CoA** + CO2 + NADH|• **bez kyslíku**: pyruvát → **laktát** (sval, erytrocyty) nebo etanol (kvasinky)§Při kvašení se NADH zpětně oxiduje na NAD+ – bez toho by se glykolýza zastavila."],
+["Odkud všude vzniká **acetyl-CoA**?","Z **glukózy** (přes pyruvát), z **mastných kyselin** (β-oxidace) a z některých **aminokyselin** – je to křižovatka metabolismu, kde se setkávají dráhy všech živin."]
+]);
+vetAdd("vet-bio","bio3-",3028,"Biologie 28 – Katabolismus: zpracování acetyl-CoA a uložení energie do ATP",
+"Krebsův cyklus|bilance acetyl-CoA|výtěžek z glukózy, účinnost|chemiosmotické spřažení|mitochondrie × chloroplast|ukládání zásob",[
+["Co se děje s **acetyl-CoA** v Krebsově cyklu?","V **matrix mitochondrie** se acetyl oxiduje na CO2. Z jednoho acetyl-CoA vznikne:|• **2 CO2**|• **3 NADH + 1 FADH2** (4 páry vodíků)|• **1 GTP (ATP)**|NADH a FADH2 pak odevzdají elektrony do dýchacího řetězce."],
+["Vysvětli **chemiosmotické spřažení** (Mitchell).","1) elektrony putují přes proteinové komplexy membrány|2) uvolněná energie **čerpá protony** přes membránu → elektrochemický gradient|3) protony tečou zpět **ATP-syntázou** a pohánějí syntézu ATP|Peter Mitchell – Nobelova cena 1978.§Je to jako přehrada: dýchací řetězec napouští vodu (protony) nahoru, ATP-syntáza je turbína."],
+["Jaká je **účinnost** a jak se ukládají přebytky živin?","• z 1 glukózy ~**30–32 ATP**, do ATP se uloží **40–50 %** energie, zbytek je teplo|• přebytek glukózy → **glykogen** (játra, svaly; zásoba asi na den)|• přebytek → **triacylglyceroly** v tukové tkáni (zásoba na týdny)"],
+["Porovnej chemiosmózu v **mitochondrii a chloroplastu**.","• **mitochondrie**: elektrony ze živin, protony čerpány do **mezimembránového prostoru**, 3 protonové pumpy, ATP vzniká v matrix|• **chloroplast**: elektrony z vody díky světlu, protony do **lumen tylakoidu**, jedna pumpa (cytochrom b6f), ATP vzniká ve stromatu|V obou případech **hlavička ATP-syntázy** míří do prostoru, kde se ATP spotřebuje."]
+]);
+vetAdd("vet-bio","bio3-",3029,"Biologie 29 – Chemiosmotické spřažení v mitochondriích (oxidativní fosforylace)",
+"postupná oxidace vodíku|komplexy a protonové pumpy|protonový gradient|ATP-syntáza|význam kyslíku|inhibitory a rozpojovače",[
+["Vysvětli **oxidativní fosforylaci** krok po kroku.","1) NADH a FADH2 předají elektrony **komplexům I a II**|2) elektrony putují přes ubichinon, **komplex III**, cytochrom c, **komplex IV** na **O2** → voda|3) komplexy **I, III a IV čerpají protony** do mezimembránového prostoru (komplex II ne)|4) vzniká gradient: rozdíl pH (~7 vně × ~8 v matrix) + **elektrický potenciál**|5) protony tečou **ATP-syntázou** (rotor Fo + hlavička F1) → ATP|Na 1 ATP asi **3–4 H+** (skripta: 3).","u"],
+["Proč potřebujeme **dýchat kyslík**?","Kyslík je **konečný akceptor elektronů**. Bez něj se dýchací řetězec zastaví, protony se nečerpají a ATP vzniká jen glykolýzou (2 ATP z glukózy místo ~30).§Proto mozek, který je na oxidativní fosforylaci závislý, vydrží bez kyslíku jen minuty."],
+["Co jsou **rozpojovače** a **inhibitory** oxidativní fosforylace?","• **rozpojovače** – propustí protony mimo ATP-syntázu, energie se mění v **teplo**: 2,4-dinitrofenol, přirozeně **termogenin** v hnědém tuku|• **inhibitory**: rotenon (komplex I), **kyanid, CO, sulfan, azid** (komplex IV), oligomycin (ATP-syntáza)","d"]
+]);
+vetAdd("vet-bio","bio3-",3030,"Biologie 30 – Chemiosmotické spřažení v chloroplastech (fotosyntetická fosforylace)",
+"fotosystémy|protonová pumpa cytochrom b6f|gradient lumen × stroma|ATP-syntáza|cyklická a necyklická fotofosforylace",[
+["Vysvětli **fotofosforylaci** v chloroplastu.","• světlo v **fotosystémech** vybudí elektrony chlorofylu|• elektrony putují přes **cytochrom b6f** – jedinou protonovou pumpu – protony jdou do **lumen tylakoidu**; další protony přidá rozklad vody|• lumen je kyselé (skripta pH 3–3,5, měření in vivo spíš ~5–6), stroma ~pH 8|• protony tečou zpět **ATP-syntázou** do **stromatu** → tam vzniká ATP pro Calvinův cyklus","u"],
+["Porovnej **necyklickou a cyklickou** fotofosforylaci.","• **necyklická**: voda → PSII → PSI → NADP+; vzniká **O2, NADPH i ATP**|• **cyklická**: elektrony z PSI se vracejí přes cytochrom b6f zpět; vzniká **jen ATP**§Calvinův cyklus potřebuje víc ATP než NADPH (18 : 12) – cyklická dráha dodá chybějící ATP.","d"]
+]);
+vetAdd("vet-bio","bio3-",3031,"Biologie 31 – Cytoskelet eukaryot a prokaryot",
+"funkce cytoskeletu|tři typy vláken|mikrotubuly, mikrofilamenta, intermediární filamenta|axonema, centriola|cytoskelet prokaryot",[
+["Jaké má **cytoskelet funkce**?","• udržuje **tvar** buňky a mechanickou pevnost|• **pohyb buňky** – bičíky, řasinky, panožky, svalový stah|• **pohyb uvnitř buňky** – transport organel a váčků, proudění cytoplazmy, rozchod chromozomů|• **fagocytóza, dělení** (vřeténko, cytokineze)§Cytoskelet je dynamický – vlákna se neustále skládají a rozkládají podle potřeby buňky."],
+["Porovnej **tři typy vláken** cytoskeletu.","• **mikrotubuly** (~25 nm, tubulin) – vycházejí z centrozomu; vřeténko, řasinky, „koleje“ pro transport|• **intermediární filamenta** (~10 nm) – nejpevnější, mechanická odolnost; na pohybu se nepodílejí|• **aktinová mikrofilamenta** (~7 nm) – pod membránou (kortex); tvar, améboidní pohyb, svalový stah s myosinem"],
+["Jakou stavbu má **axonema a centriola**?","• **axonema** řasinky a bičíku: **9 periferních dubletů + 2 centrální mikrotubuly (9×2 + 2)**|• **centriola** a bazální tělísko: **9 tripletů (9×3 + 0)**|**Pozor:** skripta zde chybně uvádějí „9+1“.","u"],
+["Mají **prokaryota cytoskelet**?","Ano – homology eukaryotních proteinů:|• **FtsZ** (obdoba tubulinu) – Z-prstenec v místě dělení|• **MreB** (obdoba aktinu) – tvar tyčinek|• **crescentin** (obdoba intermediárních filament) u Caulobacter§Cytoskelet je tedy evolučně starší než eukaryota.","d"]
+]);
+vetAdd("vet-bio","bio3-",3032,"Biologie 32 – Střední (intermediární) filamenta: typy, význam",
+"vlastnosti|lokalizace|stavba|třídy|diagnostický význam",[
+["Popiš **intermediární filamenta** – stavbu a vlastnosti.","• průměr **~10 nm**, nejpevnější vlákna cytoskeletu, odolávají tahu|• stavba jako **lano**: proteiny s α-šroubovicí → stočené dimery → tetramery → vlákno|• síť kolem jádra táhnoucí se k membráně, kotví v **desmozomech a hemidesmozomech**|• v jádře tvoří **jadernou laminu**§Přes desmozomy propojí cytoskelety sousedních buněk – celá vrstva epitelu pak odolá natažení jako jeden celek."],
+["Vyjmenuj **třídy** intermediárních filament a kde se vyskytují.","• **keratiny** – epitely, chlupy, rohovina, kopyta|• **vimentin** – mezenchymové buňky; **desmin** – sval; **GFAP** – glie|• **neurofilamenta** – neurony|• **laminy** – jaderná lamina (při mitóze se fosforylací rozpadají)"],
+["Jaký mají intermediární filamenta **diagnostický a klinický** význam?","• typ filamenta prozradí **původ nádoru**: cytokeratin → karcinom, vimentin → sarkom, GFAP → gliom, desmin → nádor svalu|• mutace keratinů → křehkost kůže (**epidermolysis bullosa**)|• mutace laminů → **progerie** a další laminopatie","d"]
+]);
+vetAdd("vet-bio","bio3-",3033,"Biologie 33 – Mikrotubuly: složení, význam",
+"tubulin, GTP|protofilamenta|polarita|dynamická nestabilita|funkce|léčiva",[
+["Popiš **stavbu mikrotubulu**.","• heterodimery **α- a β-tubulinu**, které vážou **GTP**|• dimery tvoří **protofilamenta**; **13** protofilament dá dutý válec o průměru 25 nm|• **polarita**: **plus konec** (β-tubulin) rychle roste, **minus konec** (α-tubulin) ukotven v centrozomu"],
+["Vysvětli **dynamickou nestabilitu** mikrotubulů.","Mikrotubuly střídavě **rostou a prudce se zkracují**.|• dimery s **GTP** tvoří na konci stabilní „čepičku“|• po hydrolýze GTP na GDP se tubulin ohne a konec se rozpadá|§Díky tomu buňka rychle přestaví síť – např. při mitóze mikrotubuly „hledají“ kinetochory chromozomů."],
+["Jaké mají mikrotubuly **funkce**?","• **dělicí vřeténko**|• **axonema** řasinek a bičíků|• **koleje pro transport** váčků a organel – motory **kinesin** a **dynein**|• polarita a tvar buňky"],
+["Jak na mikrotubuly působí **léčiva a jedy** – a proč to zajímá veterináře?","• **kolchicin**, vinka alkaloidy (vinkristin) – brání polymeraci → zastaví mitózu|• **taxol (paklitaxel)** – stabilizuje mikrotubuly → také zastaví mitózu|• **benzimidazolová anthelmintika** (fenbendazol, albendazol) – vážou **β-tubulin parazita** silněji než hostitele; **rezistence** vzniká bodovou mutací v genu pro β-tubulin§Parazit bez funkčních mikrotubulů nedokáže přijímat živiny ani se dělit.","d"]
+]);
+vetAdd("vet-bio","bio3-",3034,"Biologie 34 – Centrozom: složení, význam",
+"organizační centrum mikrotubulů|γ-tubulin|centrioly|duplikace|bazální tělíska|centrozom při oplození|rostliny",[
+["Co je **centrozom** a jak organizuje mikrotubuly?","Hlavní **organizační centrum mikrotubulů** živočišné buňky, leží u jádra.|• obsahuje **pár centriol** v pravém úhlu a okolní hmotu|• mikrotubuly vyrůstají z prstenců **γ-tubulinu** (nukleační místa) – minus konec zůstává ukotven, roste plus konec|**Pozor:** skripta chybně uvádějí α-tubulin.","u"],
+["Jakou roli má centrozom při **dělení buňky**?","• v S-fázi se **zdvojí**|• dva centrozomy putují k **pólům** a organizují **dělicí vřeténko**|• určují počet a orientaci mikrotubulů a tím rozdělení buněčného materiálu§Nadpočetné centrozomy (typické pro nádorové buňky) vedou k chybnému rozchodu chromozomů."],
+["Co se děje s centrozomem v **řasinkovém epitelu** a při **oplození**?","• v řasinkovém epitelu se centrioly zmnoží na stovky a stanou se **bazálními tělísky** řasinek|• oocyt většiny savců centrioly ztrácí – **centriolu do zygoty vnáší spermie** (výjimkou jsou hlodavci)|• **vyšší rostliny centrioly nemají**","u"]
+]);
+vetAdd("vet-bio","bio3-",3035,"Biologie 35 – Aktinová filamenta: složení, význam",
+"aktin, polarita|aktin-vázající proteiny|svazky a sítě|funkce|jedy",[
+["Popiš **aktinová filamenta** a srovnej je s mikrotubuly.","• z **G-aktinu** polymeruje **F-aktin** – dvoušroubovice ~7 nm|• **polarita**: plus konec roste rychleji|• tenčí, pružnější a kratší než mikrotubuly, ale je jich mnohem víc|• s více než 50 **aktin-vázajícími proteiny** (myosin, fimbrin, filamin, spektrin) tvoří **svazky a sítě**"],
+["Jaké mají aktinová vlákna **funkce**?","• **svalový stah** s myosinem|• **buněčný kortex** pod membránou – tvar|• **améboidní pohyb** a **fagocytóza**|• **mikroklky** enterocytů (stálé svazky)|• **kontraktilní prstenec** při cytokinezi"],
+["Které látky ovlivňují **aktin**?","• **cytochalasiny** – brání polymeraci|• **faloidin** (muchomůrka zelená) – stabilizuje vlákna; fluorescenčně značený slouží k barvení aktinu","d"]
+]);
+vetAdd("vet-bio","bio3-",3036,"Biologie 36 – Molekulové motory: typy, význam",
+"definice|stavba|kinesiny a dyneiny|myosiny|mechanismus kroku|klouzání vláken",[
+["Co jsou **molekulové motory** a jak jsou stavěny?","**Mechanochemické ATPázy**, které mění energii ATP v pohyb po vláknech cytoskeletu.|• **motorová doména (hlavička)** – váže se na vlákno, štěpí ATP|• **koncová doména** – váže náklad (váček, organelu, jiné vlákno)|• krok: vazba → hydrolýza ATP → změna tvaru hlavičky → posun → obnova; pracují, dokud je ATP"],
+["Porovnej **kinesiny, dyneiny a myosiny**.","• **kinesiny** – po mikrotubulech většinou k **plus konci** (z centra na periferii; v axonu anterográdně)|• **dyneiny** – po mikrotubulech k **minus konci** (k centru; retrográdně); pohánějí i řasinky a bičíky|• **myosiny** – po **aktinu**; myosin I transport váčků, **myosin II** svalový stah a cytokineze§Viry jako vzteklina využívají dynein, aby se dostaly po axonu do těla neuronu a do CNS."],
+["Co je **klouzání vláken** a jaká je účinnost motorů?","Motor ukotvený na jednom vlákně „kráčí“ po sousedním → vlákna se vůči sobě posouvají (sval, řasinky).|• účinnost asi **50 %**; u myosinu se síly mnoha hlaviček sčítají"]
+]);
+vetAdd("vet-bio","bio3-",3037,"Biologie 37 – Svalový pohyb",
+"myosin II|sarkomera|teorie klouzání vláken|cyklus hlavičky|elektromechanické spřažení|troponin a tropomyosin|relaxace|rigor mortis, maligní hypertermie",[
+["Popiš **sarkomeru** a teorii klouzání vláken.","• **sarkomera** = základní kontraktilní jednotka mezi dvěma **Z-disky** (~2,5 µm)|• silná **myosinová** vlákna uprostřed, tenká **aktinová** vlákna ukotvená v Z-discích|• při stahu se aktin **zasouvá** mezi myosin – délka vláken se nemění, zkracuje se sarkomera|• jedna hlavička myosinu za cyklus spotřebuje 1 ATP a posune se o ~5 nm"],
+["Vysvětli **elektromechanické spřažení** – od vzruchu ke stahu.","1) akční potenciál na **sarkolemě**|2) šíří se **T-tubuly** do nitra vlákna|3) otevřou se Ca2+ kanály **sarkoplazmatického retikula** → Ca2+ do cytosolu|4) Ca2+ se naváže na **troponin C**|5) troponin posune **tropomyosin**, který v klidu zakrývá vazebná místa na aktinu|6) myosin se naváže → **stah**|Relaxace: pumpy (**SERCA**) vrátí Ca2+ do retikula."],
+["Co je **rigor mortis** a **maligní hypertermie prasat**?","• **rigor mortis** – po smrti chybí ATP, myosin se nemůže od aktinu **odpojit** → ztuhnutí svalů|• **maligní hypertermie** – mutace genu **RYR1** (Ca2+ kanál SR): při stresu nebo anestezii halothanem nekontrolovaný únik Ca2+ → ztuhlost, přehřátí, smrt; souvisí s **PSE masem**§Oba jevy ukazují, že ATP je potřeba nejen ke stahu, ale i k uvolnění svalu.","d"]
+]);
+vetAdd("vet-bio","bio3-",3038,"Biologie 38 – Bičíkový a řasinkový pohyb, eukaryota × prokaryota",
+"kinocilie – axonema 9×2+2|bazální tělísko|bičíky × řasinky|mechanismus|modifikace|primární cilium|bakteriální bičík",[
+["Vysvětli, jak se **ohýbá řasinka** eukaryot.","• uvnitř je **axonema 9×2 + 2**, ukotvená v **bazálním tělísku**|• **dyneinová raménka** jednoho dubletu kráčejí za spotřeby ATP po sousedním dubletu|• dublety jsou ale navzájem spojené, nemohou se volně posunout → posun se změní v **ohyb**"],
+["Porovnej **bičíky a řasinky** eukaryot.","• **bičíky**: dlouhé, málo (1–8), **vlnivý** pohyb, pohánějí buňku (spermie, bičíkovci)|• **řasinky**: krátké, mnoho, **veslovitý** úder, posouvají tekutinu po povrchu (dýchací cesty – **mukociliární clearance**, vejcovod, ependym)|• modifikace: undulující membrána trypanozom, cirri a membranely nálevníků"],
+["Co je **primární cilium** a **primární ciliární dyskineze**?","• **primární cilium** – nepohyblivá řasinka (**9×2 + 0**) na většině buněk, slouží jako „anténa“ pro signály; poruchy = ciliopatie (polycystóza ledvin)|• **primární ciliární dyskineze** – vadná dyneinová raménka → nepohyblivé řasinky: chronické záněty dýchacích cest, neplodnost, situs inversus; popsána i **u psů**","d"],
+["Porovnej **bakteriální a eukaryotní bičík**.","• **bakteriální**: z proteinu **flagelinu**, není krytý membránou, **rotuje** jako lodní šroub; motor v membráně pohání tok **H+ (Na+)**, ne ATP|• **eukaryotní**: krytý membránou, axonema z mikrotubulů, **vlní se**, pohání ho dynein a ATP|• rozmístění bakteriálních bičíků: mono-, lofo-, amfi-, **peritrichní**","d"]
+]);
+vetAdd("vet-bio","bio3-",3039,"Biologie 39 – Améboidní (měňavkovitý) pohyb",
+"princip|3 kroky|lamelipodia a filopodia|integriny|kontrakce zadní části|výskyt",[
+["Popiš **tři kroky** améboidního pohybu.","1) **vysunutí výběžku** – polymerace aktinu pod membránou ji tlačí dopředu|2) **přilnutí** – **integriny** se vně vážou na extracelulární matrix, uvnitř na aktin|3) **přitažení** zadní části – kontrakce aktinu s **myosinem II**|Výběžky: ploché **lamelipodia** (síť aktinu) a tenká **filopodia** (svazek 10–20 vláken)."],
+["Které buňky se pohybují **améboidně** a proč je to důležité?","• měňavky, **makrofágy a neutrofily** (cestují za infekcí – chemotaxe, fagocytóza)|• fibroblasty při hojení ran|• **metastazující nádorové buňky**§Pochopení améboidního pohybu je klíčem k pochopení zánětu i šíření nádorů."]
+]);
+vetAdd("vet-bio","bio3-",3040,"Biologie 40 – Molekulární struktura biomembrán (model tekuté mozaiky), membránové proteiny",
+"složení|membránové lipidy|model tekuté mozaiky|asymetrie|tekutost|periferní × integrální proteiny|funkce|rafty",[
+["Vysvětli **model tekuté mozaiky**.","**Singer a Nicolson (1972)**: membrána je souvislá **lipidová dvojvrstva**, ve které se lipidy i proteiny pohybují do stran; proteiny jsou v ní rozptýleny jako mozaika.|• hydrofilní **hlavičky** fosfolipidů k vodě na obou stranách, hydrofobní **řetězce** dovnitř|• hmotnostně lipidy : proteiny ~1 : 1, molárně ~50 : 1|• sacharidy na **vnější** straně (glykoproteiny, glykolipidy)§Dvojvrstva vzniká samovolně – je to termodynamicky nejvýhodnější uspořádání amfipatických molekul ve vodě."],
+["Co ovlivňuje **tekutost** membrány a jaké pohyby lipidy konají?","• **pohyby**: laterální difuze, rotace, ohýbání řetězců; přeskok mezi vrstvami (flip-flop) vzácně – pomocí **flipáz**|• tekutost **zvyšují** vyšší teplota, kratší a **nenasycené** řetězce|• **cholesterol** membránu stabilizuje (tlumí výkyvy tekutosti)"],
+["Proč je membrána **asymetrická** a co znamená fosfatidylserin venku?","Obě vrstvy mají jiné složení: **glykolipidy a sfingomyelin** vně, **fosfatidylserin** a fosfatidylethanolamin uvnitř.|• fosfatidylserin na vnější straně = signál **„sněz mě“** pro fagocyty při **apoptóze**","d"],
+["Porovnej **periferní a integrální** membránové proteiny a uveď jejich funkce.","• **periferní** – na povrchu, vázané polárními interakcemi|• **integrální** – zanořené hydrofobními úseky; **transmembránové** procházejí celou membránou (α-šroubovice nebo β-soudek)|• **funkce**: transport (kanály, přenašeče, pumpy), **receptory**, enzymy, spoje buněk a ukotvení cytoskeletu (integriny), rozpoznávání (MHC)|• **lipidové rafty** – mikrodomény bohaté na cholesterol a sfingolipidy, kde se shlukují signální proteiny"]
+]);
+vetAdd("vet-bio","bio3-",3041,"Biologie 41 – Zesílení plazmatické membrány (buněčný kortex, glykokalyx, buněčná stěna, extracelulární matrix)",
+"buněčný kortex|glykokalyx|buněčná stěna|extracelulární matrix|integriny",[
+["Co je **buněčný kortex** – příklad erytrocytu?","Síť vláknitých proteinů (**aktin, spektrin**) na vnitřní straně membrány, připojená přes transmembránové proteiny.|• v **erytrocytu** síť spektrinu (s ankyrinem) dává pevnost a pružnost při průchodu kapilárami; porucha → **sférocytóza**|• v jiných buňkách umožňuje i aktivní změny tvaru a pohyb","u"],
+["Co je **glykokalyx** a k čemu slouží?","Vrstva **oligosacharidů** glykoproteinů, glykolipidů a proteoglykanů na vnějším povrchu buňky.|• povrchový náboj, ochrana membrány|• **rozpoznávání a adheze** buněk|• **krevní skupiny**|Plynule přechází do extracelulární matrix."],
+["Porovnej **buněčnou stěnu** rostlin, hub a bakterií.","• **rostliny**: celulóza + hemicelulózy, pektiny|• **houby**: glukany, manany, **chitin**|• **bakterie**: **peptidoglykan**|Kostru tvoří mikrofibrily syntetizované na membráně, matrix dodává Golgiho aparát. Stěna určuje **tvar** a odolává **osmotickému tlaku**."],
+["Z čeho je **extracelulární matrix** živočichů a jak je spojená s buňkou?","• **vlákna**: **kolagen** (nejhojnější protein savců; k syntéze nutný **vitamin C**), elastin|• **amorfní hmota**: **proteoglykany** – vážou vodu, tvoří gel odolný proti tlaku (chrupavka)|• adhezivní glykoproteiny **fibronektin a laminin**|• **integriny** spojují matrix (vně) s aktinem (uvnitř) → transmembránový skelet"]
+]);
+vetAdd("vet-bio","bio3-",3042,"Biologie 42 – Membránový přenos (prostá difuze, aktivní a pasivní transport)",
+"prostá difuze|kanály × přenašeče|pasivní transport|aktivní transport|uniport, symport, antiport",[
+["Které látky projdou membránou samy a které potřebují transportéry?","• **prostá difuze**: malé **nepolární** (O2, CO2, N2, steroidy) a malé nenabité molekuly (etanol, omezeně voda)|• **transportéry** potřebují **ionty** a **polární** molekuly (glukóza, aminokyseliny)§Hydrofobní vnitřek dvojvrstvy je pro nabité a polární částice bariérou – proto buňka sadou transportérů přesně řídí, co projde."],
+["Porovnej **kanály a přenašeče**.","• **kanály** – vodou vyplněný pór, **velmi rychlé**, jen **pasivně** po gradientu; otevírají se napětím, ligandem nebo mechanicky (iontové kanály, akvaporiny)|• **přenašeče** – navážou látku a **změnou konformace** ji přenesou (jako turniket); pomalejší, mohou pracovat i **proti gradientu**|**Pozor:** skripta připisují změnu konformace kanálům – to je vlastnost přenašečů.","u"],
+["Porovnej **pasivní a aktivní transport**.","• **pasivní** – po elektrochemickém gradientu, **bez energie**: prostá difuze, usnadněná difuze (kanály, přenašeče GLUT)|• **aktivní** – **proti gradientu**, se spotřebou energie: hydrolýza ATP (pumpy), gradient jiného iontu (sekundární aktivní), světlo|• podle směru: **uniport** (1 látka), **symport** (2 látky stejně), **antiport** (2 látky opačně)"]
+]);
+vetAdd("vet-bio","bio3-",3043,"Biologie 43 – Spřažený transport látek a funkce sodnodraselné pumpy",
+"3 způsoby aktivního transportu|Na+/K+-ATPáza|cyklus pumpy|gradienty Na+ a K+|sekundárně aktivní transport|inhibice",[
+["Vysvětli funkci **Na+/K+-ATPázy**.","• za **1 ATP** přenese **3 Na+ ven a 2 K+ dovnitř** – je **elektrogenní**|• spotřebuje asi **30 % ATP** buňky (v neuronech až 2/3)|• cyklus: vazba Na+ zevnitř → **autofosforylace** pumpy → změna tvaru a uvolnění Na+ ven → vazba K+ → defosforylace → uvolnění K+ dovnitř|• kroky jsou těsně **spřažené** – pumpa neplýtvá ATP§Vytvořený gradient Na+ pohání další transporty, udržuje membránový potenciál a objem buňky.","d"],
+["Co je **sekundárně aktivní (spřažený) transport**?","Látka jde proti gradientu díky tomu, že ji přenašeč spojí s **Na+, který teče po svém gradientu** dovnitř. Gradient Na+ vytvořila pumpa spotřebou ATP.|• **glukóza** (SGLT ve střevě a ledvinách), aminokyseliny – symport s Na+|• u rostlin, hub a bakterií stejnou roli hraje **gradient H+**"],
+["Proč je elektrochemická síla pro **Na+** velká a pro **K+** malá?","• **Na+**: koncentrační i elektrický gradient (záporný vnitřek) táhnou Na+ **dovnitř stejným směrem**|• **K+**: koncentrace ho žene ven, záporný vnitřek ho drží uvnitř – síly se **skoro vyruší**"],
+["Které látky **blokují** sodnodraselnou pumpu?","**Srdeční glykosidy** – ouabain, **digoxin** (náprstník). Vážou se místo K+; v srdci tím zvýší Ca2+ a sílu stahu – proto se používají při srdečním selhání, ale mají úzké terapeutické okno."]
+]);
+vetAdd("vet-bio","bio3-",3044,"Biologie 44 – Spřažený transport látek a funkce protonové pumpy",
+"H+ místo Na+|H+-ATPáza|bakteriorodopsin|V-ATPáza organel|H+/K+-ATPáza žaludku",[
+["Vysvětli, jak využívají **gradient H+** rostliny, houby a bakterie.","Nemají sodnodraselnou pumpu – ústřední roli hraje **protonový gradient**.|• **H+-ATPáza** čerpá za spotřeby ATP protony **ven** z buňky|• protony se vracejí **symportem** s cukry a aminokyselinami, které tak vstupují proti gradientu|• bakterie tvoří gradient **dýchacím řetězcem**, halobakterie světlem poháněným **bakteriorodopsinem**"],
+["Kde v živočišné buňce pracují **protonové pumpy**?","• **V-ATPáza** v membráně **lyzozomů a endozomů** – kyselé pH uvnitř (enzymy fungují jen tam)|• **H+/K+-ATPáza** parietálních buněk žaludku – tvoří **HCl**; blokují ji **inhibitory protonové pumpy** (omeprazol) – léčba vředů i u psů a koní","d"]
+]);
+vetAdd("vet-bio","bio3-",3045,"Biologie 45 – Endocytóza a exocytóza",
+"vezikulární transport|fagocytóza|pinocytóza|endocytóza zprostředkovaná receptorem|exocytóza|konstitutivní × regulovaná sekrece",[
+["Porovnej **typy endocytózy**.","• **fagocytóza** – pohlcení velkých částic (bakterie, apoptotické buňky) do **fagozomu** → splyne s lyzozomem; specialisté **makrofágy a neutrofily**|• **pinocytóza** – nespecifické „pití“ tekutiny malými váčky, stále ve většině buněk|• **endocytóza zprostředkovaná receptorem** – ligand se naváže na receptory, shluknou se v jamkách s **klathrinem** → váček → endozom; příklady: **LDL** (cholesterol), **transferin** (železo), vstup virů|**Pozor:** skripta uvádějí příjem železa u pinocytózy.","u"],
+["Popiš **exocytózu** a rozdíl mezi konstitutivní a regulovanou sekrecí.","• váček z Golgiho aparátu → transport po cytoskeletu → **fúze** s membránou → uvolnění obsahu|• funkce: sekrece, doplnění membrány a membránových proteinů|• **konstitutivní** – váčky splývají nepřetržitě (kolagen, protilátky)|• **regulovaná** – váčky čekají a uvolní se až po **signálu**, obvykle vzestupu **Ca2+** (hormony, neurotransmitery)","u"]
+]);
+vetAdd("vet-bio","bio3-",3046,"Biologie 46 – Vezikulární transport (klathrinové váčky, SNARE proteiny)",
+"sekreční dráha|signální sekvence, SRP|úpravy v ER a Golgi|plášťové proteiny|SNARE a fúze|toxiny",[
+["Popiš cestu sekrečního proteinu od **ribozomu ven z buňky**.","1) translace začne v cytosolu, **signální sekvence** (~20 AK na N-konci) je rozpoznána **SRP**|2) SRP přivede ribozom k ER, řetězec roste do **lumen ER**, signální peptid se odštěpí|3) v ER: skládání s **chaperony**, disulfidy, začátek **glykosylace**|4) **váčky COPII** do Golgiho aparátu: dokončení glykosylace, **třídění**|5) z trans-Golgiho sítě do sekrečních váčků → **exocytóza**","u"],
+["Jak vzniká **klathrinový váček**?","• **receptor** váže náklad|• **adaptin** váže receptory|• **klathrin** (triskeliony) vytvaruje síť a vchlípí membránu|• **dynamin** váček odškrtí (za GTP)|• plášť se pak odstraní, aby váček mohl splynout|¶**COPII** – z ER do Golgiho; **COPI** – zpět z Golgiho do ER."],
+["Jak váček najde **správný cíl** a jak to ničí toxiny?","• **v-SNARE** na váčku se páruje s komplementárním **t-SNARE** na cílové membráně → fúze|• **botulotoxin a tetanotoxin** jsou proteázy, které **štěpí SNARE** → blokují výlev neurotransmiterů|• botulismus skotu, koní, ptáků (ochablá obrna)|Nobelova cena 2013 (Rothman, Schekman, Südhof).","d"]
+]);
+vetAdd("vet-bio","bio3-",3047,"Biologie 47 – Extracelulární buněčná signalizace (typy a příklady)",
+"podráždění|principy signalizace|hydrofilní × hydrofobní signály|typy signalizace|signalizační kaskáda, zesílení|lokální mediátory|quorum sensing",[
+["Vysvětli, proč stejný signál vyvolá v různých buňkách **jinou odpověď**.","Odpověď závisí na **receptoru** a nitrobuněčné výbavě buňky, ne na signálu samotném.|• **acetylcholin**: srdce zpomalí, kosterní sval se stáhne, slinná žláza secernuje|• buňka reaguje jen na signály, pro které má receptor"],
+["Porovnej **hydrofilní a hydrofobní** signální molekuly.","• **hydrofilní** (peptidy, katecholaminy) – membránou neprojdou → **povrchové receptory** a druzí poslové|• **hydrofobní a malé** (steroidy, tyroxin, NO) – difundují membránou → **nitrobuněčné receptory**, často přímo mění expresi genů"],
+["Vyjmenuj **typy mezibuněčné signalizace** s příklady.","• **endokrinní** – hormon krví na dálku (adrenalin)|• **parakrinní** – na okolní buňky (histamin, NO)|• **autokrinní** – na sebe sama (růstové faktory nádorů)|• **neuronová (synaptická)** – neurotransmiter na synapsi, rychlá a přesná|• **dotyková (juxtakrinní)** – signál i receptor v membránách sousedů (Delta–Notch, laterální inhibice)|• **mezerové spoje** – ionty a malé molekuly přímo mezi cytoplazmami"],
+["Vysvětli **zesílení signálu** na příkladu sítnice.","1 foton → 1 **rodopsin** → ~500 **transducinů** (G-protein) → 500 **fosfodiesteráz** → rozklad ~10^5 molekul **cGMP** → zavření ~250 kationtových kanálů.§Díky kaskádě stačí k reakci tyčinky jediný foton.|**Pozor:** skripta uvádějí cAMP – správně je cGMP.","u"],
+["Co je **NO** a co je **quorum sensing**?","• **NO** – vzniká z argininu v endotelu, difunduje do hladkého svalu, aktivuje guanylátcyklázu → cGMP → **vazodilatace**; rychle se rozkládá|• **quorum sensing** – bakterie vylučují autoinduktory; při dostatečné hustotě populace společně zapnou geny (**biofilm, virulence**)","d"]
+]);
+vetAdd("vet-bio","bio3-",3048,"Biologie 48 – Extracelulární signály (hormony, cytokiny, neurotransmitery)",
+"hormony a receptory|hypotalamo-hypofyzární systém|žlázy nezávislé na hypofýze|fytohormony, feromony|cytokiny|neurotransmitery|iontové kanály",[
+["Porovnej působení **peptidových a steroidních hormonů**.","• **peptidy, katecholaminy** – receptor v **membráně** → aktivace enzymu (např. adenylátcykláza na vnitřní straně membrány) → **druhý posel**; rychlá odpověď|• **steroidy, tyroidní hormony** – projdou membránou, komplex hormon–receptor působí v jádře jako **transkripční faktor**; pomalejší, dlouhodobá odpověď|**Pozor:** skripta umisťují adenylátcyklázu na vnější stranu membrány.","u"],
+["Popiš **hypotalamo-hypofyzární systém**.","• hypotalamus tvoří **liberiny a statiny** → portálním oběhem do **adenohypofýzy**|• adenohypofýza: **STH, prolaktin, ACTH, TSH, FSH, LH**|• řízené žlázy: štítná žláza, kůra nadledvin, gonády|• **neurohypofýza** uvolňuje hormony z hypotalamu: **oxytocin** (stahy dělohy, vypuzení mléka) a **ADH** (zpětná resorpce vody)|• **nezávislé na hypofýze**: pankreas (inzulin, glukagon – řídí glykemie), příštítná tělíska (parathormon – Ca2+), dřeň nadledvin (adrenalin – nervově)"],
+["Co jsou **cytokiny** a jak souvisí s imunitou?","Signální proteiny buněk imunitního systému – **interleukiny, interferony, TNF, chemokiny**.|• řídí zánět a imunitní odpověď, vyvolávají **horečku a nechutenství**|• **buněčná imunita**: T-lymfocyty ničí infikované buňky|• **humorální imunita**: B-lymfocyty → **plazmatické buňky** → protilátky"],
+["Jak se uvolňují **neurotransmitery** a jak působí toxiny?","• depolarizace zakončení otevře **Ca2+ kanály** → exocytóza váčků|• **excitační** (acetylcholin, glutamát) otevřou kationtové kanály → depolarizace|• **inhibiční** (GABA, glycin) otevřou Cl− kanály → útlum|• **botulotoxin** blokuje výlev ACh → ochablá obrna|• **tetanotoxin** blokuje výlev **glycinu a GABA** → křeče"],
+["Co jsou **feromony** a fytohormony?","• **feromony** – látky vylučované do okolí, které nesou signál mezi jedinci **téhož druhu** (sexuální, poplachové) – skripta je mylně nazývají hormony bezobratlých|• **fytohormony** – auxiny, gibereliny, cytokininy, etylen, kyselina abscisová; méně specifické a pleiotropní","u"]
+]);
+vetAdd("vet-bio","bio3-",3049,"Biologie 49 – Typy receptorů na povrchu buněk",
+"3 typy povrchových receptorů|iontové kanály|receptory spřažené s G-proteiny|adenylátcykláza a fosfolipáza C|receptorové tyrozinkinázy, Ras|nitrobuněčné receptory",[
+["Porovnej **tři typy povrchových receptorů**.","• **spojené s iontovými kanály** – ligand otevře kanál → změna potenciálu za milisekundy (nikotinový ACh receptor)|• **spřažené s G-proteiny** – aktivují G-protein → enzym → druhý posel; největší rodina, cíl asi **třetiny léčiv**|• **spojené s enzymy** (tyrozinkinázy) – růstové faktory, inzulin; vedou hlavně k růstu a dělení"],
+["Vysvětli, jak funguje **receptor spřažený s G-proteinem**.","• receptor = **jeden řetězec procházející membránou 7×**|• G-protein = trimer **α, β, γ** na vnitřní straně|• aktivní receptor vymění na **α podjednotce GDP za GTP** → α a βγ se oddělí a aktivují cíle (adenylátcykláza, fosfolipáza C, kanály)|• vypnutí: α sama **hydrolyzuje GTP**|**Pozor:** skripta připisují 7 průchodů membránou G-proteinu – patří receptoru.","u"],
+["Porovnej dráhu **adenylátcyklázy** a **fosfolipázy C**.","• **adenylátcykláza**: ATP → **cAMP** → A-kináza; cAMP štěpí fosfodiesteráza (inhibuje ji teofylin, kofein)|• **fosfolipáza C**: PIP2 → **IP3** (uvolní Ca2+ z ER) + **DAG** (s Ca2+ aktivuje C-kinázu)"],
+["Jak působí **receptorové tyrozinkinázy** a proč je **Ras** onkogen?","• vazba růstového faktoru → **dimerizace** receptoru → **autofosforylace** tyrozinů → vazba adaptorů → aktivace **Ras** → kaskáda MAP kináz → dělení|• mutovaný Ras zůstává trvale zapnutý (nedokáže štěpit GTP) → neřízená proliferace; mutace RAS jsou asi ve 20–30 % lidských nádorů"]
+]);
+vetAdd("vet-bio","bio3-",3050,"Biologie 50 – Neuronová extracelulární signalizace",
+"princip|klidový a akční potenciál|synapse|acetylcholin|nervosvalová ploténka|poruchy",[
+["Vysvětli vznik **klidového a akčního potenciálu**.","• **klidový potenciál** ~−70 mV: vnitřek záporný díky únikovým **K+ kanálům** a Na+/K+ pumpě|• **akční potenciál**: depolarizace nad práh → otevření napěťových **Na+ kanálů** → vtok Na+ → vnitřek až +30 mV → otevření **K+ kanálů** → repolarizace|• řídí se zákonem **vše, nebo nic**; intenzita se kóduje frekvencí","d"],
+["Popiš přenos na **chemické synapsi** a nervosvalové ploténce.","1) akční potenciál dorazí do zakončení → otevřou se **Ca2+ kanály**|2) Ca2+ spustí **exocytózu** váčků s mediátorem|3) mediátor se naváže na receptory postsynaptické membrány|4) na ploténce: **acetylcholin** → nikotinové receptory → akční potenciál svalového vlákna → Ca2+ ze SR → stah|5) ACh rozloží **acetylcholinesteráza**"],
+["Proč jsou nebezpečné **organofosfáty** a co je **myasthenia gravis**?","• **organofosfáty** (insekticidy) inhibují acetylcholinesterázu → ACh se hromadí: slinění, mióza, třes, křeče, ochrnutí dýchání; antidotum **atropin** + oximy|• **myasthenia gravis** – protilátky proti ACh receptorům → svalová slabost; u psů často s **megaezofágem**","d"],
+["Jaký je vztah acetylcholinu k **Alzheimerově nemoci**?","Úbytek cholinergních neuronů je **důsledkem** nemoci, ne hlavní příčinou. Základem je ukládání **β-amyloidu** a hyperfosforylovaného **tau**.|**Pozor:** skripta uvádějí nedostatek ACh jako hlavní příčinu – zastaralé.","u"]
+]);
+vetAdd("vet-bio","bio3-",3051,"Biologie 51 – Vnitrobuněčná signální kaskáda: obecně",
+"definice|5 kroků|zesílení signálu|druzí poslové|kinázy a fosfatázy|rychlá × pomalá odpověď",[
+["Popiš **pět kroků** signální kaskády.","1) navázání signálu na **receptor**|2) převod na **nitrobuněčný signál** (transdukce)|3) **zesílení**|4) **rozvedení** k více cílům|5) **změna chování** buňky|Malá změna tvaru receptoru se tak promění ve velkou odpověď."],
+["Vysvětli, jak se signál **zesiluje** a co jsou **druzí poslové**.","Každý krok aktivuje **mnoho** molekul dalšího kroku: 1 receptor → mnoho G-proteinů → adenylátcykláza vytvoří mnoho **cAMP** → každá A-kináza fosforyluje mnoho enzymů → každý enzym přemění mnoho substrátu.|• **druzí poslové**: cAMP, cGMP, **Ca2+**, IP3, diacylglycerol"],
+["Jak kinázy a fosfatázy **zapínají a vypínají** proteiny a jak se liší rychlá a pomalá odpověď?","• **proteinkinázy** přenesou fosfát z ATP na serin, threonin nebo tyrozin → změna tvaru a aktivity|• **fosfatázy** fosfát odstraní → signál se vypne|• **rychlá odpověď** (s–min): fosforylace existujících enzymů|• **pomalá odpověď** (min–h): fosforylace transkripčních faktorů → nové proteiny"]
+]);
+vetAdd("vet-bio","bio3-",3052,"Biologie 52 – Intracelulární signální dráha: aktivace A-kinázy",
+"receptor a Gs|adenylátcykláza a cAMP|A-kináza|ukončení signálu|příklad glykogen|choleratoxin",[
+["Popiš dráhu **A-kinázy** od hormonu k odpovědi.","1) hormon (adrenalin na β-receptoru, glukagon) aktivuje receptor|2) **Gs protein** aktivuje **adenylátcyklázu**|3) ATP → **cAMP**|4) cAMP se naváže na regulační podjednotky **A-kinázy (PKA)** → uvolní se aktivní katalytické podjednotky|5) PKA fosforyluje enzymy (rychle) a transkripční faktor **CREB** (pomalu)|Konec: **fosfodiesteráza** štěpí cAMP, G-protein hydrolyzuje GTP."],
+["Uveď příklad dráhy A-kinázy v **metabolismu** a v **nemoci**.","• **játra a sval**: adrenalin/glukagon → cAMP → PKA → aktivace **glykogenfosforylázy**, inhibice glykogensyntázy → uvolnění glukózy|• **choleratoxin** trvale aktivuje Gs → nadbytek cAMP v enterocytech → masivní sekrece Cl− a vody → průjem (podobně enterotoxiny E. coli u selat a telat)","d"]
+]);
+vetAdd("vet-bio","bio3-",3053,"Biologie 53 – Intracelulární signální dráha: aktivace CaM-kinázy",
+"zdroj Ca2+|kalmodulin|CaM-kináza|funkce|nízký Ca2+ v cytosolu",[
+["Popiš dráhu **CaM-kinázy**.","1) Ca2+ přijde z **ER** (otevře ho **IP3**) nebo zvenku kanály|2) **kalmodulin** naváže **4 ionty Ca2+** a změní tvar|3) komplex Ca2+–kalmodulin aktivuje **CaM-kinázy** a další enzymy|Řídí stah hladkého svalu (kináza lehkého řetězce myosinu), metabolismus glykogenu, paměť (CaMKII).|**Pozor:** kalmodulin Ca2+ nepřenáší (skripta: „transportér“), funguje jako jeho receptor.","u"],
+["Proč je Ca2+ tak účinný **signál**?","V cytosolu je ho v klidu **velmi málo** – pumpy membrány a ER ho trvale odčerpávají. I malý vzestup je proto silným a rychlým signálem a stejně rychle se dá ukončit.","d"]
+]);
+vetAdd("vet-bio","bio3-",3054,"Biologie 54 – Intracelulární signální dráha: aktivace C-kinázy",
+"Gq a fosfolipáza C|PIP2 → IP3 + DAG|C-kináza|srovnání|forbolestery",[
+["Popiš dráhu **C-kinázy** a srovnej ji s CaM-kinázou.","1) receptor → **Gq** → **fosfolipáza C**|2) PIP2 → **IP3 + DAG**|3) IP3 otevře Ca2+ kanály ER|4) **C-kináza** se aktivuje současně **Ca2+ a DAG** (DAG ji drží u membrány)|¶Obě dráhy vycházejí z fosfolipázy C a Ca2+; **C-kináza** potřebuje navíc DAG, **CaM-kináza** kalmodulin.|• **forbolestery** napodobují DAG, trvale zapnou PKC → nádorové promotory"]
+]);
+vetAdd("vet-bio","bio3-",3055,"Biologie 55 – Intracelulární signální dráha: aktivace proteinkinázy III (dráha Ras–MAP kináz)",
+"receptorová tyrozinkináza|aktivace Ras|kinázy I → II → III|cíle|Ras jako onkogen|léčba",[
+["Popiš dráhu **proteinkinázy III** (Ras–MAPK).","1) růstový faktor → **receptorová tyrozinkináza** se fosforyluje|2) adaptor (Grb2) a Sos vymění na **Ras** GDP za GTP|3) Ras aktivuje kaskádu: **kináza I = Raf → kináza II = MEK → kináza III = ERK (MAP kináza)**|4) ERK jde do jádra, fosforyluje transkripční faktory → **proliferace a diferenciace**§Kaskáda několika kináz signál zesiluje a dovoluje ho regulovat v několika bodech.","u"],
+["Proč je dráha Ras–MAPK důležitá pro **nádory a jejich léčbu**?","• mutace **RAS** nebo **BRAF** drží dráhu trvale zapnutou → neřízené dělení|• cílená léčba: inhibitory BRAF a MEK (melanom), KRAS G12C (plíce), **inhibitory tyrozinkináz** – imatinib, u psů **toceranib** (mastocytom)","d"]
+]);
+vetAdd("vet-bio","bio3-",3056,"Biologie 56 – Buněčný cyklus u prokaryot a eukaryot (fáze buněčného cyklu)",
+"definice|fáze G1, S, G2, M|G0|kontrolní body|cyklus prokaryot|poruchy regulace",[
+["Popiš **fáze buněčného cyklu** eukaryot.","• **G1** – růst, syntéza RNA a bílkovin, příprava na replikaci; zde se cyklus nejčastěji reguluje|• **S** – **replikace DNA** (chromozom → 2 sesterské chromatidy), zdvojení centrozomu|• **G2** – další růst, příprava na mitózu, kontrola replikace|• **M** – **mitóza + cytokineze**|• **G0** – klidová fáze mimo cyklus (neurony, kardiomyocyty)|**Pozor:** skripta označují M-fázi chybně jako „metafázi“.","u"],
+["Vysvětli **kontrolní body** buněčného cyklu a proč existují.","• **G1/S** – jsou podmínky vhodné a DNA nepoškozená?|• **G2/M** – je replikace dokončená a bez chyb?|• **metafáze/anafáze** (kontrolní bod vřeténka) – jsou všechny chromozomy správně připojené?§Kontrolní body brání tomu, aby se poškozená DNA nebo chybný počet chromozomů předaly dceřiným buňkám. Jejich selhání vede k nádorům."],
+["Jak probíhá cyklus u **prokaryot**?","Bez mitózy: replikace kruhového chromozomu → rozestoupení kopií → **binární dělení** přepážkou (Z-prstenec z **FtsZ**). E. coli se za ideálních podmínek rozdělí za ~**20 min**.","d"]
+]);
+vetAdd("vet-bio","bio3-",3057,"Biologie 57 – Mitóza, fáze mitózy",
+"význam|profáze|prometafáze|metafáze|anafáze|telofáze, cytokineze|mitotický index|poruchy",[
+["Popiš průběh **mitózy** po fázích.","• **profáze** – kondenzace chromozomů, zánik jadérek, centrozomy k pólům, vzniká vřeténko|• **prometafáze** – rozpad jaderného obalu, na centromerách **kinetochory**, napojení mikrotubulů|• **metafáze** – chromozomy v **ekvatoriální rovině**|• **anafáze** – **separáza** rozštěpí koheziny, chromatidy k pólům|• **telofáze** – dekondenzace, obnova jaderného obalu a jadérek|Pak **cytokineze**.|**Pozor:** skripta kladou rozpad jaderné membrány už do profáze.","u"],
+["Jaký je **význam mitózy** a jak se liší cytokineze u živočichů a rostlin?","• vznikají dvě geneticky **shodné** buňky se stejným počtem chromozomů → **růst, obnova tkání, nepohlavní rozmnožování** (klony)|• **živočichové**: kontraktilní prstenec z aktinu a myosinu buňku zaškrtí|• **rostliny**: **fragmoplast** – váčky z Golgiho aparátu vytvoří novou stěnu (buněčnou destičku)"],
+["Co je **mitotický index** a jaké jsou poruchy mitózy?","• **MI (%) = buňky v mitóze / všechny buňky × 100** – měřítko rychlosti dělení (vysoký v nádorech)|• poruchy po mutagenech: fragmentace chromozomů, **anafázový most** (dicentrický chromozom), opožďování chromozomů → **aneuploidie**"]
+]);
+vetAdd("vet-bio","bio3-",3058,"Biologie 58 – Regulace buněčného cyklu (cykliny a cyklin-dependentní kinázy)",
+"cykliny a Cdk|inhibitory|p53, Rb|G0|růstové faktory",[
+["Vysvětli, jak buněčný cyklus řídí **cykliny a Cdk**.","• **Cdk** = proteinkinázy, aktivní jen s **cyklinem**|• **cykliny** kolísají – v určité fázi se syntetizují, pak se **ubikvitinací** rychle odbourají|• každý komplex cyklin–Cdk spouští jiný krok (G1/S, S, mitózu)|• **inhibitory Cdk** (p21, p16) cyklus zastaví|Nobelova cena 2001 (Hartwell, Hunt, Nurse).§Cyklus je tak řízený jako hodiny – vlny různých cyklinů posouvají buňku z fáze do fáze a nedovolí krok zpět."],
+["Jakou roli mají **p53 a Rb**?","• **p53** („strážce genomu“) – při poškození DNA aktivuje p21 → **zástava v G1** a oprava, nebo **apoptóza**; mutován asi v **polovině** lidských nádorů|• **Rb** – brzdí přechod G1/S vazbou faktoru **E2F**; fosforylace Rb komplexem cyklin D–Cdk4/6 brzdu uvolní","d"],
+["Jakou roli mají **růstové faktory** u mnohobuněčných?","Buňka se nedělí jen proto, že má živiny – potřebuje signál od ostatních buněk.|• **PDGF** (z trombocytů, hojení ran), **EGF** (epitel), **FGF** (fibroblasty), **HGF** (hepatocyty), **erytropoetin** (erytrocyty)"]
+]);
+vetAdd("vet-bio","bio3-",3059,"Biologie 59 – Programovaná buněčná smrt, apoptóza, význam kaspáz",
+"definice a význam|apoptóza × nekróza|kaspázy|vnější a vnitřní dráha|morfologie|fagocytóza|rostliny|další typy",[
+["Co je **apoptóza** a kdy se uplatňuje?","**Geneticky řízená „sebevražda“** buňky, účelná pro organismus, bez zánětu.|• **vývoj** – odstranění blan mezi prsty, nadbytečných neuronů|• obnova tkání|• odstranění **infikovaných, nádorových a autoreaktivních** buněk"],
+["Porovnej **apoptózu a nekrózu**.","• **apoptóza** – aktivní, potřebuje energii; buňka se **smršťuje**, chromatin kondenzuje, DNA se štěpí na úseky ~200 bp („žebříček“), vznikají **apoptotická tělíska**, která pohltí fagocyty; **bez zánětu**|• **nekróza** – pasivní; buňka **bobtná a praská**, obsah se vylije → **zánět**§Proto je apoptóza „tichá“ – organismus může denně odstranit miliardy buněk bez zánětu."],
+["Vysvětli **vnější a vnitřní dráhu** apoptózy a roli kaspáz.","• **kaspázy** – cysteinové proteázy štěpící za Asp; neaktivní **prokaspázy** se aktivují kaskádovitě|• **vnější dráha**: ligand (FasL, TNF) na **receptor smrti** → kaspáza 8 → kaspázy 3 a 7|• **vnitřní (mitochondriální)**: stres, poškození DNA → Bax/Bak (rodina Bcl-2) → z mitochondrií uniká **cytochrom c** → apoptozom → kaspáza 9 → kaspáza 3","d"],
+["Je apoptóza jediný typ **programované smrti**?","Ne. Dnes se rozlišuje víc forem **regulované buněčné smrti**:|• **nekroptóza** (RIPK1, RIPK3, MLKL)|• **pyroptóza** – zánětlivá, kaspáza 1|• **feroptóza** – závislá na železe a peroxidaci lipidů|• smrt závislá na autofagii|U **rostlin** pracují místo kaspáz **metakaspázy** a obsah se rozloží ve vakuole.","u"]
+]);
+vetAdd("vet-bio","bio3-",3060,"Biologie 60 – Zánik buňky (nekróza), význam kalpainů, buněčný stres, stresové proteiny",
+"nekróza – příčiny|nekroptóza|kalpainy a kalpastatin|buněčný stres|stresové proteiny (HSP)",[
+["Co je **nekróza** a co ji způsobuje?","Neprogramovaný zánik buňky po nevratném poškození.|• příčiny: dlouhý nedostatek **kyslíku a živin**, teplo, záření, jedy blokující metabolismus, některé viry|• primárním terčem bývají **membrány a syntéza ATP**|• nakonec buňku rozloží uniklé lyzozomální enzymy (**autolýza**)|• existuje i regulovaná forma – **nekroptóza**","u"],
+["Co jsou **kalpainy** a proč jsou důležité pro **kvalitu masa**?","• cytosolové cysteinové proteázy aktivované **Ca2+** (μ- a m-kalpain)|• štěpí cytoskelet, regulují kinázy a diferenciaci; při nekróze se nadměrně aktivují vzestupem Ca2+|• **kalpastatin** = jejich inhibitor|• **po porážce** μ-kalpain štěpí myofibrilární proteiny → maso **křehne**; vysoký kalpastatin (polymorfismy genu **CAST** u skotu) zrání zhoršuje","d"],
+["Co je **buněčný stres** a jak buňka reaguje?","• **stresory**: fyzikální (teplo, záření), chemické (jedy), biologické (viry)|• **stresová reakce**: při mírném stresu syntéza **stresových proteinů**, při silném nekróza|• **HSP (proteiny teplotního šoku)** = **chaperony** – hlídají a opravují tvar proteinů, poškozené posílají k odbourání|• dělí se podle velikosti (HSP100, 90, 70, 60, malé HSP), jsou u všech organismů§Stres (teplo, jedy) denaturuje proteiny – chaperony jim pomáhají znovu se sbalit, dřív než se shluknou do toxických agregátů."]
+]);
+vetAdd("vet-bio","bio3-",3061,"Biologie 61 – Vývoj evolučních teorií",
+"úrovně evoluce|období evoluční biologie|Cuvier|Lamarck|Darwin – přírodní a pohlavní výběr|koncepce druhu",[
+["Popiš, jak se vyvíjely **představy o evoluci** před Darwinem.","• **kreacionismus** – druhy stvořené a neměnné|• **G. Cuvier** – teorie **katastrof**: opakované katastrofy vyhubily druhy a nahradily je nové; druhy samy se nemění|• **J. B. Lamarck** (1809) – první evoluční teorie: organismy se mění vlivem prostředí a užíváním orgánů a **získané vlastnosti se dědí** (krk žirafy)§Dědičnost získaných vlastností se nepotvrdila – svaly natrénované rodičem potomek nezdědí.","u"],
+["Vysvětli Darwinovu teorii **přírodního a pohlavního výběru**.","• **přírodní výběr**: nadprodukce potomstva + dědičná variabilita → přežívají a rozmnožují se lépe přizpůsobení|• **pohlavní výběr**: výhoda při získání partnera – ozdoby (peří pávů, hřebínek), zbraně (parohy, rohy)|• konflikt obou výběrů se řeší např. **svatebním šatem** jen v době páření|Klíčová díla: O vzniku druhů (1859), O původu člověka (1871)."],
+["Jaká jsou **období** evoluční biologie a na jakých úrovních evoluce probíhá?","• předdarwinovské → **klasický darwinismus** → **neodarwinismus** (syntéza s genetikou) → **postneodarwinismus**|• úrovně: molekulární (alely), organismy, **populace**, společenstva|• **mikroevoluce** (změny v populaci), **makroevoluce** (vyšší taxony), **speciace**|• podmínkou je **dědičná variabilita**"],
+["Co je **biologický koncept druhu**?","Druh = skupina populací, které se mohou **vzájemně plodně křížit** a jsou **reprodukčně izolované** od jiných (Mayr). Nelze ho použít u nepohlavně se množících organismů a fosilií.","d"]
+]);
+vetAdd("vet-bio","bio3-",3062,"Biologie 62 – Mikroevoluce",
+"definice|přírodní výběr a adaptace|koevoluce|sympatrický posun znaků|příklady|poddruhy",[
+["Co je **mikroevoluce** a jak ji můžeme pozorovat?","Krátkodobá změna **frekvencí alel** v populaci (variabilita + selekce + další faktory).|• **rezistence** bakterií na antibiotika, hmyzu na insekticidy, hlodavců na rodenticidy, **parazitů na anthelmintika**|• **průmyslový melanismus** drsnokřídlece březového – v průmyslových oblastech přibylo tmavých motýlů, po vyčištění ovzduší ubylo|• šlechtění (umělý výběr)"],
+["Proč je **rezistence na anthelmintika** učebnicová mikroevoluce?","Časté odčervování zabije citlivé parazity a přežijí vzácní jedinci s **rezistentní alelou** (např. mutace β-tubulinu u Haemonchus contortus). Ti se rozmnoží a za několik generací rezistence **převládne**.§Proto se dnes odčervuje cíleně (podle vyšetření trusu) a nechává se část populace parazitů neléčená („refugia“).","d"],
+["Co je **koevoluce** a **sympatrický posun znaků**?","• **koevoluce** – vzájemně podmíněná evoluce druhů: kořist–predátor, květ–opylovač, **parazit–hostitel**|• **sympatrický posun znaků** – dva druhy s podobnými nároky se na společném území vlastnostmi rozcházejí, aby si méně konkurovaly|• dlouhodobá mikroevoluce u druhů s velkým areálem → **poddruhy**"]
+]);
+vetAdd("vet-bio","bio3-",3063,"Biologie 63 – Makroevoluce",
+"definice, adaptivní zóny|aromorfóza × idioadaptace|preadaptace|tempo, selekce druhů|vymírání|evoluce ekosystémů",[
+["Co je **makroevoluce** a jak souvisí s mikroevolucí?","Vznik skupin **nad úrovní druhu** a evolučních novinek; diverzita se mění podle poměru speciací a vymírání.|• je výsledkem dlouhodobě sčítané **mikroevoluce + speciace**|• nové skupiny vznikaly obsazením nové **adaptivní zóny** (souš, vzduch)"],
+["Vysvětli pojmy **aromorfóza, idioadaptace a preadaptace**.","• **aromorfóza** – zásadní novinka zvyšující organizaci (čelisti, plodové vejce, teplokrevnost)|• **idioadaptace** – dílčí přizpůsobení v rámci dané organizace|• **preadaptace (exaptace)** – znak vzniklý pro jednu funkci a později využitý jinak (**peří** pro termoregulaci → let)|Tvrzení skript, že aromorfní evoluce „dnes skončila“, nelze doložit.","u"],
+["Popiš **tempo makroevoluce** a typy vymírání.","• **přerušovaná rovnováha** – dlouhá období stáze a krátká období rychlé speciace|• **adaptivní radiace** – rychlé rozrůznění po obsazení nových nik (savci po vymření dinosaurů)|• **průběžné vymírání** × **hromadné** (5 velkých, např. konec permu a křídy)|• ekosystém: omlazení po zhroucení → vyzrávání → vrcholové stadium se specialisty"]
+]);
+vetAdd("vet-bio","bio3-",3064,"Biologie 64 – Speciace (anageneze, kladogeneze, syngeneze, stazigeneze, transgeneze)",
+"anageneze|kladogeneze – typy|izolační mechanismy|syngeneze|stazigeneze|transgeneze",[
+["Porovnej **anagenezi a kladogenezi**.","• **anageneze** – jeden druh se postupně mění v jiný, **počet druhů se nezvýší**|• **kladogeneze** – mateřský druh se **rozštěpí** na dva či více druhů:|– **alopatrická** – populace oddělené geografickou bariérou|– **peripatrická** – malá okrajová populace v novém prostředí, rychlá|– **sympatrická** – v téže oblasti (např. přechod parazita na nového hostitele)|– **saltační** – okamžitě, typicky **polyploidie** u rostlin"],
+["Co jsou **reprodukčně izolační mechanismy**?","Bariéry, které brání křížení druhů:|• **prezygotické** – ekologické, časové, etologické (námluvy), mechanické, gametické|• **postzygotické** – kříženci neživotaschopní nebo **neplodní** (**mula**)§Bez reprodukční izolace by se oddělené populace znovu smísily a nový druh by nevznikl.","d"],
+["Vysvětli **syngenezi, stazigenezi a transgenezi**.","• **syngeneze** – spojení samostatných linií: **symbiogeneze** (vznik eukaryotní buňky) nebo mezidruhová hybridizace|• **stazigeneze** – dlouhodobá neměnnost linie (**živé fosilie** – latimérie, hatérie)|• **transgeneze** – přenos genů mezi druhy, např. viry (**horizontální přenos genů**)"]
+]);
+vetAdd("vet-bio","bio3-",3065,"Biologie 65 – Darwinismus",
+"Ch. Darwin – život, Beagle|3 myšlenky|3 předpoklady|přírodní výběr|Wallace, Malthus|slabiny",[
+["Představ **Charlese Darwina** a jeho cestu.","• anglický přírodovědec (**1809–1882**)|• 1831–1836 plavba na lodi **Beagle** kolem Jižní Ameriky a **Galapág**|• **Darwinovy pěnkavy** – druhy z jednoho předka lišící se zobáky podle potravy (adaptivní radiace)|• inspirace: **Malthus** (populace roste rychleji než zdroje), **Lyell** (pozvolné geologické změny)|• nezávisle k teorii došel **A. R. Wallace** (společné vystoupení 1858)"],
+["Vysvětli **předpoklady** Darwinovy teorie přírodního výběru.","1) jedinci jsou **variabilní** a variabilita se dědí|2) potomků je **víc**, než může přežít|3) prostředí omezuje populaci a **vybírá** nejlépe přizpůsobené|→ výhodné vlastnosti v populaci přibývají, druhy se mění a vznikají nové"],
+["Co Darwinovi chybělo a jak se liší **sympatrická a alopatrická** speciace?","• chyběla **genetika** – Mendelovy práce (1866) neznal, uvažoval o splývavé dědičnosti a částečně i o dědičnosti získaných vlastností|• **sympatrická** speciace – v **téže oblasti** bez bariéry|• **alopatrická** – v **geograficky oddělených** oblastech (častější)|Skripta to formulují jako „stejné × odlišné prostředí“ – rozhoduje prostorové oddělení.","u"]
+]);
+vetAdd("vet-bio","bio3-",3066,"Biologie 66 – Současný neodarwinismus",
+"etapy|A. Weismann|splývavá dědičnost|evoluční syntéza|postneodarwinismus",[
+["Co přinesl **August Weismann** a proč byl problém **splývavé dědičnosti**?","• **Weismann** – teorie **zárodečné plazmy** předávané potomstvu, předpověděl redukční dělení, odmítl dědičnost získaných vlastností → zakladatel neodarwinismu|• **splývavá dědičnost**: výrazný znak by se v dalších generacích „rozředil“ a zmizel – selekce by neměla na co působit|• vyřešila to **Mendelova částicová dědičnost** – alely se nemísí, jen kombinují"],
+["Co je **evoluční (moderní) syntéza**?","Spojení darwinismu s **mendelovskou a populační genetikou**, systematikou, paleontologií a ekologií (30.–40. léta 20. st.).|• populační genetika: **Fisher, Haldane, Wright**|• syntéza: **Dobzhansky, Mayr, Simpson, Stebbins, J. Huxley**|• evoluce = změna frekvencí alel v populacích působením selekce, mutací, driftu a migrace"],
+["Jaké myšlenky přinesl **postneodarwinismus**?","• **neutrální teorie** (Kimura) – většina změn DNA je neutrální a šíří se driftem|• **přerušovaná rovnováha** (Eldredge, Gould)|• **genocentrismus** (Dawkins) – jednotkou selekce je gen|• **evo-devo** – evoluce vývojových programů (Hox geny), role epigenetiky","d"]
+]);
+vetAdd("vet-bio","bio3-",3067,"Biologie 67 – Základní mechanismy evoluce",
+"změna prostředí|divergence|populace jako jednotka|přírodní a pohlavní výběr|zdroje variability|drift, tok genů",[
+["Proč je jednotkou evoluce **populace**, a ne jedinec?","Jedinec se během života geneticky nemění a umírá. **Populace** je geneticky variabilní, trvá přes generace a mění se v ní **frekvence alel**.|• příčinou evoluce je **měnící se prostředí**, hnací silou **přírodní a pohlavní výběr**|• **divergence** – vývoj různými směry podle různorodosti prostředí"],
+["Jaké jsou **zdroje genetické variability**?","• **mutace** – jediný zdroj **nových** alel; vznikají jako náhodný „šum“ při kopírování informace|• **crossing-over** v meióze|• **nezávislá segregace** homologních chromozomů|• **náhodné spojení gamet** při oplození§Rekombinace nové alely nevytváří, ale skládá existující do nových kombinací, na které pak působí selekce."],
+["Které další **mechanismy** mění frekvence alel?","• **genetický drift** – náhoda, hlavně v malých populacích|• **tok genů** (migrace)|• **nenáhodné páření**|• **genetický draft** – neutrální alela se šíří, protože je vázaná s výhodnou|Darwin žil 1809–1882 (skripta uvádějí chybně 1801).","u"]
+]);
+vetAdd("vet-bio","bio3-",3068,"Biologie 68 – Člověk jako zdroj evolučních změn",
+"evoluce člověka|změna selekčních tlaků|mutageny|zásahy do genomů|domestikace|fragmentace|rezistence",[
+["Jak člověk mění **selekční tlaky** a variabilitu ostatních organismů?","• rychlé změny prostředí – **klima, krajina, znečištění** → mění se, které fenotypy jsou výhodné|• **mutageny** v prostředí zvyšují mutační rychlost|• **antibiotika, antiparazitika, pesticidy** → selekce **rezistence**|• **fragmentace biotopů** → malé izolované populace, drift, inbreeding, vymírání (šesté hromadné vymírání)","d"],
+["Jak člověk **přímo** zasahuje do genomů zvířat?","• **domestikace a šlechtění** – umělý výběr vytvořil plemena s extrémními znaky, ale i se **sníženou variabilitou** a dědičnými vadami (plemena psů)|• **genetické modifikace** a editace genomu **CRISPR-Cas9**","u"]
+]);
+vetAdd("vet-bio","bio3-",3101,"Genetika 1 – Genetika, definice, historie, členění genetiky",
+"definice|význam|historie – milníky|členění",[
+["Co je **genetika** a jak se dělí?","Nauka o **dědičnosti** (heredita) a **proměnlivosti** (variabilita); termín zavedl **W. Bateson** (1905).|• **klasická** – od znaku ke genu (mendelismus, cytogenetika)|• **molekulární** – stavba a exprese genů|• **populační** – variabilita v populacích|Význam: šlechtění, dědičné choroby, rezistence, ochrana druhů, forenzní analýzy."],
+["Popiš nejdůležitější **milníky genetiky**.","• **Mendel** – pokusy s hrachem (1856–1863, publikováno 1866)|• **1900** – znovuobjevení Mendela|• **Hardy a Weinberg** (1908) – populační genetika|• **Morgan** (1910) – geny na chromozomech|• **Avery** (1944) – DNA je nositelkou dědičnosti|• **Watson a Crick** (1953) – struktura DNA (s daty R. Franklinové)|• sekvenování (1977), **PCR** (1983), Dolly (1997)|• lidský genom 2001/2003, **kompletní T2T 2022**, **CRISPR** (2012, Nobelova cena 2020)","d"]
+]);
+vetAdd("vet-bio","bio3-",3102,"Genetika 2 – Biopolymery: nukleové kyseliny (chemická stavba, typy NK a jejich konformace)",
+"nukleotid|puriny × pyrimidiny|fosfodiesterová vazba, polarita|RNA – typy a struktury|DNA – komplementarita, dvoušroubovice, formy|denaturace|nukleozom",[
+["Popiš stavbu **nukleotidu** a rozdíl DNA × RNA.","• nukleotid = **báze + pentóza + fosfát**; nukleosid = bez fosfátu|• báze na uhlíku **1′** (N-glykosidová vazba), fosfát na **5′**|• **DNA**: deoxyribóza, báze **A, G, C, T**|• **RNA**: ribóza, báze **A, G, C, U**|• **puriny** (dva kruhy): A, G; **pyrimidiny** (jeden kruh): C, T, U|**Pozor:** skripta řadí thymin chybně mezi puriny.","u"],
+["Vysvětli **dvoušroubovici DNA** – komplementaritu a antiparalelnost.","• nukleotidy spojeny **fosfodiesterovou vazbou** 5′–3′; řetězec má konec 5′ (fosfát) a 3′ (OH)|• dva řetězce jsou **antiparalelní** (5′→3′ proti 3′→5′)|• **komplementarita**: A–T (2 vodíkové můstky), G–C (3)|• pravotočivá **forma B**, ~10,5 bp na otáčku; další formy A a Z (levotočivá)§Komplementarita znamená, že každý řetězec nese celou informaci – proto lze DNA přesně kopírovat i opravovat.","u"],
+["Jaké **struktury** tvoří RNA a které viry mají dsRNA?","• RNA je obvykle **jednořetězcová**, skládá se do vlásenek a smyček|• **tRNA** tvar jetelového listu (3D tvar L), ~75–90 nukleotidů|• **dsRNA** mají např. **reoviry** (rotaviry, virus bluetongue)|**Pozor:** skripta chybně uvádějí dsRNA u retrovirů – ty mají dvě kopie jednořetězcové +RNA; a tRNA nemá 8, ale ~80 nukleotidů.","u"],
+["Co je **denaturace a renaturace** DNA a jak je DNA sbalená?","• **denaturace** – oddělení řetězců (teplo, změna iontů); vratná → **renaturace (hybridizace)**|• kruhová DNA: bakterie, plazmidy, mitochondrie|• u eukaryot: DNA ovinutá kolem histonů = **nukleozom** → chromatinové vlákno → smyčky → chromozom"]
+]);
+vetAdd("vet-bio","bio3-",3103,"Genetika 3 – Biopolymery: nukleové kyseliny, funkce jednotlivých typů NK",
+"rRNA|mRNA|tRNA|malé regulační RNA|DNA",[
+["Porovnej funkce **mRNA, tRNA a rRNA**.","• **mRNA** – nese informaci z DNA k ribozomům; prokaryota **polycistronní**, eukaryota **monocistronní** a upravená (čepička, poly(A), sestřih)|• **tRNA** – adaptor: na 3′ konci (CCA) nese aminokyselinu, **antikodonem** se páruje s kodonem|• **rRNA** – stavba a **katalýza** ribozomu (70–80 % RNA buňky); prokaryota 23S, 16S, 5S; eukaryota 28S, 18S, 5,8S, 5S|DNA tvoří asi 1 % hmotnosti buňky, RNA asi 6 %."],
+["Které **regulační RNA** dnes známe?","• **miRNA, siRNA** (21–23 nt) – umlčení genů (RNA interference)|• **piRNA** – umlčení transpozonů v zárodečných buňkách|• **snRNA** (sestřih), **snoRNA** (úpravy rRNA)|• **dlouhé nekódující RNA** – např. **Xist** (inaktivace chromozomu X)","d"]
+]);
+vetAdd("vet-bio","bio3-",3104,"Genetika 4 – Univerzální genetický kód",
+"univerzálnost a výjimky|kodon|64 kodonů|vlastnosti kódu|tRNA a wobble|proteosyntetický aparát",[
+["Popiš **vlastnosti genetického kódu**.","• **tripletový** – kodon = 3 nukleotidy mRNA|• **64 kodonů**: 61 pro 20 aminokyselin + 3 stop (**UAA, UAG, UGA**); start **AUG** (metionin)|• **degenerovaný** – jedna AK má více kodonů (liší se hlavně ve 3. pozici)|• **jednoznačný** – kodon znamená jen jednu AK|• **nepřekryvný a bez interpunkce** – čte se od startu trojici po trojici|• **univerzální** – téměř u všech organismů§Degenerace chrání před mutacemi: změna 3. báze kodonu často aminokyselinu nezmění (tichá mutace)."],
+["Kde jsou **výjimky** z univerzálního kódu a co jsou 21. a 22. aminokyselina?","• **mitochondrie** (UGA = tryptofan), mykoplazmata, někteří nálevníci|• **selenocystein** – zabudován na kodonu UGA se speciálním signálem|• **pyrrolysin** – UAG u některých archeí a bakterií","d"],
+["Proč buňka nepotřebuje **61 různých tRNA**?","Díky **kolísavému párování (wobble)** na 3. pozici kodonu rozpozná jedna tRNA víc kodonů → buňky mají asi **30–50 druhů tRNA**.|**Pozor:** skripta uvádějí 61 typů tRNA.","u"]
+]);
+vetAdd("vet-bio","bio3-",3105,"Genetika 5 – Buněčný genom a genomika",
+"genom – definice|složení genomu|lidský genom – čísla|genom prokaryot|genom × genofond|genomika",[
+["Popiš **lidský genom** – velikost a složení.","• ~**3,1 mld. bp** (haploidně), ~**20 000** genů kódujících proteiny + tisíce genů pro RNA|• kódující sekvence jen **~1–2 %**, introny ~25 %, **přes polovinu** repetice a transpozony|• návrh 2001, „dokončení“ 2003, **úplná sekvence T2T 2022**, pangenom 2023|• dva lidé se liší asi o 0,1 % v SNP|**Pozor:** skripta uvádějí ~100 000 genů a 95 % intronů – zastaralé odhady.","u"],
+["Porovnej **genom prokaryot a eukaryot**.","• **prokaryota**: obvykle 1 kruhový chromozom + plazmidy, geny husté v operonech, téměř bez nekódující DNA (E. coli ~4,6 Mb, ~4 300 genů)|• **eukaryota**: lineární chromozomy s histony, geny s introny, mnoho nekódující a repetitivní DNA, navíc **mimojaderný genom** (mtDNA, cpDNA)","u"],
+["Co je **genomika** a její obory?","• **genomika** – mapování, sekvenování a anotace celých genomů|• **komparativní** – srovnání genomů druhů|• **farmakogenomika** – vliv genů na účinek léků (mutace **MDR1** u kolií → citlivost na ivermektin)|• **nutrigenomika** – vztah výživy a exprese genů|¶**Genom** = výbava jedince; **genofond** = všechny alely populace."]
+]);
+vetAdd("vet-bio","bio3-",3106,"Genetika 6 – Gen: definice, typy, negenové oblasti DNA",
+"vývoj pojmu gen|definice|typy genů|signální sekvence|negenové oblasti",[
+["Jak se vyvíjel pojem **gen** a jaká je dnešní definice?","• **Mendel** – dědičný „element“; **Morgan** – gen má lokus na chromozomu; **Beadle a Tatum** – jeden gen = jeden enzym|• dnes: **úsek DNA kódující polypeptid nebo funkční RNA**, včetně regulačních sekvencí|• jeden gen může dát i **víc proteinů** (alternativní sestřih)","u"],
+["Vyjmenuj **typy genů** a **signální sekvence**.","• **strukturní** – kódují polypeptid (u eukaryot exony přerušené introny)|• **regulátorové** – kódují represory a aktivátory|• **geny pro RNA** – tRNA, rRNA, snRNA, miRNA, lncRNA|• **promotor** – vazba RNA-polymerázy; **operátor** – vazba represoru (bakterie); **terminátor** – konec transkripce; **replikátor** – počátek replikace"],
+["Co patří do **negenových oblastí** DNA a kolik genomu se přepisuje?","• regulační sekvence, **introny**, **repetice** (satelity), **transpozony** a retroelementy, **pseudogeny**|• skripta uvádějí přepis 7–10 % DNA; projekt **ENCODE** ukázal, že se v nějaké buňce přepisuje většina genomu (~75 %), funkce velké části je ale sporná","u"]
+]);
+vetAdd("vet-bio","bio3-",3107,"Genetika 7 – Chromozomy prokaryotické (bakteriální)",
+"stavba|sbalení|spřažení transkripce a translace|plazmidy, epizomy|IS elementy|F-faktor",[
+["Popiš **bakteriální chromozom** a jeho sbalení.","• obvykle jedna **kruhová dsDNA** v nukleoidu, bez jaderné membrány|• sbalená nadšroubovicově s **histonům podobnými proteiny** (HU, H-NS, IHF), polyaminy a **topoizomerázami** (gyráza)|• ribozomy překládají mRNA **už během transkripce** – chybí jaderný obal|**Pozor:** polyaminy nejsou polypeptidy, jak píší skripta.","u"],
+["Co jsou **plazmidy, epizomy, IS elementy a F-faktor**?","• **plazmidy** – malé extrachromozomální DNA s postradatelnými, ale výhodnými geny (**R-plazmidy** – rezistence k ATB)|• **epizomy** – plazmidy, které se mohou začlenit do chromozomu|• **IS elementy** – inzerční sekvence (~1 kb), zprostředkují rekombinaci|• **F-faktor** – epizom pro konjugaci: **F+ = dárce**, F− = příjemce, integrovaný F = kmen **Hfr**|**Pozor:** skripta označují dárce chybně jako F−.§R-plazmidy se šíří i mezi různými druhy bakterií – tak vznikají multirezistentní kmeny v nemocnicích i chovech.","u"]
+]);
+vetAdd("vet-bio","bio3-",3108,"Genetika 8 – Chromozomy mitochondriální a chloroplastové",
+"původ|mtDNA|dědičnost, heteroplazmie|mitochondriální choroby|cpDNA|dědičnost plastidů",[
+["Popiš **mitochondriální DNA** a její dědičnost.","• prokaryotní typ – **kruhová, bez histonů** (původ z endosymbiózy)|• lidská **16 569 bp, 37 genů** (13 proteinů OXPHOS, 2 rRNA, 22 tRNA); zbytek proteinů kóduje jádro|• stovky až tisíce kopií v buňce|• dědí se **maternálně** – mitochondrie spermie se po oplození označí ubikvitinem a odstraní|• **heteroplazmie** – směs normální a mutované mtDNA; projev závisí na podílu mutantních kopií","u"],
+["Popiš **chloroplastovou DNA** a jak se dědí plastidy.","• kruhová, **~120–180 kb**, desítky kopií v plastidu|• kóduje rRNA, tRNA a asi **80–90 proteinů** (fotosystémy, velká podjednotka RuBisCO)|• u většiny krytosemenných **maternálně**, u některých rostlin biparentálně, u jehličnanů **paternálně**","u"]
+]);
+vetAdd("vet-bio","bio3-",3109,"Genetika 9 – Chromozomy eukaryotické: jaderný genofor",
+"jádro a jadérko|stavba chromozomu|typy podle centromery|chromatin, nukleozom|telomery|homologní chromozomy|mapy, gonozomy",[
+["Popiš **stavbu eukaryotního chromozomu**.","• jedna lineární **DNA + histony a nehistonové proteiny** (chromatin)|• po replikaci 2 **sesterské chromatidy** – identické, spojené v **centromeře**, kde je **kinetochor**|• ramena: krátké **p**, dlouhé **q**|• konce: **telomery** (TTAGGG), dosyntetizuje je **telomeráza**|**Pozor:** skripta tvrdí, že chromatidy mají „otočený sled nukleotidů“ – mají totožnou sekvenci.","u"],
+["Jak se chromozomy dělí podle **centromery** a jak je to u skotu?","• **metacentrické** (uprostřed), **submetacentrické**, **akrocentrické** (u konce), **telocentrické** (na konci)|• u **skotu** je všech 29 párů autozomů **akrocentrických**, jen gonozomy jsou submetacentrické","d"],
+["Vysvětli **stupně kondenzace** chromatinu.","1) **nukleozom** – histonový oktamer (2× H2A, H2B, H3, H4) ovinutý ~147 bp DNA → „korálky na niti“ (11 nm)|2) s histonem **H1** chromatinové vlákno (~30 nm)|3) smyčky na proteinové kostře|4) **mitotický chromozom**§DNA jedné lidské buňky měří asi 2 m – bez sbalení by se do jádra nevešla."],
+["Co jsou **homologní chromozomy**, lokus a jak se měří vzdálenost genů?","• **homologní chromozomy** – pár stejného tvaru se stejnými geny na stejných **lokusech**, jeden od otce a jeden od matky; alely se mohou lišit|• diploidní buňka **2n**, gameta **n**|• vzdálenost genů v **centimorganech (cM)**: 1 cM = 1 % rekombinací|• **jadérko** – syntéza rRNA a skládání ribozomů na organizátorech jadérka (NOR)","u"]
+]);
+vetAdd("vet-bio","bio3-",3110,"Genetika 10 – Transpozice prokaryot, transpozony",
+"definice|IS a Tn|typy transpozice|důsledky|rezistence|výměna genů",[
+["Co jsou **bakteriální transpozony** a jak se přesouvají?","Úseky DNA, které se přesouvají v genomu nebo mezi chromozomem a plazmidem enzymem **transpozázou**.|• **IS element** (~0,7–2,5 kb) – jen gen pro transpozázu ohraničený obrácenými repeticemi|• **Tn transpozon** (několik kb) – navíc další geny, např. **rezistence k ATB**|• **konzervativní** transpozice („vyjmi a vlož“) × **replikativní** („zkopíruj a vlož“)|**Pozor:** skripta uvádějí velikost 10–100 bp.","u"],
+["Jaké jsou **důsledky** transpozice?","• **inzerční mutace** – vložení do genu ho většinou vyřadí (nelze vrátit bodovou reverzí)|• přenos genů rezistence mezi chromozomem a **plazmidy** → šíření mezi kmeny|• v laboratoři **transpozonová mutageneze** – hledání funkce genů"]
+]);
+vetAdd("vet-bio","bio3-",3111,"Genetika 11 – Transpozice eukaryot a retroelementy",
+"DNA transpozony × retroelementy|LINE, SINE, LTR|endogenní retroviry|podíl v genomu|význam",[
+["Porovnej **DNA transpozony a retroelementy**.","• **DNA transpozony** – přesun přes DNA, většinou „**vyjmi a vlož**“ (Ac/Ds kukuřice, P-elementy Drosophila)|• **retroelementy** – přepíšou se do **RNA** a reverzní transkriptázou zpět do DNA, která se vloží jinam: „**zkopíruj a vlož**“ – počet kopií roste|Objevila je **Barbara McClintock** (Nobelova cena 1983).|**Pozor:** skripta nazývají retroelementy chybně „enzymy“.","u"],
+["Vyjmenuj typy **retroelementů** a jejich podíl v lidském genomu.","• **LINE** – dlouhé (až 6 kb), autonomní, kódují RT; L1 ~17 % genomu|• **SINE** – krátké (~300 bp), neautonomní; **Alu** ~10 %|• **LTR retrotranspozony a endogenní retroviry** – zbytky dávných infekcí zárodečné linie, ~8 %|• celkem mobilní elementy tvoří **~45 %** lidského genomu","d"],
+["Jaký mají transpozony **význam**?","• inzerční mutace, nové exony a regulační sekvence, přestavby chromozomů – **motor evoluce genomu**|• prasečí endogenní retroviry (**PERV**) jsou riziko při **xenotransplantacích** – dárcovská prasata se upravují CRISPR","d"]
+]);
+vetAdd("vet-bio","bio3-",3112,"Genetika 12 – Repetitivní DNA (mikrosatelity a minisatelity)",
+"podíl repetic|tandemové × roztroušené|satelitní DNA|mikrosatelity (STR)|minisatelity (VNTR)|využití|choroby",[
+["Porovnej **mikrosatelity a minisatelity**.","• obě jsou **tandemové repetice** (opakování těsně za sebou)|• **mikrosatelity (STR)** – motiv **1–6 bp**, např. (AC)n; velmi polymorfní, vysoká mutační rychlost|• **minisatelity (VNTR)** – motiv **~10–60 bp**, často u telomer; základ původního DNA fingerprintingu|• **satelitní DNA** – má jiný podíl GC, v hustotním gradientu tvoří samostatný „satelitní“ proužek|¶**Roztroušené** repetice jsou rozptýlené po genomu (transpozony)."],
+["K čemu se **mikrosatelity** využívají a jaké choroby způsobují repetice?","• **ověření původu (paternity)** a identity zvířat, populační a ochranářská genetika, forenzní analýzy; u skotu je dnes nahrazují **panely SNP**|• **expanze trinukleotidových repetic** → Huntingtonova choroba, fragilní X, myotonická dystrofie","u"]
+]);
+vetAdd("vet-bio","bio3-",3190,"Doplněk 3 – DNA barcoding a detekce biodiverzity (mimo skripta Noskové)",
+"princip|markerové geny|metabarcoding, eDNA|využití",[
+["Vysvětli princip **DNA barcodingu** a které geny se používají.","Druh se určí podle krátké standardizované sekvence DNA, která se mezi druhy liší a uvnitř druhu málo („čárový kód“).|• živočichové: mitochondriální **COI**|• rostliny: **rbcL, matK**|• houby: **ITS**|• bakterie a archea: **16S rRNA**","d"],
+["Co je **metabarcoding** a **eDNA** a jak se využívají ve veterině?","• **metabarcoding** – sekvenování směsi DNA (voda, půda, trus) → všechny druhy ve vzorku najednou|• **eDNA** – DNA uvolněná do prostředí (z vody lze prokázat vzácné ryby, obojživelníky)|• využití: odhalení **falšování masa a ryb**, určování parazitů a vektorů, kontrola obchodu s ohroženými druhy","d"]
+]);
+vetAdd("vet-bio","bio3-",3113,"Genetika 13 – Cytogenetika, počet a morfologie chromozomů, možnosti vyšetření, FISH",
+"karyotyp|morfologie|euchromatin × heterochromatin|příprava a pruhování|FISH|prenatální diagnostika|karyotypy zvířat",[
+["Popiš, jak se připraví a vyšetří **karyotyp**.","1) kultivace buněk – nejčastěji **lymfocyty** z krve (stimulace fytohemaglutininem); dále kůže, plodová voda, choriové klky, dřeň|2) **kolchicin** zastaví mitózu v metafázi|3) hypotonický roztok rozprostře chromozomy, fixace|4) **G-pruhování** – trypsin + Giemsa → typický vzor světlých a tmavých pruhů|5) uspořádání podle velikosti a centromery (**idiogram**)|¶Tmavé G-pruhy = **heterochromatin** (kondenzovaný, málo aktivní), světlé = **euchromatin**."],
+["Vysvětli princip a výhody **FISH**.","**Fluorescenční in situ hybridizace**: DNA v buňce (chromozomy, jádra, řezy) se denaturuje a spáruje s **fluorescenčně značenou sondou**; signál se hodnotí ve fluorescenčním mikroskopu.|• funguje i na **interfázních jádrech** (bez kultivace)|• odhalí malé delece a translokace pod rozlišením karyotypu|Dnes ji doplňuje **array CGH** a sekvenování."],
+["Jak se vyšetřuje plod a proč na věku matky záleží?","• **amniocentéza** nebo odběr **choriových klků** → karyotyp, FISH, DNA|• neinvazivně **NIPT** – volná fetální DNA v krvi matky|• s věkem matky (hlavně po 35) roste **nondisjunkce** v meióze oocytů → aneuploidie","u"],
+["Kolik chromozomů mají **domácí zvířata**?","**Skot a koza 60, ovce 54, kůň 64, prase 38, pes 78, kočka 38, kur 78**, člověk 46.","d"]
+]);
+vetAdd("vet-bio","bio3-",3114,"Genetika 14 – Změny počtu chromozomů (numerické aberace, genomové mutace): euploidie, aneuploidie",
+"úrovně mutací|nondisjunkce|aneuploidie|syndromy|aneuploidie u zvířat|polyploidie",[
+["Porovnej **aneuploidii a euploidii** a jak vznikají.","• vznikají **nondisjunkcí** – chybným rozchodem chromozomů v meióze nebo mitóze|• **aneuploidie** – chybí nebo přebývá jednotlivý chromozom: **trizomie** (2n+1), **monozomie** (2n−1)|• **euploidie (polyploidie)** – změna počtu celých sad (3n, 4n)|Ve skriptech překlep „metageneze“ – správně **mutageneze**.","u"],
+["Vyjmenuj **aneuploidie** u člověka a zvířat.","• **trizomie 21** (Down, ~1 : 700–1000), **18** (Edwards), **13** (Patau)|• **45,X** – Turnerův syndrom; **47,XXY** – Klinefelterův syndrom|• **želvovinový kocour** = obvykle **XXY**, bývá neplodný|• **klisny 63,X** – nejčastější chromozomová příčina neplodnosti klisen§Želvovinové zbarvení vyžaduje dva X s různými alelami – normální kocour XY ho mít nemůže.","d"],
+["Popiš **polyploidii** – typy a výskyt.","• **autopolyploidie** – zmnožení sad téhož druhu (brambor 4n)|• **allopolyploidie** – sady různých druhů (pšenice 6n)|• častá u **rostlin** (banán 3n, jahodník 8n); u živočichů vzácně (ryby, obojživelníci)|• u člověka letální|• **triploidní ryby** (pstruh, lín) se získají teplotním nebo tlakovým šokem jiker – jsou **sterilní** a rychleji rostou"]
+]);
+vetAdd("vet-bio","bio3-",3115,"Genetika 15 – Změny struktury chromozomů (strukturní aberace)",
+"příčiny – zlomy|duplikace|delece|inverze|translokace – reciproká, robertsonská|balancované × nebalancované|příklady",[
+["Vysvětli, jak vznikají **strukturní aberace** a jaké jsou typy.","Příčinou jsou **zlomy** chromozomů (ionizující záření, chemikálie) a chybné spojení konců.|• **delece** – ztráta úseku (terminální, intersticiální)|• **duplikace** – zdvojení úseku|• **inverze** – úsek otočený o 180°|• **translokace** – přesun na nehomologní chromozom; **reciproká** = vzájemná výměna|Zlom před S-fází postihne obě chromatidy, po S-fázi jen jednu."],
+["Porovnej **pericentrickou a paracentrickou** inverzi.","• **pericentrická** – zahrnuje **centromeru** (může změnit tvar chromozomu)|• **paracentrická** – leží jen v jednom rameni|**Pozor:** ve skriptech jsou definice prohozené.","u"],
+["Co je **robertsonská translokace** a proč je důležitá u skotu?","Splynutí dvou **akrocentrických** chromozomů v centromeře – počet chromozomů klesne o 1, informace se prakticky neztratí.|• nositel je zdravý (**balancovaná** přestavba), ale tvoří nebalancované gamety|• **translokace 1/29 u skotu** – nejčastější; snížená plodnost → plemenní býci se vyšetřují|• u člověka **translokační Downův syndrom** (často 14;21)","d"],
+["Uveď příklady **delečních syndromů**.","• **22q11.2** – DiGeorgeův syndrom (srdeční vady, hypoplazie brzlíku a příštítných tělísek)|• **5p** – cri du chat"]
+]);
+vetAdd("vet-bio","bio3-",3116,"Genetika 16 – Jaderný kompartment, jaderný skelet",
+"jaderný skelet|jaderný obal|lamina|póry a transport|kompartmentace|teritoria",[
+["Popiš **jaderný obal, laminu a skelet**.","• **jaderný obal** – dvě membrány s perinukleárním prostorem; vnější navazuje na drsné ER|• **jaderná lamina** – síť **laminů** (intermediární filamenta) pod vnitřní membránou: zpevňuje, kotví chromatin; mutace → **laminopatie** (progerie)|• **jaderný skelet (matrix)** – proteinové lešení uvnitř jádra|• chromozomy zaujímají vlastní **teritoria**; heterochromatin u laminy, aktivní geny blíž středu","d"],
+["Jak funguje **transport přes jaderné póry**?","• **komplex jaderného póru** – asi 30 druhů **nukleoporinů** v mnoha kopiích (stovky molekul; skripta ~100)|• **ven**: mRNA, tRNA, ribozomální podjednotky|• **dovnitř**: histony, polymerázy, transkripční faktory – velké proteiny jen s **jaderným lokalizačním signálem (NLS)** pomocí **importinů** a energie (Ran-GTP)§Oddělení jádra umožňuje upravit mRNA (sestřih) dřív, než se začne překládat – prokaryota tuto kontrolu nemají.","u"]
+]);
+vetAdd("vet-bio","bio3-",3117,"Genetika 17 – Plazmidy",
+"definice|stavba|malé × velké|typy plazmidů|vektory",[
+["Co jsou **plazmidy** a jaké typy rozlišujeme?","**Fakultativní genofory** – mimochromozomová DNA (většinou kruhová), replikuje se nezávisle (vlastní **ori**); hlavně bakterie, ale i kvasinky.|• **F** – konjugace|• **R** – rezistence k antibiotikům a těžkým kovům|• **Col** – **koliciny** (bakteriociny zabíjející jiné bakterie; skripta mylně „kolchiciny“)|• metabolické – fixace dusíku, rozklad uhlovodíků|• virulenční – toxiny (Bacillus anthracis pXO1, pXO2; enterotoxiny E. coli)|• **Ti plazmid** Agrobacterium – vyvolá nádor rostliny","u"],
+["Proč jsou plazmidy dobré **vektory** v genovém inženýrství?","• snadno přijmou cizí DNA (restrikční místa)|• **samy se replikují**, malé plazmidy v desítkách až stovkách kopií|• nesou **selekční marker** (rezistence k ATB)|• snadno se přenesou do buněk transformací"]
+]);
+vetAdd("vet-bio","bio3-",3118,"Genetika 18 – Ribozomy eukaryotické a prokaryotické, ribozomy mitochondrií a chloroplastů, polyzomy",
+"stavba|70S × 80S|vazebná místa|ribozym|lokalizace|organelové ribozomy|polyzomy|antibiotika",[
+["Porovnej **prokaryotní a eukaryotní ribozom**.","• složení: **rRNA + proteiny** (~1 : 1), dvě podjednotky|• **prokaryota 70S** = 30S (16S rRNA) + 50S (23S, 5S)|• **eukaryota 80S** = 40S (18S) + 60S (28S, 5,8S, 5S)|• **chloroplasty 70S**, **mitochondrie savců 55S**|• místa: mRNA, **A** (aminoacyl), **P** (peptidyl), **E** (exit)|• peptidovou vazbu katalyzuje **rRNA** – ribozom je ribozym","u"],
+["Proč antibiotika působící na ribozomy škodí bakteriím a ne nám?","Cílí na **70S ribozomy**:|• **30S**: aminoglykosidy, tetracykliny|• **50S**: makrolidy, chloramfenikol, linkosamidy|Částečně ale zasahují i **mitochondriální** ribozomy (původem bakteriální) → toxicita.","d"],
+["Co je **polyzom**?","Jedna mRNA překládaná současně **více ribozomy** (3 až ~100, nejvýš asi 1 na 80 nukleotidů) – každý syntetizuje celý polypeptid. Buňka tak z jedné mRNA rychle vyrobí mnoho kopií proteinu."]
+]);
+vetAdd("vet-bio","bio3-",3119,"Genetika 19 – Exprese genetické informace, centrální dogma molekulární biologie",
+"centrální dogma|transkripce a úpravy|translace a modifikace|gen → fenotyp|regulace|výjimky",[
+["Vysvětli **centrální dogma** a cestu od genu k fenotypu.","**DNA → RNA → protein** (F. Crick, 1958).|1) **transkripce** – přepis genu do RNA + posttranskripční úpravy|2) **translace** – překlad mRNA do polypeptidu + posttranslační modifikace|3) proteiny (strukturní, enzymy, signální) určují vlastnosti buňky → organismu (**fenotyp**)|Exprese se reguluje **kvalitativně, kvantitativně a v čase**.§Gen sám nic nedělá – fenotyp tvoří až jeho produkty, proto o projevu rozhoduje i to, kdy a kolik se gen přepisuje."],
+["Jaké jsou **výjimky** z centrálního dogmatu?","• **reverzní transkripce** RNA → DNA (retroviry, retroelementy, telomeráza)|• **replikace RNA → RNA** (RNA viry)|• **priony** – předávají změnu tvaru proteinu bez nukleové kyseliny|• **epigenetická informace** (metylace, histony) ovlivňuje expresi bez změny sekvence","d"]
+]);
+vetAdd("vet-bio","bio3-",3120,"Genetika 20 – Transkripce (iniciace, elongace, terminace)",
+"RNA-polymeráza|matricový řetězec|transkripční jednotka|iniciace, elongace, terminace|eukaryotní polymerázy|transkripční faktory|reverzní transkripce|inhibitory",[
+["Popiš průběh **transkripce** u bakterií.","• **transkripční jednotka**: promotor – strukturní geny – terminátor|• **iniciace**: RNA-polymeráza se s **σ-faktorem** naváže na promotor, rozvine DNA|• **elongace**: podle **matricového** řetězce syntetizuje RNA **5′→3′** z **ribonukleosidtrifosfátů** (uvolní se difosfát)|• **terminace**: na terminátoru – vlásenka v RNA (Rho-nezávislá) nebo protein Rho|RNA má sekvenci **kódujícího** řetězce (U místo T).|**Pozor:** skripta uvádějí jako substráty monofosfáty.","u"],
+["Čím se liší transkripce **u eukaryot**?","• **3 RNA-polymerázy**: **I** – rRNA (28S, 18S, 5,8S) v jadérku; **II** – mRNA (a miRNA); **III** – tRNA a 5S rRNA|• polymeráza se na promotor naváže až po **transkripčních faktorech** (TFIID na **TATA box**)|• transkript se musí **upravit** a exportovat z jádra|§Transkripční faktory určují, které geny se v které buňce přepíšou – tím vzniká rozdíl mezi buňkami se stejným genomem.","u"],
+["Které látky **blokují transkripci** a co je reverzní transkripce?","• **α-amanitin** (muchomůrka zelená) – RNA-polymeráza II; otravy lidí i **psů**|• **rifampicin** – bakteriální RNA-polymeráza (antituberkulotikum)|• **reverzní transkripce** – přepis RNA do DNA **reverzní transkriptázou** (retroviry)","d"]
+]);
+vetAdd("vet-bio","bio3-",3121,"Genetika 21 – Posttranskripční úprava RNA",
+"prokaryota × eukaryota|čepička, poly(A)|sestřih|alternativní sestřih|úprava rRNA|úprava tRNA|editace",[
+["Popiš **úpravu pre-mRNA** u eukaryot.","• **5′ čepička** – 7-metylguanosin připojený vazbou 5′–5′: ochrana před nukleázami, rozpoznání ribozomem|• **3′ poly(A)** – 100–200 adenylátů: ochrana, export z jádra, translace|• **sestřih** – **spliceozom** (snRNP) vystřihne **introny** jako lasa a spojí **exony**|U **prokaryot** se mRNA prakticky neupravuje – vzniká v cytoplazmě a hned se překládá."],
+["Co je **alternativní sestřih** a **editace RNA**?","• **alternativní sestřih** – různé spojení exonů jedné pre-mRNA → **více proteinů z jednoho genu**; týká se většiny lidských genů s více exony|• **editace RNA** – změna sekvence po transkripci: z genu pro apoB vzniká ve střevě **apoB-48**, v játrech **apoB-100**","d"],
+["Jak se upravuje **rRNA a tRNA**?","• **rRNA**: geny pro 18S, 5,8S a 28S se v jadérku přepíšou jako **jeden prekurzor (45S)**, mezerníky se vystřihnou, báze modifikují; **5S rRNA vzniká zvlášť**|• **tRNA**: odstranění 5′ vedoucí sekvence (RNáza P), modifikace bází, vystřižení intronů, připojení **CCA** na 3′ konec|**Pozor:** skripta uvádějí všechny 4 eukaryotní rRNA v jedné transkripční jednotce.","u"]
+]);
+vetAdd("vet-bio","bio3-",3122,"Genetika 22 – Translace, proteosyntéza (iniciace, elongace, terminace)",
+"proteosyntetický aparát|ribozom|tRNA a syntetázy|iniciace|elongace|terminace|energie",[
+["Vyjmenuj součásti **proteosyntetického aparátu** a roli aminoacyl-tRNA-syntetáz.","• mRNA, ribozomy, tRNA, aminokyseliny, translační faktory, ATP a GTP|• **aminoacyl-tRNA-syntetázy** (20) připojí každou AK na „její“ tRNA za spotřeby ATP – **zaručují přesnost překladu**|• **izoakceptorové tRNA** – různé tRNA pro tutéž aminokyselinu§Ribozom kontroluje jen párování kodonu s antikodonem – zda tRNA nese správnou AK, už nepozná. Proto musí být syntetázy velmi přesné."],
+["Popiš **iniciaci, elongaci a terminaci** translace.","• **iniciace (eukaryota)**: malá podjednotka s Met-tRNA se naváže na **5′ čepičku** a posouvá se k **AUG**, pak se připojí velká (GTP)|• **(bakterie)**: **Shine-Dalgarnova sekvence** se páruje s 16S rRNA, iniciační tRNA nese formylmetionin|• **elongace**: aa-tRNA do místa **A** → **peptidyltransferáza** (rRNA) vytvoří vazbu → **translokace** A → P → E (elongační faktory, GTP)|• **terminace**: stop kodon rozpozná **uvolňovací faktor**, ne tRNA → polypeptid se uvolní, ribozom se rozpadne"],
+["Kolik **energie** stojí připojení jedné aminokyseliny a jakým směrem translace běží?","• ~**4 makroergní vazby**: 2 při aktivaci AK (ATP → AMP) a 2 GTP při elongaci|• mRNA se čte **5′ → 3′**, polypeptid roste od **N-konce k C-konci**","d"]
+]);
+vetAdd("vet-bio","bio3-",3123,"Genetika 23 – Posttranslační modifikace proteinů",
+"proč jsou nutné|kotranslační úpravy|proteolýza|chemické modifikace|chaperony|poruchy skládání",[
+["Proč se protein po translaci ještě **upravuje** a jaké úpravy známe?","Polypeptid ještě není funkční – musí se **sbalit** a chemicky upravit.|• **kotranslační**: odštěpení Met nebo signální sekvence, disulfidové můstky, začátek glykosylace|• **chemické**: **fosforylace** (regulace), **glykosylace**, metylace, acetylace, **ubikvitinace** (odbourání), připojení lipidů (ukotvení)|• **proteolytická aktivace**: proinzulin → inzulin, **trypsinogen → trypsin**, srážecí faktory|• připojení **prostetické skupiny** (hem)§Úpravy dělají enzymy kódované jinými geny – funkční protein je tak produktem nejméně dvou genů."],
+["Co jsou **chaperony** a co se stane při chybném sbalení?","• **chaperony** (Hsp70, Hsp60) brání nežádoucím vazbám a agregaci, pomáhají správnému sbalení|• chybně sbalené proteiny se odbourají (**ubikvitin–proteazom**)|• jejich agregáty způsobují **amyloidózy, prionové choroby** (BSE, scrapie) a Alzheimerovu chorobu","d"]
+]);
+vetAdd("vet-bio","bio3-",3124,"Genetika 24 – Regulace genové exprese u prokaryot",
+"úroveň regulace|operon|lac operon – indukce|CAP–cAMP|trp operon – represe|atenuace|σ-faktory, riboswitche",[
+["Vysvětli fungování **lac operonu**.","• **operon** = strukturní geny se společným promotorem a operátorem → jedna polycistronní mRNA (Jacob a Monod, 1961)|• geny **lacZ** (β-galaktosidáza), **lacY** (permeáza), **lacA**; regulační **lacI** kóduje **represor**|• **bez laktózy**: represor sedí na **operátoru** → transkripce zablokována|• **s laktózou**: **allolaktóza** se naváže na represor, ten změní tvar a uvolní operátor → transkripce§Bakterie nevyrábí enzymy na laktózu zbytečně – jen když je laktóza k dispozici."],
+["Co je **katabolická represe** a pozitivní regulace (CAP–cAMP)?","• při **nedostatku glukózy** stoupne cAMP → komplex **CAP (CRP)–cAMP** se naváže u promotoru a **zesílí** transkripci lac operonu|• při dostatku glukózy je cAMP nízký → lac operon se přepisuje slabě, i když je laktóza|• CAP = **pozitivní** regulátor; represor = **negativní**|Skripta tento mechanismus popisují nejasně.§Bakterie tak přednostně využívá glukózu a na laktózu přejde, až glukóza dojde.","u"],
+["Porovnej regulaci **katabolických a anabolických** operonů (lac × trp).","• **katabolické** (lac) – **indukce substrátem**: substrát inaktivuje represor|• **anabolické** (trp) – **represe konečným produktem**: tryptofan jako **korepresor** aktivuje represor, ten zablokuje operátor|• trp operon navíc **atenuace** – předčasné ukončení transkripce podle množství Trp-tRNA"],
+["Jakými dalšími způsoby bakterie regulují geny?","• **alternativní σ-faktory** – zapnou celé skupiny genů (tepelný šok, sporulace)|• **riboswitche** – úsek mRNA váže metabolit a změní strukturu → vypne translaci|• **cis** prvky (promotor, operátor) × **trans** faktory (represory, aktivátory)","d"]
+]);
+vetAdd("vet-bio","bio3-",3125,"Genetika 25 – Regulace genové exprese u eukaryot",
+"regulační prvky|chromatin|transkripční faktory, enhancery|posttranskripční úroveň|vývoj",[
+["Na kterých **úrovních** se reguluje exprese eukaryotních genů?","• **chromatin** – sbalení, metylace DNA, modifikace histonů|• **transkripce** – transkripční faktory, promotor, enhancery, silencery|• **úpravy RNA** – alternativní sestřih, editace|• **export a stabilita mRNA**, **miRNA**|• **translace**|• **posttranslační** úpravy a odbourání proteinů§Eukaryota mají mnohem víc úrovní regulace než bakterie – proto z jednoho genomu vznikají stovky typů buněk."],
+["Jak ovlivňuje expresi **struktura chromatinu**?","• **heterochromatin** (kondenzovaný) brání přístupu k promotoru a enhancerům – gen je umlčen i v přítomnosti aktivátorů|• **acetylace histonů** ruší jejich kladný náboj → DNA se uvolní → **aktivace**|• **metylace CpG** v promotorech → **umlčení**|• příklad: **genomový imprinting**"],
+["Co jsou **enhancery, silencery a transkripční faktory**?","• **specifické transkripční faktory** – proteiny vázající regulační sekvence, gen aktivují nebo tlumí; často reagují na signály (receptor steroidu)|• **enhancer** – zesilovač, může působit i z velké vzdálenosti (smyčka DNA)|• **silencer** – tlumič|• ve **vývoji** řídí diferenciaci a polohu orgánů (**Hox geny**)"]
+]);
+vetAdd("vet-bio","bio3-",3126,"Genetika 26 – RNA-silencing, siRNA",
+"RNAi – definice|funkce|mechanismus|siRNA × miRNA|využití",[
+["Vysvětli **mechanismus RNA interference**.","1) v buňce se objeví **dsRNA** (z viru, transpozonu nebo dodaná uměle)|2) **Dicer** ji nastříhá na **siRNA** 21–23 bp|3) siRNA vstoupí do komplexu **RISC**, jedno vlákno se odstraní|4) zbylé vlákno navede RISC na **komplementární mRNA**|5) enzym **Argonaut** mRNA rozštěpí → protein nevznikne|Jde o **posttranskripční** umlčení genu (Fire a Mello, Nobelova cena 2006).§dsRNA v normální buňce nevzniká – je typická pro viry, proto je RNAi u rostlin a bezobratlých obranou proti virům.","u"],
+["Porovnej **siRNA a miRNA** a jak se RNAi využívá.","• **siRNA** – z cizí nebo dodané dsRNA, **plně komplementární** → štěpení mRNA|• **miRNA** – kódovaná vlastním genomem, z vlásenky, obvykle **tlumí translaci mnoha genů**|• **výzkum**: knockdown genu → zjištění jeho funkce (siRNA, shRNA vektorem)|• **léky**: patisiran (amyloidóza), givosiran, **inclisiran** (snížení LDL)|U rostlin a háďátek siRNA zmnoží RNA-dependentní RNA-polymeráza, u savců ne.","u"]
+]);
+vetAdd("vet-bio","bio3-",3127,"Genetika 27 – Ubikvitinace",
+"ubikvitin|funkce|kaskáda E1 → E2 → E3|ligázy HECT a RING|řetězce K48 a K63|proteazom|medicína",[
+["Vysvětli **ubikvitinaci** – kaskádu E1, E2, E3.","**Ubikvitin** (76 AK) se kovalentně připojuje na lysiny jiných proteinů.|1) **E1** aktivuje ubikvitin za spotřeby **ATP**|2) **E2** ho převezme (konjugace)|3) **E3 (ubikvitin-ligáza)** specificky rozpozná cílový protein a ubikvitin na něj přenese; další ubikvitiny tvoří řetězec (E4)|• E1 a E2 je málo, **E3 stovky** – zajišťují specifitu|• ligázy s doménou **HECT** nebo **RING**"],
+["K čemu ubikvitinace slouží a co dělá **proteazom**?","• řetězec přes **lysin 48 (K48)** = signál k odbourání v **proteazomu** (26S): ubikvitin se recykluje, protein se rozloží na peptidy|• řetězec **K63** – signalizace, oprava DNA, endocytóza a lyzozomy|• funkce: odbourání **cyklinů** (buněčný cyklus), poškozených proteinů, receptorů|• **bortezomib** (inhibitor proteazomu) – léčba myelomu|Nobelova cena 2004 (Ciechanover, Hershko, Rose).|**Pozor:** skripta uvádějí jako hlavní cíl lyzozomy – hlavní je proteazom.","u"]
+]);
+vetAdd("vet-bio","bio3-",3128,"Genetika 28 – Epigenetika, epigenetické značky, genomový imprinting",
+"definice|buněčná paměť|metylace DNA|modifikace histonů|inaktivace X|maternální efekt|writers, readers, erasers|imprinting|transgenerační dědičnost",[
+["Co je **epigenetika** a proč ji buňka potřebuje?","Studium **dědičných, ale vratných** změn funkce genů **bez změny sekvence DNA**.|• všechny buňky mají stejný genom, ale epigenetická „paměť“ zajistí, že z fibroblastu vznikne zase fibroblast|• podílí se na **diferenciaci**, vývoji, adaptaci|• **epigenom** = souhrnný epigenetický stav buňky"],
+["Vysvětli hlavní **epigenetické značky**.","• **metylace DNA** – 5-metylcytosin v dinukleotidech **CpG**; vysoká metylace promotoru = gen vypnutý; po replikaci ji obnoví **DNMT1**|• **modifikace histonů** – **acetylace** lysinů → uvolnění chromatinu → aktivace; deacetylace → heterochromatin|• **nekódující RNA** (Xist, miRNA)|• **writers** značky přidávají, **readers** je čtou, **erasers** odstraňují"],
+["Co je **genomový imprinting** a uveď příklady.","Exprese alely závisí na tom, **od kterého rodiče** pochází – značky se nastaví v gametogenezi a přetrvají vlnu demetylace v časném embryu.|• **15q11–q13**: chybí otcovská → **Prader-Willi**, chybí mateřská → **Angelman**|• **IGF2 u prasat** – exprimuje se otcovská alela (osvalení)|• poruchy imprintingu → **syndrom velkého plodu** u telat z IVF a klonování"],
+["Co je **inaktivace X** a **maternální efekt**? Dědí se epigenetické změny přes generace?","• **inaktivace X** – u samic se v každé buňce náhodně umlčí jeden X (RNA **Xist**) → mozaika (**želvovinová kočka**)|• **maternální efekt** – fenotyp potomka určují látky uložené matkou ve vajíčku|• **transgenerační** dědičnost získaných epigenetických změn je u savců **vzácná a sporná** – většina značek se v zárodečné linii maže","d"]
+]);
+vetAdd("vet-bio","bio3-",3129,"Genetika 29 – Replikace DNA: průběh replikace",
+"semikonzervativnost|počátky|rozvinutí DNA|replikační vidlička|primery|vedoucí a opožďující se řetězec|dokončení|přesnost|telomery",[
+["Popiš **průběh replikace DNA** od počátku po dokončení.","1) na **replikačním počátku** (bohatý na A–T) se navážou iniciační proteiny|2) **helikáza** rozplete DNA, **SSB proteiny** drží vlákna od sebe, **topoizomerázy** uvolňují napětí → **replikační vidlička**|3) **primáza** vytvoří krátký RNA **primer**|4) **DNA-polymeráza** syntetizuje nové vlákno **5′→3′** podle matrice|5) primery se odstraní, mezery doplní a **ligáza** spojí|**Pozor:** skripta připisují rozplétání DNA „RNA-polymeráze“ – je to helikáza.","u"],
+["Vysvětli rozdíl mezi **vedoucím a opožďujícím se** řetězcem.","Polymeráza umí syntetizovat jen **5′→3′**, ale řetězce jsou antiparalelní.|• **vedoucí řetězec** – syntéza **kontinuálně** ve směru pohybu vidličky|• **opožďující se** – proti směru, **po úsecích** = **Okazakiho fragmenty**, každý s vlastním primerem; spojí je ligáza§Kvůli tomu se na konci lineárního chromozomu nedá doplnit poslední primer → telomery se zkracují; dosyntetizuje je **telomeráza**."],
+["Proč je replikace **semikonzervativní** a jak je přesná?","• každá nová molekula má **jedno staré a jedno nové** vlákno (Meselson a Stahl, 1958)|• polymeráza s **korekturou** (3′→5′ exonukleáza): ~1 chyba na 10^7 bází|• po **opravě chybného párování**: ~1 na 10^9–10^10|• počátků: bakterie **1**, člověk **desítky tisíc**","u"]
+]);
+vetAdd("vet-bio","bio3-",3130,"Genetika 30 – Replikace DNA: oprava chyb na DNA",
+"význam|zdroje poškození|tumor-supresorové geny|fotoreaktivace|excizní opravy|mismatch repair|postreplikační oprava|SOS|zlomy obou řetězců",[
+["Jaké jsou **zdroje poškození DNA** a proč se musí opravovat?","• spontánní: **depurinace, deaminace** (C → U), oxidace bází, chyby replikace|• vnější: **UV** (thyminové dimery), ionizující záření (zlomy), chemikálie|• bez oprav by mutace vedly k velkým reprodukčním ztrátám a **nádorům**|• **tumor-supresorové geny** (p53) zastaví cyklus do opravy nebo spustí apoptózu"],
+["Porovnej **fotoreaktivaci, excizní opravy a mismatch repair**.","• **fotoreaktivace** – **fotolyáza** rozštěpí thyminové dimery pomocí viditelného světla (bakterie; savci nemají)|• **excize bází** – **glykosyláza** odstraní jednu poškozenou bázi|• **excize nukleotidů** – vyštěpí delší úsek s objemným poškozením (dimery); porucha → **xeroderma pigmentosum**|• **mismatch repair** – oprava chybně spárované báze v novém řetězci (u E. coli pozná nový řetězec podle nemetylovaného GATC); porucha → **Lynchův syndrom**|Princip excize: endonukleáza naruší → exonukleáza vyštěpí → polymeráza doplní → ligáza spojí."],
+["Co je **postreplikační oprava, SOS reparace** a jak se opravují **zlomy obou řetězců**?","• **postreplikační** – polymeráza dimer přeskočí, mezeru vyplní **rekombinace** (RecA) se sesterskou DNA|• **SOS** – nouzová replikace přes poškození (UmuC, UmuD) za cenu **mnoha mutací**|• **zlomy obou řetězců**: **homologní rekombinace** podle sesterské chromatidy (přesná, BRCA1/2) nebo **nehomologní spojení konců** (rychlé, chybové)","d"]
+]);
+vetAdd("vet-bio","bio3-",3131,"Genetika 31 – Replikace DNA: funkce helikázy, polymerázy, primázy, nukleázy, ligázy",
+"helikáza|topoizomerázy|DNA-polymeráza|primáza|nukleázy|ligáza|replizom",[
+["Popiš funkci **enzymů replikace**.","• **helikáza** – rozplétá DNA za ATP|• **topoizomeráza I** přeruší jeden řetězec, **II (gyráza)** oba – uvolní napětí|• **primáza** – RNA primer (~10 nt u eukaryot)|• **DNA-polymeráza** – prodlužuje 3′-OH konec, energie z **dNTP** (uvolní se difosfát); má korekturu|• **nukleázy** – odstraní primery (RNáza H); exonukleáza štěpí od konce, endonukleáza uvnitř|• **ligáza** – spojí fragmenty (ATP u eukaryot, NAD+ u bakterií), báze doplnit neumí|Komplex všech enzymů = **replizom** (skripta „replison“).","u"],
+["Proč potřebuje polymeráza **primer** a proč nevadí, že primáza dělá chyby?","Polymeráza neumí začít od nuly – jen **prodloužit existující 3′-OH konec**. Primer je z RNA a **vždy se odstraní** a nahradí DNA s korekturou – jeho chyby se proto do DNA nedostanou."],
+["Proč **fluorochinolony** zabíjejí bakterie?","Inhibují **DNA-gyrázu** a topoizomerázu IV → bakterie nedokáže rozvinout DNA a replikovat ji (enrofloxacin, marbofloxacin).","d"]
+]);
+vetAdd("vet-bio","bio3-",3132,"Genetika 32 – Replikace DNA: rozdíly mezi prokaryoty a eukaryoty",
+"chromozomy|počátky|rychlost|Okazakiho fragmenty|polymerázy|histony|konce|licencování",[
+["Porovnej **replikaci u prokaryot a eukaryot**.","• **chromozom**: 1 kruhový × více lineárních s histony|• **počátky**: 1 × desítky tisíc (člověk)|• **rychlost**: ~1000 nt/s × ~50–100 nt/s|• **Okazakiho fragmenty**: 1000–2000 nt × 100–200 nt|• **polymerázy**: III a I × α (primáza), δ, ε|• **konce**: kruhová DNA je nemá × telomery a telomeráza|• **místo**: cytoplazma × jádro (+ mitochondrie, chloroplasty)§Eukaryotní replikace je pomalejší, ale díky tisícům počátků zreplikuje obrovský genom za hodiny.","u"],
+["Jak eukaryota zajistí, že se DNA replikuje **jen jednou** za cyklus a co se děje s histony?","• počátky se v G1 „**licencují**“ a po spuštění v S-fázi už znovu použít nejdou|• nukleozomy se před vidličkou rozpadají a za ní se skládají z **původních i nových histonů**","d"]
+]);
+vetAdd("vet-bio","bio3-",3133,"Genetika 33 – Mutace, mutageneze",
+"definice, význam|vlastnosti|klasifikace|fyzikální mutageny|chemické mutageny|biologické mutageny|karcinogeny, Amesův test",[
+["Co je **mutace** a proč je pro život důležitá i škodlivá?","**Náhlá trvalá dědičná změna DNA** (de Vries, 1901).|• **náhodná, neřízená**, vzniká s určitou pravděpodobností|• jediný zdroj **nových alel** – bez mutací by se evoluce zastavila|• většinou **škodlivé** nebo neutrální, vzácně výhodné|• organismus se brání **dvoušroubovicí a reparací**"],
+["Jak se mutace **klasifikují**?","• **úroveň**: genové, chromozomové (strukturní), genomové (numerické)|• **místo**: jaderné × mimojaderné|• **buňky**: **gametické** (dědí se, jsou ve všech buňkách potomka) × **somatické** (jen klon buněk – mozaika, nádory)|• **dopad**: vitální × letální; vzácně reverzní|• **příčina**: spontánní × indukované"],
+["Porovnej **fyzikální, chemické a biologické mutageny**.","• **fyzikální**: ionizující záření (zlomy, příčné vazby), **UV** (thyminové dimery)|• **chemické**: alkylační (yperit), oxidační, deaminační (dusitany), **interkalační** (akridiny, ethidiumbromid), analoga bází|• **nepřímé (promutageny)** – mutagenní až po metabolické aktivaci: PAH, **aflatoxin B1** z plesnivých krmiv|• **biologické**: viry a transpozony (inzerce)|Většina mutagenů je **karcinogenní**; testuje se **Amesovým testem** (reverze u auxotrofních salmonel).","d"]
+]);
+vetAdd("vet-bio","bio3-",3134,"Genetika 34 – Genové mutace",
+"bodové mutace|substituce – tranzice, transverze|inzerce, delece|důsledky substitucí|posunové mutace|podmíněné mutace|reverze|příklady u zvířat",[
+["Porovnej typy **genových mutací**.","• **substituce** – záměna nukleotidu: **tranzice** (purin↔purin, pyrimidin↔pyrimidin) × **transverze** (purin↔pyrimidin)|• **inzerce** (duplikace) a **delece**|Příčiny bodových mutací: tautomerní formy bází, depurinace, deaminace, analoga bází."],
+["Jaké mohou být **důsledky substituce**?","• **tichá (synonymní)** – nový kodon kóduje stejnou AK|• **missense** – jiná AK; dopad závisí na místě (aktivní centrum × nevýznamné místo)|• **nonsense** – vznikne **stop kodon** → zkrácený, obvykle nefunkční protein","u"],
+["Co je **posunová mutace** a uveď příklady u zvířat.","Inzerce nebo delece počtu nukleotidů **nedělitelného 3** → posun čtecího rámce → změní se všechny další kodony, obvykle předčasný stop. Inzerce/delece 3 nukleotidů jen přidá/ubere jednu AK.|• **MDR1 (ABCB1) u kolií** – delece 4 bp → citlivost na **ivermektin**|• **myostatin** u belgického modrobílého skotu – delece 11 bp → **dvojité osvalení**","d"],
+["Co jsou **podmíněné mutace** a **reverze**?","• **auxotrofní** – buňka roste jen s dodaným metabolitem|• **termosenzitivní** – protein funguje jen při určité teplotě (siamská kočka)|• **reverze** – nová mutace v témže místě vrátí původní sekvenci; je vzácná, využívá se k testování mutagenů"]
+]);
+vetAdd("vet-bio","bio3-",3135,"Genetika 35 – Metody molekulární biologie: příklady, využití",
+"předmět|izolace DNA|kvantifikace|elektroforéza|hybridizace|blotting|přehled metod|veterinární využití",[
+["Popiš **izolaci DNA** a kontrolu jejího množství a čistoty.","1) **rozrušení buněk** – lysozym, celulázy, detergent (SDS)|2) **odstranění kontaminant** – proteináza, RNáza|3) **extrakce** – fenol-chloroform (DNA do vodné fáze, proteiny do organické) nebo kolonky se silikou → vysrážení **etanolem**|• množství: absorbance **260 nm**; čistota: poměr **A260/A280** (~1,8)§DNA je díky fosfátům silně nabitá a hydrofilní, proto zůstane ve vodě, zatímco denaturované proteiny přejdou do fenolu."],
+["Vysvětli princip **hybridizace** a **Southern blotu**.","• **hybridizace** – spárování komplementárních řetězců z různých molekul; **značená sonda** najde hledanou sekvenci|• **Southern blot**: restrikční štěpení → elektroforéza → denaturace a přenos na membránu → hybridizace se sondou → odmytí → detekce|¶**Northern** = RNA (exprese genů), **Western** = proteiny detekované protilátkou."],
+["Jak se metody molekulární biologie využívají ve **veterinární praxi**?","• **PCR** diagnostika infekcí (africký mor prasat, ptačí chřipka, PRRS)|• **genetické testy** dědičných chorob plemen|• **ověření původu** zvířat|• identifikace druhu v potravinách|• sledování nákaz **sekvenováním**","d"]
+]);
+vetAdd("vet-bio","bio3-",3136,"Genetika 36 – Polymerázová řetězová reakce: princip a využití v praxi",
+"princip|reakční směs|kroky cyklu|amplifikace|analýza produktu|RT-PCR, qPCR|využití",[
+["Vysvětli **princip PCR** a složení reakční směsi.","**Mnohonásobné zmnožení vybraného úseku DNA in vitro** (Mullis 1983, Nobelova cena 1993).|• **templátová DNA**|• **2 primery** – nasedají na protilehlé řetězce 3′ konci proti sobě a ohraničí úsek|• **dNTP**, pufr s Mg2+|• termostabilní **Taq polymeráza** (Thermus aquaticus z horkých pramenů – vydrží 95 °C)"],
+["Popiš **cyklus PCR** a kolik kopií vznikne.","1) **denaturace** 94–95 °C – rozdělení řetězců|2) **annealing** 55–65 °C – nasednutí primerů|3) **elongace** 72 °C – syntéza|• 25–40 cyklů v **termocykleru**|• teoreticky **2^n** kopií – po 30 cyklech přes miliardu z jedné molekuly§Každý nový řetězec slouží v dalším cyklu jako matrice – proto množství roste exponenciálně."],
+["Co je **RT-PCR** a **real-time (qPCR)** a k čemu se PCR využívá?","• **RT-PCR** – RNA se nejprve přepíše **reverzní transkriptázou** do cDNA → detekce **RNA virů**, měření exprese (skripta nepřesně „reverzní PCR“)|• **qPCR** – množství produktu se měří fluorescencí v každém cyklu → rychlá a kvantitativní diagnostika|• využití: diagnostika patogenů a dědičných chorob, **určení pohlaví ptáků**, paternita, forenzní analýza, příprava sond, klonování","u"]
+]);
+vetAdd("vet-bio","bio3-",3137,"Genetika 37 – DNA fingerprinting, restrikční analýza DNA: princip a využití v praxi",
+"fingerprinting|polymorfismy|restrikční endonukleázy|RFLP|elektroforéza|využití",[
+["Co je **DNA fingerprinting** a které polymorfismy využívá?","Určení **totožnosti jedince** podle polymorfních úseků DNA.|• **RFLP**, **VNTR** (minisatelity), **STR** (mikrosatelity) – dnes nejčastěji, dále **panely SNP**|• postup STR: izolace DNA → multiplexní **PCR** s fluorescenčními primery → **kapilární elektroforéza** → profil délek alel|• využití: forenzní případy, **paternita**, ověření původu plemenných zvířat, identifikace masa","u"],
+["Vysvětli princip **RFLP** a restrikčních endonukleáz.","• **restrikční endonukleázy** – bakteriální enzymy, které štěpí dsDNA v místě se specifickou krátkou (často palindromovou) sekvencí; bakterii chrání před fágy|• **RFLP**: mutace vytvoří nebo zruší restrikční místo → po štěpení jiný počet a délka fragmentů|• postup: DNA (nebo PCR úsek) → štěpení → elektroforéza → srovnání vzorců"],
+["Popiš **gelovou elektroforézu** DNA.","• DNA je díky fosfátům **záporná** → putuje k **anodě**|• gel (agaróza, polyakrylamid) funguje jako síto – **malé fragmenty rychleji**|• vzorek s nanášecím pufrem, vedle **velikostní standard (ladder)**|• vizualizace barvivem (ethidiumbromid, Midori Green) pod **UV**"],
+["Jak se molekulárně určuje **pohlaví ptáků**?","**PCR genů CHD** na chromozomech Z a W – samice (**ZW**) dají dva produkty, samci (**ZZ**) jeden. Důležité u druhů, kde pohlaví nejde poznat zvenku (papoušci, dravci).","u"]
+]);
+vetAdd("vet-bio","bio3-",3138,"Genetika 38 – Sekvenování DNA: princip a využití v praxi",
+"Sangerova metoda|automatické sekvenování|NGS|3. generace|využití",[
+["Vysvětli princip **Sangerova sekvenování**.","• syntéza DNA podle matrice s **jedním primerem**, dNTP v nadbytku a malým množstvím **ddNTP**|• **ddNTP** nemají 3′-OH → po zařazení **ukončí** prodlužování|• vznikne soubor fragmentů lišících se o **1 nukleotid**, každý končí známou bází|• klasicky 4 reakce a gel; **automaticky** 4 barevně značené ddNTP v jedné reakci → **kapilární elektroforéza** a laser|Sanger: Nobelova cena 1980 (podruhé)."],
+["Porovnej **Sangerovo sekvenování, NGS a 3. generaci**.","• **Sanger** – jeden úsek, velmi přesné, ověřování mutací|• **NGS** (Illumina) – **masivně paralelní** čtení milionů krátkých fragmentů → celé genomy rychle a levně|• **3. generace** (Oxford Nanopore, PacBio) – **dlouhé čtení** jednotlivých molekul, kompletní genomy, terénní diagnostika","d"],
+["K čemu se sekvenování **využívá**?","• **fylogenetika** (geny rRNA), **antropologie** (mtDNA, chromozom Y)|• diagnostika dědičných chorob a **patogenů**, sledování epidemií|• forenzní věda|• šlechtění, GMO"]
+]);
+vetAdd("vet-bio","bio3-",3139,"Genetika 39 – Klonování DNA",
+"význam|klon a typy klonování|rekombinantní DNA|vektory|kroky|hostitel",[
+["Co je **klon** a jaké typy klonování známe?","**Klon** = soubor geneticky identických buněk, organismů nebo molekul ze společného předka.|• **embryonální** – rozdělení raného embrya (jako jednovaječná dvojčata)|• **transnukleární** – přenos jádra somatické buňky do enukleovaného oocytu (**ovce Dolly**, 1996; dnes psi, koně, skot)|• **molekulární** – klonování DNA","d"],
+["Popiš **tři kroky klonování DNA** pomocí vektoru.","1) **příprava rekombinantní DNA** – zájmový úsek a vektor se rozštěpí restriktázou a spojí ligázou|2) **přenos do hostitele** (transformace E. coli, kvasinky)|3) **selekce** buněk s rekombinantní DNA (např. rezistence k antibiotiku z vektoru)|Vektor: kruhová DNA s vlastní replikací (plazmid, virus), klonovacími místy a markerem."],
+["K čemu se klonování DNA **využívá**?","• izolace a zmnožení **genů**, studium regulačních oblastí|• **heterologní exprese** – výroba proteinů v bakteriích (**rekombinantní inzulin**, vakcíny, hormony)|• **transgenní organismy**|• základ **genového inženýrství**"]
+]);
+vetAdd("vet-bio","bio3-",3140,"Genetika 40 – J. G. Mendel a jeho význam v genetice, Mendelova pravidla a podmínky jejich platnosti",
+"Mendel – život a přínos|4 pravidla|podmínky platnosti|vztahy alel",[
+["Představ **J. G. Mendela** a jeho přínos.","• augustinián a opat v **Brně** (1822–1884)|• pokusy s **hrachem** 1856–1863, přednáška 1865, publikace **1866**|• znovuobjeven **1900** (de Vries, Correns, Tschermak)|• zavedl pojmy **dominantní a recesivní**, výsledky vyhodnotil **statisticky** a odvodil, že se dědí částicové „vlohy“|Pravidla v dnešní podobě formulovali až jeho interpreti.§Úspěch mu zajistilo, že sledoval jednoduché znaky s jasnými formami, použil čisté linie a počítal velké soubory potomků.","u"],
+["Vysvětli **Mendelova pravidla**.","1) **uniformita F1** – křížením dvou různých homozygotů vzniknou jednotní heterozygoti|2) **identita reciprokých křížení** – nezáleží, který rodič nese kterou alelu|3) **segregace (čistota vloh)** – alely se do gamet rozcházejí; v F2 genotypy **1 : 2 : 1**, fenotypy **3 : 1**|4) **volná kombinovatelnost** – alely různých genů se kombinují nezávisle; dihybrid v F2 **9 : 3 : 3 : 1**|**Pozor:** skripta u 1. pravidla chybně uvádějí poměr 1 : 1 : 1 : 1.","u"],
+["Za jakých **podmínek** Mendelova pravidla platí a kdy ne?","• platí: **monogenní** znak, gen na **autozomu**, jaderný gen, sledované geny na **různých chromozomech**|• neplatí: **vazba genů**, **vazba na pohlaví**, mimojaderná dědičnost, **genové interakce**, pleiotropie, polygenní dědičnost"],
+["Porovnej **vztahy mezi alelami**.","• **úplná dominance** – heterozygot jako dominantní homozygot|• **neúplná dominance (intermediarita)** – heterozygot má mezistupeň|• **kodominance** – projeví se obě alely (krevní skupina **AB**, grošovaný skot shorthorn)|• **superdominance** – heterozygot převyšuje oba homozygoty|Při neúplné dominanci a kodominanci je v F2 fenotyp **1 : 2 : 1**. Shodu se štěpným poměrem ověří **test χ²**.","d"]
+]);
+vetAdd("vet-bio","bio3-",3141,"Genetika 41 – Variabilita v genetice a její zdroje, fenotyp, genotyp, genofond, kvalitativní a kvantitativní znaky",
+"variabilita a zdroje|pojmy|fenotyp a znaky|kvalitativní × kvantitativní|genotyp a prostředí|penetrance, expresivita|populace, genofond",[
+["Co je **variabilita** a jaké má zdroje?","Proměnlivost jedinců – **genetická** (vnitřní) i **prostředím** (vnější) podmíněná.|• zdroje genetické variability: **mutace** a **rekombinace** (crossing-over, segregace chromozomů, náhodné splynutí gamet); u bakterií horizontální přenos|• v medicíně: nemoc je výsledkem interakce variability **patogenu a hostitele**"],
+["Porovnej **kvalitativní a kvantitativní** znaky.","• **kvalitativní** – neměřitelné, ve zřetelných formách (barva srsti, **rohatost × bezrohost**, krevní skupiny); jeden gen velkého účinku (**monogenní**); prostředí je ovlivní málo|• **kvantitativní** – **měřitelné**, plynulá proměnlivost, Gaussovo rozdělení (hmotnost, **užitkovost mléka**); mnoho genů malého účinku (**polygenní**) + prostředí"],
+["Vysvětli vztah **genotypu, prostředí a fenotypu**; co je penetrance a expresivita?","• **fenotyp = genotyp + prostředí**; dědí se vlohy, ne hotové znaky|• **penetrance** – podíl nositelů genotypu, u kterých se znak vůbec projeví|• **expresivita** – míra projevu u nositelů; příklad **siamská kočka** – tmavé zbarvení jen na chladnějších částech těla (teplotně citlivá tyrozináza)","d"],
+["Vysvětli pojmy **gen, alela, lokus, genotyp, populace, genofond**.","• **gen** – úsek DNA s informací pro protein nebo RNA; **alela** – jeho konkrétní forma; **lokus** – jeho místo na chromozomu|• **genotyp** – soubor alel jedince|• **populace** – jedinci téhož druhu, kteří spolu žijí a volně se kříží|• **genofond** – zásoba všech alel populace; není součtem genotypů – populace přežívá, jedinci hynou"]
+]);
+vetAdd("vet-bio","bio3-",3142,"Genetika 42 – Mendelismus, dědičnost kvalitativního znaku, schéma generací křížení (P, F1, F2, B1)",
+"kvalitativní znak|segregace do gamet|generace P, F1, F2, B1|testovací křížení|letální alely",[
+["Popiš **schéma generací** P, F1, F2 a B1.","• **P** – rodiče, dva odlišní homozygoti (AA × aa)|• **F1** – jejich potomci, uniformní heterozygoti (Aa)|• **F2** – F1 × F1: genotypy **1 AA : 2 Aa : 1 aa**, fenotypy **3 : 1**|• **B1** – zpětné křížení F1 s jedním z rodičů|Homozygot tvoří jeden typ gamet, heterozygot dva v poměru 1 : 1."],
+["Co je **testovací křížení** a jak se dnes ověří přenašeč vady?","Jedinec s dominantním fenotypem se kříží s **recesivním homozygotem (aa)**:|• všichni potomci dominantní → testovaný je **AA**|• potomci 1 : 1 → testovaný je **Aa**|Dnes se přenašeči recesivních vad (např. u plemenných býků) zjišťují **genetickým testem DNA** přímo na mutaci.","d"],
+["Co jsou **letální alely** a jak mění štěpné poměry?","• alely, které nositele zabijí; **recesivní letální** se udrží v heterozygotech|• dominantní alela letální v homozygotní sestavě dá místo 3 : 1 poměr **2 : 1** (žlutá myš, **kočka manská** – bezocasost, **merle** u psů v homozygotní sestavě s vadami)","d"]
+]);
+vetAdd("vet-bio","bio3-",3143,"Genetika 43 – Genové interakce: příklady",
+"definice|reciproká interakce|epistáze|inhibice|komplementarita|kompenzace|duplicita",[
+["Co jsou **genové interakce** a co je **reciproká interakce**?","Spolupůsobení dvou či více genů (různých lokusů) na jednom znaku – štěpné poměry se odchylují od 9 : 3 : 3 : 1.|• **reciproká interakce** – geny se navzájem ovlivňují a vznikají nové fenotypy, poměr 9 : 3 : 3 : 1; **tvar hřebínku kura** (ořechový, růžicový, hráškový, jednoduchý)","d"],
+["Vysvětli **epistázi** na příkladu labradora.","Gen **epistatický** překryje projev genu **hypostatického**.|• **recesivní epistáze (9 : 3 : 4)**: u **labradora** gen B určuje černou (B) nebo čokoládovou (bb), ale homozygot **ee** je **žlutý** bez ohledu na B|• **dominantní epistáze (12 : 3 : 1)**: dominantní alela epistatického genu potlačí druhý gen§Gen E rozhoduje, zda se do srsti vůbec ukládá tmavý pigment; teprve když ano, gen B určí, jaký.","d"],
+["Porovnej **inhibici, komplementaritu a kompenzaci**.","• **inhibice (13 : 3)** – dominantní alela inhibitoru potlačí jiný gen, sama nemá vlastní projev (bílé peří leghornek)|• **komplementarita (9 : 7)** – znak vznikne jen při dominantních alelách **obou** genů|• **kompenzace** – dominantní alely dvou genů mají **protichůdný** účinek a ruší se"],
+["Porovnej **nekumulativní a kumulativní duplicitu**.","Geny se **stejným** účinkem (přechod k polygenní dědičnosti):|• **nekumulativní (15 : 1)** – stačí jedna dominantní alela, další nic nepřidá|• **kumulativní s dominancí (9 : 6 : 1)**|• **kumulativní bez dominance (1 : 4 : 6 : 4 : 1)** – intenzita roste s počtem aktivních alel|**Pozor:** skripta definice nekumulativní a kumulativní duplicity částečně zaměňují.","u"]
+]);
+vetAdd("vet-bio","bio3-",3144,"Genetika 44 – Vazba vloh, Morganovy zákony, vazebné fáze cis a trans, síla vazby, chromozomové mapy",
+"vazba vloh|Morganovy zákony|gamety při vazbě|cis a trans|crossing-over|síla vazby|mapy",[
+["Co je **vazba vloh** a jak zní **Morganovy zákony**?","Geny na **témž chromozomu** se dědí společně – tvoří **vazbovou skupinu** a nekombinují se volně.|1) geny jsou na chromozomech uspořádány **lineárně**|2) počet vazbových skupin = **počet párů homologních chromozomů** (skot 30, pes 39)|3) mezi homology probíhá výměna (**crossing-over**), jejíž frekvence roste se **vzdáleností** genů"],
+["Jaké gamety tvoří **dihybrid AaBb** při volné kombinovatelnosti a při vazbě; co je cis a trans?","• **volná kombinovatelnost**: AB, Ab, aB, ab v poměru **1 : 1 : 1 : 1**|• **úplná vazba**: jen **2 typy** gamet|• **neúplná vazba**: převaha rodičovských + méně **rekombinovaných** gamet (crossing-over)|• fáze **cis**: AB/ab (dominantní alely spolu); **trans**: Ab/aB§Čím jsou geny blíž, tím menší je šance, že mezi nimi proběhne crossing-over – a tím silnější vazba."],
+["Jak se vyjadřuje **síla vazby** a jak vzniká **chromozomová mapa**?","• **Morganovo číslo**: p = 100 × rekombinované gamety / všechny gamety; **1 cM = 1 % rekombinací**|• **Batesonovo číslo**: c = nerekombinované / rekombinované|• maximum **50 %** – pak se geny chovají jako volně kombinovatelné|• zjištění: segregace v F2 nebo **testovací křížení**|• mapa: tradičně **tříbodový test**, dnes sekvenování"]
+]);
+vetAdd("vet-bio","bio3-",3145,"Genetika 45 – Dědičnost vázaná na pohlaví, pohlavím podmíněná, ovládaná a ovlivněná",
+"sex-linked|hemizygot|dědičnost křížem, holandrická|příklady u zvířat|sex-limited|sex-controlled|sex-influenced",[
+["Vysvětli dědičnost **vázanou na pohlaví** a proč neplatí Mendelova pravidla.","Geny leží na **gonozomech** (X, Y, Z, W).|• samec XY je pro geny na X **hemizygot** – projeví se i recesivní alela|• neplatí **uniformita F1** ani identita **reciprokých křížení**|• **dědičnost křížem**: recesivní znak z otce přes dceru (přenašečku) na vnuka – **hemofilie**, bílé oči octomilky|• **holandrická**: geny na nehomologní části Y – jen z otce na syny|• **úplná** vazba (nehomologní úseky) × **neúplná** (pseudoautozomální úseky – crossing-over možný)"],
+["Uveď příklady vazby na pohlaví **u zvířat**.","• **kočky**: gen pro rezavou barvu (O) je na X → **želvovinová** je téměř vždy kočka (mozaika z inaktivace X)|• **psi**: hemofilie A a B, X-vázaná svalová dystrofie – postiženi psi, feny přenašečky|• **drůbež**: samice **ZW** jsou hemizygotní; geny na Z (pruhování, stříbřitá × zlatá, rychlost opeření) umožní určit pohlaví kuřat hned po vylíhnutí (**autosexing**)","d"],
+["Porovnej dědičnost **pohlavím podmíněnou, ovládanou a ovlivněnou**.","Ve všech třech jsou geny na **autozomech**:|• **podmíněná (sex-limited)** – znak se projeví jen u jednoho pohlaví (kryptorchismus, **dojivost**, snůška)|• **ovládaná (sex-controlled)** – projev řídí pohlavní hormony – sekundární pohlavní znaky (hříva lva, peří kohouta)|• **ovlivněná (sex-influenced)** – v **heterozygotní** sestavě se projev liší podle pohlaví (plešatost, **rohatost u některých plemen ovcí**)"]
+]);
+vetAdd("vet-bio","bio3-",3146,"Genetika 46 – Nemendelistická dědičnost (příčiny, typy, podstata maternální dědičnosti)",
+"příčiny|maternální dědičnost|mitochondriální choroby|maternální efekt|infekční agens|imprinting",[
+["Vysvětli podstatu **maternální (cytoplazmatické) dědičnosti**.","Dědičnost genů **mitochondrií a chloroplastů** – vajíčko nese prakticky všechnu cytoplazmu a organely, spermie ne.|• žádné mendelovské štěpné poměry (meióza ji neovlivní)|• **uniparentální** – po matce|• neplatí **identita reciprokých křížení**|• geny nelze mapovat na jaderné chromozomy|• náhrada jádra fenotyp nezmění|Příklady: Leberova optická neuropatie, MELAS; **panašovanost** listů nocenky."],
+["Porovnej **maternální dědičnost a maternální efekt**.","• **maternální dědičnost** – geny **mimojaderné** (mtDNA)|• **maternální efekt** – **jaderné geny matky**; jejich mRNA a proteiny uložené ve vajíčku určí fenotyp potomka bez ohledu na jeho genotyp|• příklad: směr vinutí ulity **plovatky** (orientace vřeténka v prvních děleních)"],
+["Jaké další příčiny **nemendelistické** dědičnosti známe?","• **infekční agens** v cytoplazmě – „zabijácký“ toxin kvasinek podmíněný RNA viry|• **genomový imprinting** – projev alely závisí na rodiči: **mula** (osel × klisna) a **mezek** (hřebec × oslice) se liší, ač mají stejné geny; IGF2 u prasat|• **komplexní (kvantitativní)** znaky","u"]
+]);
+vetAdd("vet-bio","bio3-",3147,"Genetika 47 – Populační genetika, charakteristika populací, měření genetické variability",
+"cíle|typy variability|HbS a malárie|populace, genofond|charakteristiky populace|frekvence alel a genotypů",[
+["Co studuje **populační genetika** a k čemu je?","Genetickou strukturu populace (**frekvence alel a genotypů**) a její změny v generacích.|• výskyt **dědičných chorob**|• **šlechtění** zvířat a rostlin|• **rezistence** k pesticidům, antibiotikům, anthelmintikům|• **ochranářská genetika** ohrožených druhů"],
+["Popiš **charakteristiky populace** a jak spočítat frekvenci alely.","• **velikost** a **efektivní velikost (Ne)** – počet skutečně se rozmnožujících jedinců; v chovu s malým počtem plemeníků je Ne mnohem menší než počet zvířat|• **generační interval**|• **frekvence genotypu** a **frekvence alely** (0–1)|• **heterozygotnost** – podíl heterozygotů|• p(A) = (2 × počet AA + počet Aa) / (2 × počet jedinců)","d"],
+["Proč se v Africe udržuje alela **srpkovité anémie (HbS)**?","**Heterozygoti** HbA/HbS jsou odolnější vůči **malárii**, homozygoti HbS/HbS trpí anémií. Výhoda heterozygotů drží alelu v populaci (balancovaný polymorfismus).|Další typy variability: tvar a barva (páskovka), chromozomové inverze (Drosophila), proteiny (krevní skupiny, kaseiny)."]
+]);
+vetAdd("vet-bio","bio3-",3148,"Genetika 48 – Hardy-Weinbergův zákon, podmínky platnosti",
+"znění|rovnice|podmínky|výpočty|maximální heterozygotnost|test χ²",[
+["Co říká **Hardy-Weinbergův zákon** a za jakých podmínek platí?","Ve velké panmiktické populaci se frekvence alel a genotypů **z generace na generaci nemění** (Hardy a Weinberg, 1908).|• **(p + q)² = p² + 2pq + q² = 1** (p² = AA, 2pq = Aa, q² = aa)|• podmínky: **velká** populace, **náhodné páření**, nepřekrývající se generace, žádná **selekce, mutace, drift ani migrace**|Ověření: srovnání pozorovaných a očekávaných genotypů **testem χ²**.§Ideální populace v přírodě neexistuje – odchylky od HW právě ukazují, který evoluční faktor působí."],
+["Spočítej: 1 zvíře z 10 000 má recesivní chorobu. Kolik je **přenašečů**?","• q² = 0,0001 → **q = 0,01**|• p = 1 − q = 0,99|• přenašeči 2pq = 2 × 0,99 × 0,01 ≈ **0,02 = 2 % (asi 1 z 50)**§Na jednoho nemocného připadá asi 200 přenašečů – vyřazovat jen nemocná zvířata proto frekvenci alely téměř nesníží.","d"],
+["Kdy je heterozygotnost **maximální** a proč se vzácné alely skrývají v heterozygotech?","• maximum při **p = q = 0,5** (polovina heterozygotů)|• čím vzácnější alela, tím větší podíl jejích kopií je v **heterozygotech** (2pq ≫ q²) – selekce proti postiženým je neúčinná"]
+]);
+vetAdd("vet-bio","bio3-",3149,"Genetika 49 – Vliv typu rozmnožování a mutace na genetickou strukturu populace",
+"autogamie|inbreeding, koeficient F|inbrední deprese|outbreeding, asortativní páření|panmixie|mutace",[
+["Jak působí **inbreeding** na populaci a proč je nebezpečný?","Křížení **příbuzných** jedinců (extrémně **autogamie** – samooplození).|• zvyšuje podíl **homozygotů**, snižuje heterozygotnost; **frekvence alel se nemění**; HW neplatí|• roste výskyt **recesivních chorob** a vzniká **inbrední deprese** (plodnost, životaschopnost, užitkovost)|• **koeficient inbreedingu F** = pravděpodobnost, že dvě alely v lokusu jsou původem shodné; z rodokmene nebo genomických dat|• příklady: plemena psů s malým genofondem, holštýnský skot s nadměrným využitím několika býků (vady BLAD, CVM)","d"],
+["Porovnej **outbreeding, asortativní páření a panmixii**; jak se inbreeding využívá ve šlechtění?","• **outbreeding** – křížení nepříbuzných, i z jiných populací (nové alely)|• **asortativní páření** – výběr partnera podle znaků: pozitivní (podobný s podobným) × negativní|• **panmixie** – náhodné páření, předpoklad HW|• šlechtění: inbreedingem vzniknou **linie**, jejich křížením se využije **heteróza**"],
+["Jak ovlivňují strukturu populace **mutace**?","Jsou **hlavním zdrojem nových alel**, ale frekvence mění **velmi pomalu** (asi 10^-5–10^-6 na gen a generaci).|• spontánní × indukované|• neopakované × opakované (s určitou rychlostí)|• efekt závisí na výchozích frekvencích a rychlosti mutací v obou směrech","u"]
+]);
+vetAdd("vet-bio","bio3-",3150,"Genetika 50 – Genový posun (drift), tok (migrace) genů",
+"drift|trvalý a dočasný|efekt zakladatele a hrdla láhve|izoláty|migrace",[
+["Co je **genetický drift** a kde se uplatňuje?","**Náhodná** změna frekvencí alel – do další generace se nepředá celý genofond, protože potomků je málo.|• nejvýrazněji v **malých populacích** a u **vzácných alel**|• důsledky: kolísání frekvencí, **fixace nebo ztráta** alel, homozygotizace, rozrůznění populací|• **trvalý** (stále malé populace na ostrovech) × **dočasný** (populace se periodicky zmenšuje)"],
+["Vysvětli **efekt zakladatele** a **efekt hrdla láhve** s příklady.","• **efekt zakladatele** – novou populaci založí pár jedinců s jen částí genofondu → některé alely (i vady) jsou nápadně časté (plemena z malého počtu zvířat)|• **hrdlo láhve** – prudké zmenšení populace → ztráta variability přetrvá i po obnově (**gepard**, **kůň Převalského** – ~12 zakladatelů)","d"],
+["Co je **migrace (tok genů)** a jaké má důsledky?","Vnášení alel z jiné populace migrací jedinců.|• typy: jednosměrná, vzájemná, jednorázová, periodická, trvalá|• důsledky: **vyrovnání** frekvencí mezi populacemi; jiná selekce na imigrantské alely; s driftem a selekcí rovnováha mimo HW|• v ochraně druhů a chovech **výměna zvířat** brání inbreedingu§Drift populace od sebe vzdaluje, migrace je naopak sbližuje."]
+]);
+vetAdd("vet-bio","bio3-",3151,"Genetika 51 – Vliv selekce na genetickou strukturu populace, fitness, výhoda heterozygotnosti",
+"přírodní selekce|haploidi – rezistence|diploidi – fitness|koeficient selekce|výhoda heterozygotů|medicína|umělý výběr",[
+["Vysvětli, jak **selekce** mění genetickou strukturu – příklad bakterií a streptomycinu.","Selekce zvýhodňuje genotypy s větší reprodukční úspěšností → jejich alely přibývají.|• **bez antibiotika** je mutace strS → strR **neutrální**|• **se streptomycinem** citlivé buňky hynou, rezistentní se množí → alela strR se stane výhodnou|• selekční faktor působí na **fenotyp** (ribozom), ne přímo na gen|• úrovně: gamety, zygoty až předreprodukční jedinci, dospělí"],
+["Co je **fitness** a **koeficient selekce**?","• **fitness (w)** – relativní reprodukční zdatnost genotypu (plodnost, přežití, odolnost) ve srovnání s nejlepším (0–1)|• **koeficient selekce s = 1 − w**; s = 0,3 = genotyp přispěje do další generace o 30 % méně|• **pozitivní** selekce zvýhodňuje, **negativní** omezuje rozmnožování genotypu"],
+["Co je **výhoda heterozygotů** a jak selekci ovlivňuje člověk?","• heterozygoti mají vyšší fitness než oba homozygoti → obě alely se udrží (**balancovaný polymorfismus**, HbS a malárie)|• selekce **proti heterozygotům** vede k fixaci jedné alely|• **medicína** umožní přežít a rozmnožit se nositelům vad – dobré pro jedince, ne pro genofond|• **umělý výběr** – šlechtění podle vlastností výhodných pro člověka"]
+]);
+vetAdd("vet-bio","bio3-",3152,"Genetika 52 – Genetika kvantitativního znaku, kontinuální variabilita, polygenní dědičnost",
+"kontinuální variabilita|polygeny|multifaktoriální znaky|F1 a F2|norma reakce|QTL, genomická selekce",[
+["Proč mají kvantitativní znaky **plynulou proměnlivost**?","Podílí se na nich **mnoho genů malého účinku (polygenů)** a prostředí.|• účinky polygenů se většinou **sčítají** (aditivně), některé násobí|• každý lokus se dědí **mendelovsky**, ale kombinací je tolik, že nevzniknou oddělené třídy → **Gaussova křivka**|• **multifaktoriální** znaky = polygenní + silný vliv prostředí (hmotnost, užitkovost, dispozice k chorobám)|• hodnotí se statisticky – průměr, rozptyl, směrodatná odchylka"],
+["Jak vypadají **F1 a F2** u kvantitativního znaku?","• průměr F1 i F2 = **aritmetický průměr** rodičovských linií (při aditivním účinku)|• **F1** je genotypově jednotná – rozptyl jen z **prostředí**|• **F2** se štěpí – **větší rozptyl**|**Pozor:** skripta na jednom místě mluví o geometrickém průměru – ten platí jen pro multiplikativní účinek.|• **norma reakce** – rozsah fenotypů jednoho genotypu v různých prostředích","u"],
+["Co jsou **QTL** a **genomická selekce**?","• **QTL** – úsek genomu ovlivňující kvantitativní znak (gen **DGAT1** a obsah tuku v mléce skotu)|• **genomická selekce** – plemenná hodnota se odhadne z tisíců **SNP** v genomu už u mláděte; dnes standard ve šlechtění skotu§Býka není nutné testovat roky podle užitkovosti dcer – odhad z DNA je k dispozici hned po narození.","d"]
+]);
+vetAdd("vet-bio","bio3-",3153,"Genetika 53 – Fenotypová variabilita a její složky, heritabilita, heteróza",
+"P = G + E|rozptyl a složky|heritabilita|příklady|heteróza|balancovaný polymorfismus",[
+["Jak se rozkládá **fenotypová variabilita**?","• **P = G + E** (genotyp + prostředí)|• variabilita se měří **rozptylem** = součet čtverců odchylek od průměru / (n − 1)|• **VP = VA + VD + VI + VE** – aditivní, dominanční, interakční genetická složka a prostředí (případně interakce genotyp × prostředí)|**Pozor:** skripta uvádějí jen součet odchylek – ten je vždy nulový.","u"],
+["Co je **heritabilita** a jaké má hodnoty u skotu?","**Koeficient dědivosti h²** = podíl genetické variability na fenotypové (0–1).|• nízká < 0,2; střední 0,2–0,5; vysoká > 0,5|• **v širším smyslu** VG/VP; **v užším** VA/VP – rozhoduje o úspěchu selekce|• skot: **plodnost a zdraví ~0,05–0,1**, mléčná užitkovost ~0,3, obsah tuku a bílkovin ~0,5|• platí jen pro danou populaci a prostředí|**Pozor:** skripta uvádějí vysokou dědivost znaků pohlavních orgánů – reprodukční znaky mají dědivost nízkou.§Při nízké heritabilitě rozhoduje hlavně prostředí – plodnost krav zlepší spíš výživa a management než výběr.","u"],
+["Co je **heteróza** a jak se využívá?","**Hybridní vzdutí** – kříženci F1 převyšují rodiče ve vitalitě, plodnosti a užitkovosti.|• v heterozygotech se neprojeví škodlivé recesivní alely a uplatní se výhodné interakce|• opakem je **inbrední deprese**|• využití: **užitkové křížení** – hybridní prasata a drůbež, kříženci masného skotu, mula|• **balancovaný polymorfismus** – rovnováha alel díky výhodě heterozygotů"]
+]);
+vetAdd("vet-bio","bio3-",3154,"Genetika 54 – Pohlavní rozmnožování: determinace pohlaví u živočichů",
+"gonochoristé × hermafrodité|chromozomové určení – XY, ZW, X0, haplodiploidie|SRY, DMRT1|teplota|freemartinismus|gametogeneze|estrální cyklus|utajená březost, indukovaná ovulace",[
+["Porovnej typy **chromozomového určení pohlaví**.","• **XY (savčí, Drosophila)** – samice **XX** homogametická, samec **XY**; o pohlaví rozhoduje **spermie**; gen **SRY** na Y spustí vývoj varlat|• **ZW (ptačí, motýli)** – samice **ZW**, samec **ZZ**; rozhoduje **vajíčko**; dávka genu **DMRT1** na Z|• **X0** – samec má jen jeden X (rovnokřídlí)|• **haplodiploidie** – samice diploidní z oplozených vajíček, samci haploidní (včely)|• **teplota** inkubace – želvy, krokodýli","u"],
+["Co je **freemartinismus**?","U **různopohlavních dvojčat skotu** se propojí placentární cévy → výměna buněk a hormonů → jalovička je chiméra **XX/XY** a asi v **90 %** je **neplodná** (freemartin).","d"],
+["Popiš **gametogenezi** samce a samice.","• gametogonie se množí **mitózou** → gametocyty I. řádu → **meióza**|• samec: z jednoho spermatocytu **4 spermie**|• samice: **1 vajíčko** + 3 pólová tělíska, která zaniknou|• **gonochoristé** tvoří jen jeden typ gamet, **hermafrodité** oba (žížala, plži)"],
+["Popiš **estrální cyklus** a typy zvířat podle počtu říjí.","• **proestrus** – zrání folikulu, estrogen|• **estrus (říje)** – ovulace|• **metestrus** – vzniká žluté tělísko, progesteron|• **diestrus** – převaha progesteronu; bez oplození regrese|• **monoestrická** (vlk, liška), **diestrická** (fena), **polyestrická** (skot, prase), **sezonně polyestrická** (kůň, ovce, kočka)|• **indukovaná ovulace** – až po páření (kočka, králík, fretka)|• **utajená březost** – odložená nidace blastocysty (srnec, jezevec, medvěd)","u"]
+]);
+vetAdd("vet-bio","bio3-",3155,"Genetika 55 – Pohlavní rozmnožování, rekombinace genetické informace při rozmnožování",
+"oplození – kapacitace, zona pellucida, akrozomální reakce|blok polyspermie|zygota|crossing-over|význam",[
+["Popiš **oplození** krok po kroku.","1) **kapacitace** – spermie dozraje v pohlavních cestách samice (změna membrány, vyšší pohyblivost)|2) projde folikulárními buňkami a naváže se na **ZP3** zony pellucidy|3) **akrozomální reakce** – uvolní enzymy, naruší zonu|4) **fúze** membrán spermie a vajíčka|5) **blok polyspermie**: rychlý (depolarizace) a pomalý (**kortikální reakce** – Ca2+ → exocytóza kortikálních granul → změna ZP3 a ZP2)|6) samčí a samičí prvojádro, genomy se spojí až při **první mitóze**|Spermie vnáší i **centriolu** (skripta překlep „ventrikl“).","u"],
+["Vysvětli **crossing-over** a jeho význam.","• probíhá v **pachytenu profáze I meiózy** mezi **nesesterskými** chromatidami homologů|• zlom DNA → **výměna úseků** → **chiazma**|• chromatida je pak zčásti otcovská a zčásti mateřská|• význam: **nové kombinace alel** → variabilita, na kterou působí selekce§Pohlavní rozmnožování díky tomu rychle spojuje výhodné alely a pomáhá držet krok s parazity (hypotéza Červené královny)."]
+]);
+vetAdd("vet-bio","bio3-",3156,"Genetika 56 – Pohlavní chromozomy X a Y",
+"gonozomy, PAR|chromozom Y|chromozom X|inaktivace X|sexování spermatu a embryí",[
+["Porovnej **chromozomy X a Y**.","• **X** – velký, přes 800 genů pro proteiny, mnoho nesouvisí s pohlavím|• **Y** – malý, chudý na geny, mnoho repetic; nese **SRY** a geny pro spermatogenezi|• sdílejí jen malé **pseudoautozomální oblasti (PAR)**, kde se párují a rekombinují|• Y mimo PAR **nerekombinuje** → hromadí mutace a degeneruje (částečně chrání palindromy)","d"],
+["Co je **inaktivace X** a **Barrovo tělísko**?","• u samic savců se v raném embryu v každé buňce **náhodně** umlčí jeden X (**lyonizace**, RNA Xist) → vyrovnání **dávky genů** se samcem|• samice je **mozaika** (želvovinová kočka)|• inaktivní X = **Barrovo tělísko** u jaderné membrány; počet = počet X − 1","d"],
+["Jak lze ovlivnit **pohlaví potomků** hospodářských zvířat?","• **sexované sperma** – spermie s X mají o několik procent víc DNA (u skotu ~3,8 %) → po obarvení se roztřídí **průtokovou cytometrií**|• **sexování embryí** – PCR na sekvence Y z biopsie preimplantačního embrya před přenosem do příjemkyně"]
+]);
+vetAdd("vet-bio","bio3-",3157,"Genetika 57 – Meióza a rekombinace genetické informace při gametogenezi",
+"význam|meióza I a II|stadia profáze I|rozchod homologů|zdroje rekombinace|nondisjunkce|spermatogeneze × oogeneze",[
+["Co je **meióza** a jak se liší meióza I a II?","Redukční dělení: po **jedné replikaci** dvě dělení → **4 haploidní**, geneticky odlišné buňky.|• **meióza I (redukční)** – rozcházejí se **homologní chromozomy** → počet chromozomů klesne na polovinu|• **interkineze** bez replikace|• **meióza II (ekvační)** – rozcházejí se **sesterské chromatidy** jako v mitóze"],
+["Popiš **stadia profáze I**.","• **leptoten** – začátek kondenzace, konce u jaderného obalu|• **zygoten** – párování homologů **synaptonemálním komplexem** → **bivalenty** (člověk 23, skot 30)|• **pachyten** – tetrády, **crossing-over**|• **diploten** – homology se oddalují, drží v **chiazmatech**; oocyty se zde dlouhodobě zastaví (diktyoten)|• **diakineze** – maximální kondenzace, rozpad jaderného obalu"],
+["Jaké jsou **zdroje rekombinace** v meióze a co je nondisjunkce?","• **crossing-over** (profáze I)|• **nezávislá segregace** homologů (anafáze I) – u člověka 2^23 kombinací|• **nondisjunkce** – chybný rozchod homologů nebo chromatid → gamety s chybějícím či nadbytečným chromozomem → **aneuploidie**","d"],
+["Porovnej **spermatogenezi a oogenezi**.","• **spermatogeneze** – nepřetržitě od puberty; ze spermatocytu **4 spermie**|• **oogeneze** – začíná **prenatálně**, oocyty stojí v profázi I do puberty, sekundární oocyt v **metafázi II** až do oplození; vzniká **1 vajíčko** a pólová tělíska","d"]
+]);
+vetAdd("vet-bio","bio3-",3158,"Genetika 58 – Horizontální přenos (rekombinace) genetické informace u bakterií",
+"rekombinace × reprodukce|konjugace|transformace|transdukce|homologní × nehomologní rekombinace|transpozony|genová konverze|význam",[
+["Porovnej **konjugaci, transformaci a transdukci**.","Horizontální přenos genů – jednosměrně dárce → příjemce, bez rozmnožování.|• **konjugace** – přímý kontakt přes **sex pilus**; dárce má **F plazmid**; přenášejí se hlavně plazmidy|• **transformace** – příjem **volné DNA** z prostředí kompetentní buňkou (Streptococcus pneumoniae, Neisseria, Haemophilus, Bacillus); objev Griffith 1928, Avery 1944|• **transdukce** – přenos **bakteriofágem**: generalizovaná (libovolný úsek), specializovaná (geny u místa integrace fága), abortivní (DNA se nereplikuje)","u"],
+["Porovnej **homologní a nehomologní** rekombinaci u bakterií.","• **homologní** – výměna mezi podobnými sekvencemi (protein **RecA**) – začlenění DNA po transformaci a konjugaci|• **nehomologní** (místně specifická, transpozice) – vložení nových genů bez rozsáhlé podobnosti (**transpozony**)|• **genová konverze** u gonokoků – přeskupení tichých kopií genu do aktivního místa → změna povrchových antigenů (únik imunitě)|**Pozor:** skripta pojmy homologní a heterologní zaměňují.","u"],
+["Proč je horizontální přenos klíčový pro **veterinární medicínu**?","Rychle šíří geny **rezistence** (např. ESBL, **mcr-1** – rezistence ke kolistinu) a **virulence** mezi bakteriemi zvířat a lidí – proto je antibiotická rezistence téma **One Health**.§Bakterie nemusí rezistenci „vymyslet“ mutací – stačí ji převzít od jiné bakterie, třeba i jiného druhu.","d"]
 ]);

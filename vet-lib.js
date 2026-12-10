@@ -5,7 +5,7 @@ window.vetAdd=function(subj,pref,oid,src,outline,list){
   if(outline){window.VET.push({id:id(),o:oid,t:"B",q:"<b>Osnova ústní odpovědi:</b> "+f(src.replace(/^.*? \d+ – /,"")),a:outline.split("|").map(function(x){return "• "+f(x);}).join("<br>"),src:src,subj:subj,vet:true,upd:false,add:false});}
   list.forEach(function(c){
     if(c[0]==="C")window.VET.push({id:id(),o:oid,t:"C",q:f(c[1]),a:f(c[2]||""),src:src,subj:subj,vet:true,upd:false,add:false});
-    else window.VET.push({id:id(),o:oid,t:"B",q:f(c[0]),a:f(c[1]),src:src,subj:subj,vet:true,upd:false,add:false});
+    else window.VET.push({id:id(),o:oid,t:"B",q:f(c[0]),a:f(c[1]),src:src,subj:subj,vet:true,upd:c[2]==="u",add:c[2]==="d"});
   });
 };
 window.internaAdd=function(oid,src,list){
