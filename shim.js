@@ -24,29 +24,39 @@
   sample.json=async(input,opts)=>{const r=await sample(input,opts);const t=r.text.trim().replace(/^```(?:json)?\s*|\s*```$/g,"");try{return JSON.parse(t);}catch(e){const m=t.match(/[\[{][\s\S]*[\]}]/);if(m)return JSON.parse(m[0]);throw err("error","Neplatná odpověď");}};
   sample.limits=async()=>({images:false});
 
-  /* --- Hlas: syntéza řeči v telefonu --- */
+  /* --- Hlas: syntéza řeči v telefonu (v27: nejlepší české hlasy, dva různé hlasy pro rozhovor, krátké věty, Chrome keepalive) --- */
   const SS=window.speechSynthesis;
-  function csVoices(){return (SS?SS.getVoices():[]).filter(v=>/^cs/i.test(v.lang));}
-  const VOICE_PITCH={buttery:1,airy:1.18,glassy:1.08,rounded:.86};
+  const FEM=/zuzana|iveta|vlasta|eli|katka|female|žena/i,MAL=/jakub|antonín|antonin|ond|male|muž/i;
+  function vScore(v){let s=0;const n=v.name||"";if(/premium|enhanced|natural|neural|online|wavenet/i.test(n))s+=10;if(/google/i.test(n))s+=5;if(/siri/i.test(n))s+=6;if(v.localService===false)s+=2;if(/compact/i.test(n))s-=4;return s;}
+  function csVoices(){return (SS?SS.getVoices():[]).filter(v=>/^cs/i.test(v.lang)).sort((a,b)=>vScore(b)-vScore(a));}
+  function pickVoices(){const vs=csVoices(),pref=localStorage.getItem("ms_tts_v1"),pref2=localStorage.getItem("ms_tts_v2");
+    let a=vs.find(v=>v.name===pref)||vs[0]||null;
+    let b=vs.find(v=>v.name===pref2&&v!==a)||vs.find(v=>v!==a&&a&&((FEM.test(a.name)&&MAL.test(v.name))||(MAL.test(a.name)&&FEM.test(v.name))))||vs.find(v=>v!==a)||a;
+    return {a,b,same:a===b};}
+  const VOICE_PITCH={buttery:1,airy:1.12,glassy:1.06,rounded:.9};
+  function sentences(t){const out=[];for(const p of String(t).split(/(?<=[.!?…])\s+/)){let s=p.trim();while(s.length>220){let k=s.lastIndexOf(", ",220);if(k<80)k=s.lastIndexOf(" ",220);if(k<40)k=220;out.push(s.slice(0,k+1));s=s.slice(k+1).trim();}if(s)out.push(s);}return out;}
   const tts=SS?(()=>{
-    let stateCbs=[],lineCbs=[],rate=1,queue=null,paused=false;
+    let stateCbs=[],lineCbs=[],rate=1,queue=null,paused=false,ka=null;
     const emit=(st,reason)=>stateCbs.forEach(f=>{try{f({state:st,reason});}catch(e){}});
+    const keep=on=>{clearInterval(ka);ka=null;if(on&&/chrome/i.test(navigator.userAgent)&&!/android/i.test(navigator.userAgent))ka=setInterval(()=>{if(SS.speaking&&!paused){SS.pause();SS.resume();}},10000);};
     function speakLines(lines,opts){
       opts=opts||{};if(typeof lines==="string")lines=[{text:lines}];
+      const flat=[];lines.forEach((L,li)=>sentences(L.text||"").forEach(t=>flat.push({...L,text:t,li})));
       return new Promise((res,rej)=>{
-        SS.cancel();const my={cancelled:false,rej};queue=my;let i=0;const vs=csVoices();
-        const next=()=>{if(my.cancelled)return;if(i>=lines.length){if(queue===my){queue=null;emit("idle","completed");}res();return;}
-          const L=lines[i],u=new SpeechSynthesisUtterance(String(L.text||""));u.lang="cs-CZ";
-          const vname=L.voice||opts.voice||"buttery";if(vs.length){u.voice=vs.length>1&&(vname==="airy"||vname==="rounded")?vs[1]:vs[0];}
-          u.pitch=VOICE_PITCH[vname]||1;u.rate=Math.max(.5,Math.min(2,(L.rate||opts.rate||rate)));
-          u.onstart=()=>{lineCbs.forEach(f=>{try{f({line:i,id:L.id});}catch(e){}});};
-          u.onend=()=>{i++;next();};u.onerror=e=>{if(e.error==="interrupted"||e.error==="canceled")return;i++;next();};
+        SS.cancel();const my={cancelled:false,rej};queue=my;let i=0,lastLi=-1;const V=pickVoices();keep(true);
+        const next=()=>{if(my.cancelled)return;if(i>=flat.length){if(queue===my){queue=null;keep(false);emit("idle","completed");}res();return;}
+          const L=flat[i],u=new SpeechSynthesisUtterance(String(L.text||""));u.lang="cs-CZ";
+          const vname=L.voice||opts.voice||"buttery",second=(vname==="airy"||vname==="rounded");
+          const vv=second?V.b:V.a;if(vv)u.voice=vv;
+          u.pitch=(V.same&&second)?1.18:(VOICE_PITCH[vname]&&V.same?VOICE_PITCH[vname]:1);u.rate=Math.max(.5,Math.min(2,(L.rate||opts.rate||rate)));
+          u.onstart=()=>{if(L.li!==lastLi){lastLi=L.li;lineCbs.forEach(f=>{try{f({line:L.li,id:L.id});}catch(e){}});}};
+          u.onend=()=>{i++;setTimeout(next,L.text.endsWith("?")?220:90);};u.onerror=e=>{if(e.error==="interrupted"||e.error==="canceled")return;i++;next();};
           SS.speak(u);};
         emit("speaking");next();
       });
     }
-    return {speak:speakLines,add:speakLines,
-      stop(){if(queue){queue.cancelled=true;const q=queue;queue=null;SS.cancel();q.rej(err("stopped","Zastaveno"));}else SS.cancel();paused=false;emit("idle","viewer_stopped");},
+    return {speak:speakLines,add:speakLines,voices:()=>csVoices().map(v=>v.name),
+      stop(){keep(false);if(queue){queue.cancelled=true;const q=queue;queue=null;SS.cancel();q.rej(err("stopped","Zastaveno"));}else SS.cancel();paused=false;emit("idle","viewer_stopped");},
       pause(){SS.pause();paused=true;emit("paused");},resume(){SS.resume();paused=false;emit("speaking");},
       setRate(r){rate=r;},onState(f){stateCbs.push(f);},onLine(f){lineCbs.push(f);},onPosition(){}};
   })():null;
