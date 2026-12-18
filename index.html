@@ -302,13 +302,13 @@ details.card summary::-webkit-details-marker{display:none}
 <body>
 <div class="page" id="view"></div>
 <nav class="tabbar" id="tabs" aria-label="Sekce"></nav>
-<script src="config.js?v=202612182313"></script><script src="auth.js?v=202612182313"></script><script src="shim.js?v=202612182313"></script><script src="vet-lib.js?v=202612182313"></script><script src="vet-histo-obecna.js?v=202612182313"></script>
-<script src="vet-histo-mikro.js?v=202612182313"></script>
-<script src="vet-embryo.js?v=202612182313"></script>
-<script src="vet-bio.js?v=202612182313"></script>
-<script src="vet-anatomie.js?v=202612182313"></script>
-<script src="vet-biof.js?v=202612182313"></script>
-<script src="interna-A.js?v=202612182313"></script><script src="interna-B.js?v=202612182313"></script><script src="lib-onko.js?v=202612182313"></script><script src="lib-uro.js?v=202612182313"></script><script src="lib-orl.js?v=202612182313"></script><script src="lib-oko.js?v=202612182313"></script><script src="lib-ortho.js?v=202612182313"></script><script src="lib-nch.js?v=202612182313"></script><script src="lib-pedi.js?v=202612182313"></script><script src="lib-troj.js?v=202612182313"></script><script src="lib-int6.js?v=202612182313"></script><script src="lib-farma.js?v=202612182313"></script><script src="lib-inf.js?v=202612182313"></script><script src="lib-derma.js?v=202612182313"></script><script src="lib-imuno-a.js?v=202612182313"></script><script src="lib-imuno-bc.js?v=202612182313"></script><script src="lib-tel.js?v=202612182313"></script><script src="lib-rhb.js?v=202612182313"></script><script src="lib-sl.js?v=202612182313"></script><script src="lib-gen.js?v=202612182313"></script><script src="lib-pr.js?v=202612182313"></script><script src="lib-ch.js?v=202612182313"></script><script src="lib-ep.js?v=202612182313"></script><script src="lib-pp.js?v=202612182313"></script><script src="lib-zv.js?v=202612182313"></script><script src="lib-pm.js?v=202612182313"></script><script src="lib-bf.js?v=202612182313"></script><script src="lib-la.js?v=202612182313"></script><script src="lib-ch1.js?v=202612182313"></script><script src="lib-bi.js?v=202612182313"></script>
+<script src="config.js?v=202612182322"></script><script src="auth.js?v=202612182322"></script><script src="shim.js?v=202612182322"></script><script src="vet-lib.js?v=202612182322"></script><script src="vet-histo-obecna.js?v=202612182322"></script>
+<script src="vet-histo-mikro.js?v=202612182322"></script>
+<script src="vet-embryo.js?v=202612182322"></script>
+<script src="vet-bio.js?v=202612182322"></script>
+<script src="vet-anatomie.js?v=202612182322"></script>
+<script src="vet-biof.js?v=202612182322"></script>
+<script src="interna-A.js?v=202612182322"></script><script src="interna-B.js?v=202612182322"></script><script src="lib-onko.js?v=202612182322"></script><script src="lib-uro.js?v=202612182322"></script><script src="lib-orl.js?v=202612182322"></script><script src="lib-oko.js?v=202612182322"></script><script src="lib-ortho.js?v=202612182322"></script><script src="lib-nch.js?v=202612182322"></script><script src="lib-pedi.js?v=202612182322"></script><script src="lib-troj.js?v=202612182322"></script><script src="lib-int6.js?v=202612182322"></script><script src="lib-farma.js?v=202612182322"></script><script src="lib-inf.js?v=202612182322"></script><script src="lib-derma.js?v=202612182322"></script><script src="lib-imuno-a.js?v=202612182322"></script><script src="lib-imuno-bc.js?v=202612182322"></script><script src="lib-tel.js?v=202612182322"></script><script src="lib-rhb.js?v=202612182322"></script><script src="lib-sl.js?v=202612182322"></script><script src="lib-gen.js?v=202612182322"></script><script src="lib-pr.js?v=202612182322"></script><script src="lib-ch.js?v=202612182322"></script><script src="lib-ep.js?v=202612182322"></script><script src="lib-pp.js?v=202612182322"></script><script src="lib-zv.js?v=202612182322"></script><script src="lib-pm.js?v=202612182322"></script><script src="lib-bf.js?v=202612182322"></script><script src="lib-la.js?v=202612182322"></script><script src="lib-ch1.js?v=202612182322"></script><script src="lib-bi.js?v=202612182322"></script>
 
 <script>
 "use strict";
@@ -4701,7 +4701,7 @@ function thSpeakText(j){const cl=s=>String(s||"").replace(/\*\*/g,"").replace(/[
   if((j.zasady||[]).length){out.push("Zásady, které musíš umět.");j.zasady.forEach(b=>out.push(cl(b)+"."));}
   if((j.pasti||[]).length){out.push("A na co si dát pozor u zkoušky.");j.pasti.forEach(b=>out.push(cl(b)+"."));}
   return out.filter(Boolean);}
-A["th-tts"]=()=>{if(!TTS||!TH||!TH.ai)return;try{if(thSpeaking){TTS.stop();thSpeaking=false;}else{TTS.speak(thSpeakText(TH.ai).map(t=>({text:t,language:"cs",rate:1.1})));thSpeaking=true;}}catch(e){toast("Přehrávání teď nejde.");thSpeaking=false;}renderTheory();};
+A["th-tts"]=()=>{if(!TTS||!TH||!TH.ai)return;try{if(thSpeaking){TTS.stop();thSpeaking=false;}else{TTS.speak(thSpeakText(TH.ai).map(t=>({text:t,voice:(typeof AU!=="undefined"&&AU.voice)||"buttery",language:"cs",rate:1.1})));thSpeaking=true;}}catch(e){toast("Přehrávání teď nejde.");thSpeaking=false;}renderTheory();};
 {const _rt3=renderTheory;renderTheory=function(){_rt3();if(TH&&TH.step===1&&TH.ai&&TTS){const b=V.querySelector('[data-act="th-ai-re"]');if(b)b.insertAdjacentHTML("beforebegin",`<button class="btn ghost" style="min-height:30px;padding:4px 10px;font-size:13px;margin-left:auto;white-space:nowrap" data-act="th-tts">${thSpeaking?"■ Zastavit":"▶ Poslechnout"}</button>`);}};}
 {const _ex=A["th-exit"];A["th-exit"]=()=>{if(thSpeaking){try{TTS.stop();}catch(e){}thSpeaking=false;}_ex();};}
 
@@ -5271,7 +5271,7 @@ Object.assign(A,{
 .auq button{border:1px solid var(--line);background:var(--fill2);color:var(--ink);border-radius:99px;padding:6px 11px;font:600 12.5px var(--font);cursor:pointer}
 .eplib .cell{gap:10px}.eplib .del{border:0;background:none;color:var(--muted);font-size:18px;cursor:pointer;padding:4px 8px}
 .lc{background:var(--surface);border-radius:16px;padding:18px;box-shadow:var(--card-sh);border:1px solid var(--line);min-height:170px}
-.lc .ph{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.lc .lcph{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
 .lc .q{font-size:18px;font-weight:600;line-height:1.35}.lc .a{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);line-height:1.45}
 `;document.head.appendChild(st);}
 
@@ -5394,7 +5394,7 @@ async function lcRun(){
     await say((LC.i===0?"Poslech karet. ":"")+"Otázka "+(LC.i+1)+". "+plain(c.note.q),"A");
     await wait(LC.wait*1000);if(tok!==LC.tok)break;
     LC.shown=true;renderAudio();
-    await say(plain(core)+(why?" Proč? "+plain(why):""),"B");
+    await say(plain(core)+(why?" Proč? "+plain(why):""),"A");
     await wait(1200);
   }
   if(tok===LC.tok){if(LC.i>=LC.q.length)await say("To je všechno. Výborně.","A");LC.on=false;wakeOff();renderAudio();}
@@ -5425,7 +5425,7 @@ Object.assign(A,{
   /* poslech karet */
   const lcOn=LC&&LC.on,c=lcOn?LC.q[LC.i]:null;
   const lcHtml=`<h3>Poslech karet</h3><p class="small muted" style="margin:0 4px 8px">Bez AI a funguje všude: přečte otázku, nechá ti čas odpovědět nahlas a pak řekne odpověď i proč. Do auta nebo na rozklus. Bere vybrané okruhy, jinak celý předmět, nejdřív co ti nejde a co je na řadě.</p>
-   ${lcOn&&c?`<div class="lc"><div class="ph">Karta ${LC.i+1} z ${LC.q.length} · ${esc(okrTitle(c.note.o))}</div><div class="q">${c.note.q}</div>${LC.shown?`<div class="a">${c.note.a}</div>`:`<div class="small muted" style="margin-top:12px">Odpověz nahlas…</div>`}</div>
+   ${lcOn&&c?`<div class="lc"><div class="lcph">Karta ${LC.i+1} z ${LC.q.length} · ${esc(okrTitle(c.note.o))}</div><div class="q">${c.note.q}</div>${LC.shown?`<div class="a">${c.note.a}</div>`:`<div class="small muted" style="margin-top:12px">Odpověz nahlas…</div>`}</div>
     <div class="row" style="margin-top:10px"><button class="btn" style="flex:1" data-act="lc-pp">${LC.paused?"Pokračovat":"Pauza"}</button><button class="btn" style="flex:1" data-act="lc-skip">Další</button><button class="btn ghost" style="flex:1" data-act="lc-stop">Konec</button></div>`
    :`<div class="group"><label class="f"><span class="t">Čas na odpověď</span><div class="seg">${LC_WAITS.map(([v,t])=>`<button data-act="lc-wait" data-v="${v}" aria-pressed="${((LC&&LC.wait)||8)===v}">${t}</button>`).join("")}</div></label></div>
     <button class="btn primary block" style="margin-top:10px" data-act="lc-start" ${TTS?"":"disabled"}>▶ Spustit poslech karet · ${AU.sel.length?AU.sel.length+" "+pl(AU.sel.length,"okruh","okruhy","okruhů"):"celý předmět"}</button>`}`;
@@ -5448,6 +5448,39 @@ A["au-gen"]=()=>audioGen();A["au-cancel"]=A["au-cancel"]||(()=>{if(AU.ctrl)AU.ct
 {const _rA5=renderAudio;renderAudio=function(){_rA5();if(!document.querySelector('script[src*="shim.js"]'))return;
   V.querySelectorAll("p.small.muted").forEach(p=>{if(/funguje jen při otevření ve Claude/.test(p.textContent))p.innerHTML=`Tvorba epizod potřebuje AI. Vlož svůj Claude API klíč v <button class="btn ghost" style="padding:0;min-height:0;font-size:13px" data-act="tab" data-v="more">Nastavení → AI funkce</button>. Poslech karet níže funguje i bez něj.`;});};}
 
+/* chybějící český hlas v zařízení (verze z GitHubu) */
+function noCsHtml(){const ua=navigator.userAgent,ios=/iphone|ipad|ipod|macintosh/i.test(ua)&&!/windows/i.test(ua),andr=/android/i.test(ua),win=/windows/i.test(ua);
+  return `<div class="thnext" style="border:1px solid var(--warn)"><div class="t">V tomhle zařízení chybí český hlas</div><div class="small muted" style="margin-top:4px">Proto to zní jako cizinec, který čte česky. ${ios?"Na iPhonu: Nastavení → Usnadnění → Předčítaný obsah → Hlasy → Čeština → stáhni <b>Zuzana (vylepšený)</b> nebo Premium.":andr?"Na Androidu: Nastavení → Usnadnění → Převod textu na řeč → Google → Nainstalovat hlasová data → Čeština.":win?"Na Windows: Nastavení → Čas a jazyk → Řeč → Přidat hlasy → Čeština. Nejlépe zní prohlížeč Edge (hlasy Vlasta a Antonín Online).":"Přidej češtinu v nastavení řeči svého zařízení."} Pak aplikaci zavři a otevři znovu.</div></div>`;}
+{const _rA6=renderAudio;renderAudio=function(){_rA6();if(!TTS||typeof TTS.voices!=="function")return;
+  const go=()=>{if(TTS.voices().length||tab!=="audio"||V.querySelector(".nocs"))return;const h=V.querySelector("h1");if(h)(h.closest(".lt")||h).insertAdjacentHTML("afterend",`<div class="nocs">${noCsHtml()}</div>`);};
+  go();setTimeout(go,1200);};}
+/* ===== přenos epizody mezi Claude a telefonem (kód ke zkopírování / sdílení) ===== */
+async function epPack(e){const j=JSON.stringify({t:e.title,s:e.subj,g:e.segs,q:e.quiz,f:e.final,st:e.style});
+  try{if(typeof CompressionStream==="function"){const cs=new Blob([j]).stream().pipeThrough(new CompressionStream("gzip"));const buf=new Uint8Array(await new Response(cs).arrayBuffer());let b="";for(let i=0;i<buf.length;i+=8192)b+=String.fromCharCode(...buf.subarray(i,i+8192));return "MSEP1:"+btoa(b);}}catch(_){}
+  return "MSEP0:"+btoa(unescape(encodeURIComponent(j)));}
+async function epUnpack(code){code=String(code||"").trim().replace(/\s+/g,"");const m=code.match(/MSEP([01]):([A-Za-z0-9+/=]+)/);if(!m)throw new Error("Tohle nevypadá jako kód epizody.");
+  let j;if(m[1]==="1"){const bin=atob(m[2]),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);const ds=new Blob([u]).stream().pipeThrough(new DecompressionStream("gzip"));j=await new Response(ds).text();}else j=decodeURIComponent(escape(atob(m[2])));
+  const o=JSON.parse(j);if(!o.g||!o.g.length)throw new Error("Kód je neúplný.");return {id:"e"+Date.now(),title:o.t,subj:o.s,segs:o.g,quiz:o.q||[],final:o.f||null,style:o.st||"brief",at:Date.now(),pos:0};}
+function epSheet(title,inner){const ov=document.createElement("div");ov.className="ov";ov.id="epov";ov.innerHTML=`<div class="sheet" role="dialog" aria-modal="true" aria-label="${title}"><div class="shh"><span></span><h2>${title}</h2><button class="btn primary" data-x="1">Zavřít</button></div>${inner}</div>`;
+  ov.addEventListener("click",e=>{if(e.target===ov||e.target.closest("[data-x]")){ov.remove();document.body.style.overflow="";}});document.body.appendChild(ov);document.body.style.overflow="hidden";return ov;}
+Object.assign(A,{
+  "ep-send":async d=>{const e=epLib().find(x=>x.id===d.id);if(!e)return;const code=await epPack(e);
+    const ov=epSheet("Poslat do telefonu",`<p class="small muted" style="margin:0 0 10px">1. Zkopíruj kód nebo ho sdílej (třeba sám sobě do zpráv nebo poznámek).<br>2. V aplikaci v telefonu otevři Audio → <b>Vložit epizodu</b> a kód vlož. Epizoda se uloží do Mých epizod a pustíš ji i bez API klíče.</p>
+     <textarea class="tht" id="epcode" readonly style="min-height:110px;font-size:11px">${code}</textarea><div class="small muted">${Math.round(code.length/1024)} kB textu</div>
+     <div class="row" style="margin-top:10px"><button class="btn primary" style="flex:1" data-ep="copy">Kopírovat</button>${navigator.share?`<button class="btn" style="flex:1" data-ep="share">Sdílet…</button>`:""}</div>`);
+    ov.addEventListener("click",async ev=>{const b=ev.target.closest("[data-ep]");if(!b)return;const ta=ov.querySelector("#epcode");
+      if(b.dataset.ep==="copy"){try{await navigator.clipboard.writeText(code);toast("Zkopírováno");}catch(_){ta.focus();ta.select();try{document.execCommand("copy");toast("Zkopírováno");}catch(__){toast("Označ text a zkopíruj ručně");}}}
+      if(b.dataset.ep==="share"){try{await navigator.share({title:"Medschool epizoda: "+(e.title||""),text:code});}catch(_){}}});},
+  "ep-import":()=>{const ov=epSheet("Vložit epizodu",`<p class="small muted" style="margin:0 0 10px">Vlož kód epizody, který sis poslal z Claude (začíná MSEP).</p><textarea class="tht" id="epin" style="min-height:120px;font-size:11px" placeholder="MSEP1:…"></textarea>
+     <button class="btn primary block" style="margin-top:10px" data-ep="load">Načíst epizodu</button>`);
+    ov.addEventListener("click",async ev=>{const b=ev.target.closest('[data-ep="load"]');if(!b)return;try{const e=await epUnpack(ov.querySelector("#epin").value);const L=epLib();L.unshift(e);epLibSet(L);ov.remove();document.body.style.overflow="";A["ep-load"]({id:e.id});toast("Epizoda uložena: "+(e.title||""));}catch(err){toast(err.message||"Kód se nepodařilo načíst");}});}
+});
+{const _rA7=renderAudio;renderAudio=function(){_rA7();
+  V.querySelectorAll('.eplib [data-act="ep-del"]').forEach(b=>b.insertAdjacentHTML("beforebegin",`<button class="del" data-act="ep-send" data-id="${b.dataset.id}" aria-label="Poslat do telefonu" title="Poslat do telefonu" style="font-size:15px">⤴</button>`));
+  const genH=[...V.querySelectorAll("h3")].find(h=>/^(Nová epizoda|Vytvořit epizodu)$/.test(h.textContent));
+  if(genH)genH.insertAdjacentHTML("beforebegin",`<button class="btn ghost" style="margin:10px 0 0;font-size:13px" data-act="ep-import">＋ Vložit epizodu z kódu</button>`);
+};}
+
 /* ===== v28: Knihovna do záhlaví, spodní lišta 2 | + | 2, sdílené tlačítka záhlaví i pro aplikaci z GitHubu ===== */
 function hdrLead(){return `<button class="hb" data-act="tab" data-v="lib" aria-label="Knihovna" title="Knihovna" aria-current="${tab==="lib"||tab==="cases"}">${ICON_LIB}</button><button class="hb" data-act="qs-open" aria-label="Nastavení učení" title="Učení: karty denně">${ICON_GAUGE}</button>`;}
 window.hdrLead=hdrLead;
@@ -5463,6 +5496,6 @@ if(!S.subjects||!S.presets)S=Object.assign(newState(),S);
 if(!S.fsrsV){for(const k in S.presets){S.presets[k].algo="fsrs";S.presets[k].ret=S.presets[k].ret||90;}S.fsrsV=1;S.rev=S.rev||[];save();}
 ensureVet();mergeGen();sub="interna";applyTheme();thMigrate();render();initCaps();
 </script>
-<script src="pwa.js?v=202612182313"></script>
+<script src="pwa.js?v=202612182322"></script>
 </body>
 </html>
