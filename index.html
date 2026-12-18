@@ -302,13 +302,13 @@ details.card summary::-webkit-details-marker{display:none}
 <body>
 <div class="page" id="view"></div>
 <nav class="tabbar" id="tabs" aria-label="Sekce"></nav>
-<script src="config.js?v=202612052240"></script><script src="auth.js?v=202612052240"></script><script src="shim.js?v=202612052240"></script><script src="vet-lib.js?v=202612052240"></script><script src="vet-histo-obecna.js?v=202612052240"></script>
-<script src="vet-histo-mikro.js?v=202612052240"></script>
-<script src="vet-embryo.js?v=202612052240"></script>
-<script src="vet-bio.js?v=202612052240"></script>
-<script src="vet-anatomie.js?v=202612052240"></script>
-<script src="vet-biof.js?v=202612052240"></script>
-<script src="interna-A.js?v=202612052240"></script><script src="interna-B.js?v=202612052240"></script><script src="lib-onko.js?v=202612052240"></script><script src="lib-uro.js?v=202612052240"></script><script src="lib-orl.js?v=202612052240"></script><script src="lib-oko.js?v=202612052240"></script><script src="lib-ortho.js?v=202612052240"></script><script src="lib-nch.js?v=202612052240"></script><script src="lib-pedi.js?v=202612052240"></script><script src="lib-troj.js?v=202612052240"></script><script src="lib-int6.js?v=202612052240"></script><script src="lib-farma.js?v=202612052240"></script><script src="lib-inf.js?v=202612052240"></script><script src="lib-derma.js?v=202612052240"></script><script src="lib-imuno-a.js?v=202612052240"></script><script src="lib-imuno-bc.js?v=202612052240"></script><script src="lib-tel.js?v=202612052240"></script><script src="lib-rhb.js?v=202612052240"></script><script src="lib-sl.js?v=202612052240"></script><script src="lib-gen.js?v=202612052240"></script><script src="lib-pr.js?v=202612052240"></script><script src="lib-ch.js?v=202612052240"></script><script src="lib-ep.js?v=202612052240"></script><script src="lib-pp.js?v=202612052240"></script><script src="lib-zv.js?v=202612052240"></script><script src="lib-pm.js?v=202612052240"></script><script src="lib-bf.js?v=202612052240"></script><script src="lib-la.js?v=202612052240"></script><script src="lib-ch1.js?v=202612052240"></script><script src="lib-bi.js?v=202612052240"></script>
+<script src="config.js?v=202612181658"></script><script src="auth.js?v=202612181658"></script><script src="shim.js?v=202612181658"></script><script src="vet-lib.js?v=202612181658"></script><script src="vet-histo-obecna.js?v=202612181658"></script>
+<script src="vet-histo-mikro.js?v=202612181658"></script>
+<script src="vet-embryo.js?v=202612181658"></script>
+<script src="vet-bio.js?v=202612181658"></script>
+<script src="vet-anatomie.js?v=202612181658"></script>
+<script src="vet-biof.js?v=202612181658"></script>
+<script src="interna-A.js?v=202612181658"></script><script src="interna-B.js?v=202612181658"></script><script src="lib-onko.js?v=202612181658"></script><script src="lib-uro.js?v=202612181658"></script><script src="lib-orl.js?v=202612181658"></script><script src="lib-oko.js?v=202612181658"></script><script src="lib-ortho.js?v=202612181658"></script><script src="lib-nch.js?v=202612181658"></script><script src="lib-pedi.js?v=202612181658"></script><script src="lib-troj.js?v=202612181658"></script><script src="lib-int6.js?v=202612181658"></script><script src="lib-farma.js?v=202612181658"></script><script src="lib-inf.js?v=202612181658"></script><script src="lib-derma.js?v=202612181658"></script><script src="lib-imuno-a.js?v=202612181658"></script><script src="lib-imuno-bc.js?v=202612181658"></script><script src="lib-tel.js?v=202612181658"></script><script src="lib-rhb.js?v=202612181658"></script><script src="lib-sl.js?v=202612181658"></script><script src="lib-gen.js?v=202612181658"></script><script src="lib-pr.js?v=202612181658"></script><script src="lib-ch.js?v=202612181658"></script><script src="lib-ep.js?v=202612181658"></script><script src="lib-pp.js?v=202612181658"></script><script src="lib-zv.js?v=202612181658"></script><script src="lib-pm.js?v=202612181658"></script><script src="lib-bf.js?v=202612181658"></script><script src="lib-la.js?v=202612181658"></script><script src="lib-ch1.js?v=202612181658"></script><script src="lib-bi.js?v=202612181658"></script>
 
 <script>
 "use strict";
@@ -4279,12 +4279,503 @@ Object.assign(A,{
 });
 
 {const _rd=renderDeck;renderDeck=function(){_rd();const r=V.querySelector('[data-act="browse"]');if(r&&r.parentElement){r.parentElement.style.flexWrap="nowrap";r.parentElement.querySelectorAll(".btn").forEach(b=>{b.style.flex="1";b.style.padding="8px 6px";b.style.minWidth="0";});const a=r.parentElement.querySelector('[data-act="add-open"]');if(a)a.textContent="+ Karta";}};}
+/* ===== v17: Nejdřív teorie (předtest → výcuc → kontrolní otázky → karty), výběr okruhů, heatmapa konzistence ===== */
+{const st=document.createElement("style");st.textContent=`
+:root{--hm1:#FFE3DD;--hm2:#FFA898;--hm3:#FF5E4D;--hm4:#E0182D;--hm5:#8E0018}
+.hm{display:grid;grid-template-rows:repeat(7,auto);grid-auto-flow:column;gap:3px}
+.hm i{display:block;aspect-ratio:1;border-radius:3px;background:var(--fill);cursor:pointer}
+.hm i.f{background:transparent;cursor:default}
+.hm i.l1{background:var(--hm1)}.hm i.l2{background:var(--hm2)}.hm i.l3{background:var(--hm3)}.hm i.l4{background:var(--hm4)}.hm i.l5{background:var(--hm5)}
+.hm i.td{outline:1.5px solid var(--ink);outline-offset:1px}
+.hmwrap.full{overflow-x:auto;padding-bottom:4px}.hmwrap.full .hm{width:max-content;grid-auto-columns:11px}
+.hmhead{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:10px;font-size:10.5px;line-height:1.25;color:var(--muted)}
+.hmhead b{color:var(--ink);font-size:17px;font-family:var(--round);display:block;line-height:1.1}
+.hmleg{display:flex;align-items:center;gap:3px;justify-content:flex-end;margin-top:8px;font-size:11px;color:var(--muted)}
+.hmleg i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.hmmon{display:grid;gap:3px;font-size:10px;color:var(--muted);margin-bottom:3px}
+.lockc{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);white-space:nowrap;flex:none}
+.thsteps{display:flex;gap:6px;margin:4px 0 16px}.thsteps i{flex:1;height:4px;border-radius:2px;background:var(--fill)}.thsteps i.on{background:var(--accent)}
+.thbox{background:var(--surface);border-radius:16px;padding:16px;margin-bottom:12px;box-shadow:var(--card-sh)}
+.thbox h4{margin:14px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.thbox h4:first-child{margin-top:0}
+.thbox ul{margin:0;padding-left:18px}.thbox li{margin:4px 0;line-height:1.45}
+.thp{padding:10px 0;border-top:1px solid var(--line)}.thp:first-child{border-top:0;padding-top:0}
+.thq{font-weight:600;margin-bottom:3px}.tha{line-height:1.45}.thw{color:var(--muted);font-size:14px;margin-top:4px}
+.tht{width:100%;min-height:70px;font:15px var(--font);background:var(--fill);border:0;border-radius:12px;padding:10px 12px;color:var(--ink);resize:vertical;margin:8px 0}
+.thnext{background:var(--accent-soft);border-radius:16px;padding:14px 16px;margin:12px 0}
+.thnext .t{font-weight:600}.thnext .row{margin-top:10px}
+.rgl{max-height:46svh;overflow:auto}
+.rgl label{display:flex;gap:10px;align-items:center;padding:9px 4px;border-bottom:1px solid var(--line);font-size:15px}
+.rgl label input{width:18px;height:18px;accent-color:var(--accent);flex:none}
+.rgin{display:flex;gap:8px;align-items:center;margin:4px 0 12px}
+.rgin input{width:72px;font:16px var(--font);background:var(--fill);border:0;border-radius:10px;padding:8px 10px;color:var(--ink)}
+`;document.head.appendChild(st);}
+
+const thKey=(sid,o)=>sid+"|"+o;
+const gateOn=()=>S.gate!==false;
+let _ownS=null,_ownN=-1;
+function isOwnO(o){const cu=S.custom||[];if(_ownN!==cu.length){_ownS=new Set(cu.map(x=>x.o));_ownN=cu.length;}return _ownS.has(o);}
+function thDone(sid,o){return !gateOn()||isOwnO(o)||!!(S.th&&S.th[thKey(sid,o)]);}
+function thMigrate(){S.th=S.th||{};S.path=S.path||{};if(S.thV)return;
+  for(const c of CARDS){const st=S.cards[c.id];if(st&&st.s!=="new"){const k=thKey(c.subj,c.note.o);if(!S.th[k])S.th[k]={d:Date.now(),auto:1};}}
+  S.thV=1;save();}
+{const _m=mergeS;mergeS=function(a,b){const o=_m(a,b);o.th={...(a.th||{}),...(b.th||{})};o.thV=Math.max(a.thV||0,b.thV||0);return o;};}
+
+/* --- fronta: nové karty jen z okruhů s prošlou teorií --- */
+counts=function(sid,o,now=Date.now()){
+  const P=presetOf(sid),td=dayNum(now),L=subjLog(sid);let nw=0,lr=0,rv=0;
+  for(const c of cardsOf(sid,o)){const s=stOf(c);if(s.susp)continue;
+    if(s.s==="new"){if(thDone(sid,c.note.o))nw++;}else if(s.s==="review"){if(s.due<=td)rv++;}else lr++;}
+  return {n:Math.min(nw,Math.max(0,P.newPerDay-L.n)),l:lr,r:Math.min(rv,Math.max(0,P.maxRev-L.r))};
+};
+pick=function(sid,o){
+  const now=Date.now(),td=dayNum(now),P=presetOf(sid),L=subjLog(sid),act=cardsOf(sid,o).filter(c=>!stOf(c).susp);
+  const learn=act.filter(c=>{const s=stOf(c);return (s.s==="learn"||s.s==="relearn")&&s.due<=now;}).sort((a,b)=>stOf(a).due-stOf(b).due);
+  if(learn.length)return learn[0];
+  if(L.r<P.maxRev){const rev=act.filter(c=>{const s=stOf(c);return s.s==="review"&&s.due<=td;});
+    if(rev.length){const mn=Math.min(...rev.map(c=>stOf(c).due)),pool=rev.filter(c=>stOf(c).due===mn);return pool[Math.floor(Math.random()*pool.length)];}}
+  if(L.n<P.newPerDay){const nw=prioSort(sid,act.filter(c=>stOf(c).s==="new"&&thDone(sid,c.note.o)));if(nw.length)return P.order==="rand"?nw[Math.floor(Math.random()*nw.length)]:nw[0];}
+  const ahead=act.filter(c=>{const s=stOf(c);return (s.s==="learn"||s.s==="relearn")&&s.due<=now+20*6e4;}).sort((a,b)=>stOf(a).due-stOf(b).due);
+  return ahead[0]||null;
+};
+
+/* --- pomocné: okruhy předmětu, další okruh na řadě --- */
+function okrsOf(sid){const m={};for(const c of CARDS){if(c.subj!==sid)continue;const b=m[c.note.o]||(m[c.note.o]={o:c.note.o,n:0,nw:0});b.n++;if(stOf(c).s==="new"&&!stOf(c).susp)b.nw++;}return Object.values(m).sort((a,b)=>a.o-b.o);}
+function nextOkr(sid){
+  if(!gateOn())return null;
+  const all=okrsOf(sid).filter(x=>!S.off[x.o]&&!isOwnO(x.o)&&x.nw>0&&!thDone(sid,x.o));
+  const path=(S.path&&S.path[sid])||[];
+  for(const o of path){const x=all.find(y=>y.o===o);if(x)return x;}
+  return all[0]||null;
+}
+const okrTitle=o=>{const n=OKR[o]||"";return (o>=1000||!/^\D/.test(n))?n:o+". "+n;};
+
+/* --- teorie okruhu --- */
+let TH=null;
+const AIK="ms_th_ai";
+function thAiGet(k){try{return (JSON.parse(localStorage.getItem(AIK)||"{}"))[k]||null;}catch(e){return null;}}
+function thAiSet(k,v){try{const m=JSON.parse(localStorage.getItem(AIK)||"{}");m[k]=v;localStorage.setItem(AIK,JSON.stringify(m));}catch(e){}}
+const splitA=a=>{const i=String(a).search(/<br><br><b>Proč:<\/b>/);return i<0?[a,""]:[a.slice(0,i),a.slice(i).replace(/^<br><br><b>Proč:<\/b>\s*/,"")];};
+function thCards(sid,o){return CARDS.filter(c=>c.subj===sid&&c.note.o===o);}
+function shufl(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function thOpen(sid,o){
+  const cs=thCards(sid,o).filter(c=>c.note.t!=="C"&&!/Osnova ústní odpovědi/.test(c.note.q));
+  const pool=shufl(cs.filter(c=>plain(c.note.a).length<420)).concat(shufl(cs));const uniq=[...new Map(pool.map(c=>[c.id,c])).values()];
+  TH={sid,o,step:0,pre:uniq.slice(0,2),chk:uniq.slice(2,5),preA:{},ci:0,shown:false,res:[],ai:thAiGet(thKey(sid,o)),busy:false,err:"",t0:Date.now()};
+  if(TH.chk.length<2)TH.chk=uniq.slice(0,3);
+  tab="study";page="theory";ALLQ=false;sub=sid;render();window.scrollTo(0,0);
+}
+function thSteps(){return `<div class="thsteps">${[0,1,2,3].map(i=>`<i class="${i<=TH.step?"on":""}"></i>`).join("")}</div>`;}
+function mdIn(t){return esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");}
+function thAiHtml(j){if(!j)return "";
+  return `${j.intro?`<p style="margin:0 0 6px;line-height:1.5">${mdIn(j.intro)}</p>`:""}${(j.sekce||[]).map(s=>`<h4>${mdIn(s.h)}</h4><ul>${(s.b||[]).map(b=>`<li>${mdIn(b)}</li>`).join("")}</ul>`).join("")}
+  ${(j.zasady||[]).length?`<h4>Zásady, které musíš umět</h4><ul>${j.zasady.map(b=>`<li>${mdIn(b)}</li>`).join("")}</ul>`:""}
+  ${(j.pasti||[]).length?`<h4>Pasti u zkoušky</h4><ul>${j.pasti.map(b=>`<li>${mdIn(b)}</li>`).join("")}</ul>`:""}`;}
+async function thGenAi(){
+  if(!SAMPLE||!TH||TH.busy)return;TH.busy=true;TH.err="";renderTheory();
+  const cs=thCards(TH.sid,TH.o),su=subjOf(TH.sid);let pod="";
+  for(const c of cs){const line="- "+plain(c.note.q)+" → "+plain(c.note.a)+"\n";if(pod.length+line.length>16000)break;pod+=line;}
+  const prompt=`Jsi zkušený vyučující a autor skript (${su?su.name:""}). Napiš VÝCUC okruhu „${okrTitle(TH.o)}“ pro studenta medicíny, který téma čte poprvé – hned potom se ho budou zkoušet otázky a pak se začne učit kartičky.
+Vycházej POUZE z faktů v podkladech níže (jsou ověřené podle aktuálních doporučení). Nic si nevymýšlej, čísla, dávky a kritéria uváděj jen z podkladů.
+Cíl je pochopit logiku a souvislosti (proč to tak je), ne vyjmenovat vše. Řaď podle osnovy ústní odpovědi: definice, etiologie a patofyziologie, klinický obraz, diagnostika, léčba, komplikace a prognóza – sekce, ke kterým podklady nic nemají, vynech.
+"intro": 1–2 věty, o čem okruh je, a jeden jednoduchý obraz nebo analogie. Odrážky krátké (max ~20 slov), klíčové pojmy **tučně**. "zasady": 3 věci, které musí umět každý. "pasti": 2 typické chyby u zkoušky. Česky, latinskou a odbornou terminologii zachovej. Celkem nejvýš asi 450 slov.
+Vrať jen JSON: {"intro":"…","sekce":[{"h":"…","b":["…"]}],"zasady":["…"],"pasti":["…"]}
+
+PODKLADY:
+${pod}`;
+  try{const j=await aiJson(prompt);if(!j||!Array.isArray(j.sekce))throw new Error("Neplatná odpověď");TH.ai=j;thAiSet(thKey(TH.sid,TH.o),j);}
+  catch(e){TH.err="Výcuc se nepodařilo vytvořit. Projdi body z karet níže.";}
+  TH.busy=false;if(page==="theory")renderTheory();
+}
+function renderTheory(){
+  if(!TH){page="deck";return renderDeck();}
+  const su=subjOf(TH.sid),cs=thCards(TH.sid,TH.o),nw=cs.filter(c=>stOf(c).s==="new").length;
+  const head=`<div class="topbar"><button class="back" data-act="th-exit">‹ ${esc(su?su.name:"Zpět")}</button></div><div class="small muted" style="margin-top:6px">Nový okruh · ${cs.length} karet</div><h1 style="margin-top:2px">${esc(okrTitle(TH.o))}</h1>${thSteps()}`;
+  if(TH.step===0){
+    V.innerHTML=head+`<div class="thbox"><h4>1 · Předtest</h4><p class="muted" style="margin:0 0 6px;line-height:1.45">Zkus odpovědět dřív, než začneš číst. Nevadí, když to nevíš – samotný pokus o odpověď zlepší, co si z textu zapamatuješ. Nic se nehodnotí.</p>
+    ${TH.pre.map((c,i)=>`<div style="margin-top:12px"><div class="thq">${c.note.q}</div><textarea class="tht" data-pre="${i}" placeholder="Tvůj odhad (klidně jen pár slov)">${esc(TH.preA[i]||"")}</textarea></div>`).join("")}</div>
+    <button class="btn primary block" data-act="th-step" data-v="1">Pokračovat na výcuc</button>
+    <button class="btn ghost block" style="margin-top:8px" data-act="th-step" data-v="1">Přeskočit předtest</button>`;
+    V.querySelectorAll("[data-pre]").forEach(t=>t.oninput=()=>{TH.preA[+t.dataset.pre]=t.value;});
+    return;
+  }
+  if(TH.step===1){
+    const osn=cs.find(c=>/Osnova ústní odpovědi/.test(c.note.q));
+    const pts=cs.filter(c=>c!==osn&&c.note.t!=="C").map(c=>{const [core,why]=splitA(c.note.a);return `<div class="thp"><div class="thq">${c.note.q}</div><div class="tha">${core}</div>${why?`<div class="thw"><b>Proč:</b> ${why}</div>`:""}</div>`;}).join("");
+    const aiPart=TH.ai?`<div class="thbox"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="chip">Výcuc · AI z ověřených karet</span><button class="btn ghost" style="min-height:30px;padding:4px 10px;font-size:13px" data-act="th-ai-re">Znovu</button></div>${thAiHtml(TH.ai)}</div>`
+      :SAMPLE?`<div class="thbox"><h4>2 · Výcuc</h4>${TH.busy?`<p class="muted" style="margin:0">Připravuji výcuc z karet okruhu…</p>`:`<p class="muted" style="margin:0 0 10px">${TH.err?esc(TH.err):"Souvislý přehled okruhu: definice, patofyziologie, klinika, diagnostika, léčba."}</p><button class="btn primary" data-act="th-ai">Vytvořit výcuc</button>`}</div>`:"";
+    const preBack=TH.pre.length&&Object.values(TH.preA).some(x=>x&&x.trim())?`<div class="thbox"><h4>Tvoje odhady z předtestu</h4>${TH.pre.map((c,i)=>`<div class="thp"><div class="thq">${c.note.q}</div><div class="thw">Tvůj odhad: ${esc(TH.preA[i]||"–")}</div><div class="tha" style="margin-top:4px">${splitA(c.note.a)[0]}</div></div>`).join("")}</div>`:"";
+    V.innerHTML=head+(osn?`<div class="thbox"><h4>Osnova</h4><div class="tha">${osn.note.a}</div></div>`:"")+aiPart+preBack+
+    `<details class="thbox" ${TH.ai||!SAMPLE?"":"open"} ${!SAMPLE?"open":""}><summary style="cursor:pointer;font-weight:600">Všechny body okruhu (${cs.length})</summary><div style="margin-top:12px">${pts}</div></details>
+    <button class="btn primary block" data-act="th-step" data-v="2">Mám přečteno · kontrolní otázky</button>`;
+    if(SAMPLE&&!TH.ai&&!TH.busy&&!TH.err)thGenAi();
+    return;
+  }
+  if(TH.step===2){
+    const c=TH.chk[TH.ci];
+    if(!c){TH.step=3;return renderTheory();}
+    V.innerHTML=head+`<div class="thbox"><h4>3 · Kontrolní otázka ${TH.ci+1}/${TH.chk.length}</h4><div class="thq" style="font-size:17px;margin:6px 0">${c.note.q}</div>
+    ${TH.shown?`<div class="tha" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--line)">${c.note.a}</div>`:`<textarea class="tht" id="thans" placeholder="Odpověz vlastními slovy, bez dívání"></textarea>`}</div>
+    ${TH.shown?`<p class="small muted" style="margin:0 4px 8px">Jak jsi odpověděl?</p><div class="grades" style="grid-template-columns:repeat(3,1fr)"><button class="g1" data-act="th-rate" data-v="0"><b>Nevěděl</b></button><button class="g2" data-act="th-rate" data-v="0.5"><b>Částečně</b></button><button class="g3" data-act="th-rate" data-v="1"><b>Věděl</b></button></div>`
+    :`<button class="btn primary block" data-act="th-show">Ukázat odpověď</button>`}`;
+    return;
+  }
+  const sc=TH.res.reduce((a,b)=>a+b,0),need=Math.ceil(TH.chk.length*0.6),pass=sc>=need-0.01;
+  if(pass)thUnlock(sc);
+  const nx=pass?nextOkr(TH.sid):null;
+  V.innerHTML=head+`<div class="card" style="align-items:center;justify-content:center;text-align:center;min-height:260px">
+  <div style="font:700 44px var(--round);color:${pass?"var(--good)":"var(--warn)"}">${String(sc).replace(".",",")}/${TH.chk.length}</div>
+  <h2 style="margin:6px 0">${pass?"Okruh odemčen":"Ještě ne úplně"}</h2>
+  <p class="muted" style="margin:0;max-width:340px">${pass?`Teď už karty dávají smysl. Čeká tě ${nw} ${pl(nw,"nová karta","nové karty","nových karet")}.`:"Vrať se k výcucu, hlavně k věcem, které jsi nevěděl. Pak dostaneš jiné otázky."}</p></div>
+  ${pass?`<button class="btn primary block" style="margin-top:14px" data-act="th-cards">Začít karty okruhu</button>${nx?`<button class="btn block" style="margin-top:8px" data-act="th-open" data-sid="${esc(TH.sid)}" data-o="${nx.o}">Další okruh: ${esc(okrTitle(nx.o))}</button>`:""}`
+  :`<button class="btn primary block" style="margin-top:14px" data-act="th-retry">Zpět k výcucu</button><button class="btn ghost block" style="margin-top:8px" data-act="th-force">Odemknout i tak</button>`}`;
+}
+function thUnlock(sc){S.th=S.th||{};const k=thKey(TH.sid,TH.o);if(!S.th[k]||S.th[k].auto){S.th[k]={d:Date.now(),sc:sc+"/"+TH.chk.length,min:Math.round((Date.now()-TH.t0)/6e4)};save();}}
+{const _rs=renderStudyTab;renderStudyTab=function(){if(page==="theory")return renderTheory();return _rs();};}
+Object.assign(A,{
+  "th-open":d=>thOpen(d.sid||sub,+d.o),
+  "th-exit":()=>{TH=null;page="deck";render();window.scrollTo(0,0);},
+  "th-step":d=>{TH.step=+d.v;TH.ci=0;TH.shown=false;if(TH.step===2)TH.res=[];renderTheory();window.scrollTo(0,0);},
+  "th-ai":()=>thGenAi(),
+  "th-ai-re":()=>{TH.ai=null;TH.err="";thGenAi();},
+  "th-show":()=>{TH.shown=true;renderTheory();},
+  "th-rate":d=>{TH.res.push(+d.v);TH.ci++;TH.shown=false;if(TH.ci>=TH.chk.length)TH.step=3;renderTheory();window.scrollTo(0,0);},
+  "th-retry":()=>{const used=new Set(TH.chk.map(c=>c.id));const rest=shufl(thCards(TH.sid,TH.o).filter(c=>c.note.t!=="C"&&!used.has(c.id)&&!/Osnova ústní/.test(c.note.q)));if(rest.length>=2)TH.chk=rest.slice(0,3);TH.step=1;TH.ci=0;TH.res=[];renderTheory();window.scrollTo(0,0);},
+  "th-force":()=>{S.th=S.th||{};S.th[thKey(TH.sid,TH.o)]={d:Date.now(),sc:"ručně"};save();A["th-cards"]();},
+  "th-cards":()=>{const o=TH.o;TH=null;sub=sub;okr=o;page="study";sessionDone=0;undoStack=[];ALLQ=false;next();window.scrollTo(0,0);},
+  "study-okr":(f=>d=>{const o=+d.o;if(!thDone(sub,o)&&cardsOf(sub,o).some(c=>stOf(c).s==="new"))return thOpen(sub,o);f(d);})(A["study-okr"]),
+  "th-range":()=>openRange(),
+  "gate-tog":()=>{S.gate=!gateOn();save();render();},
+  hm:d=>{const dd=+d.d,v=(S.log[dd]||{}).t||0;toast(hmDate(dd)+": "+v+" "+pl(v,"odpověď","odpovědi","odpovědí"));}
+});
+
+/* --- výběr okruhů (rozsah) --- */
+function openRange(){
+  const os=okrsOf(sub).filter(x=>!isOwnO(x.o)),path=new Set((S.path&&S.path[sub])||[]);
+  const ov=document.createElement("div");ov.className="ov";ov.id="rgov";
+  ov.innerHTML=`<div class="sheet" role="dialog" aria-modal="true"><div class="shh"><button class="btn ghost" data-x="0">Zrušit</button><h2>Co se chceš učit</h2><button class="btn primary" data-x="1">Uložit</button></div>
+  <p class="small muted" style="margin:0 0 10px">Vyber okruhy, které chceš projít. Každý začne teorií a kontrolními otázkami, až potom přijdou jeho karty.</p>
+  <div class="rgin"><span>Od</span><input type="number" id="rg-a" inputmode="numeric" value="${os[0]?os[0].o:1}"><span>do</span><input type="number" id="rg-b" inputmode="numeric" value="${os[0]?Math.min(os[0].o+4,os[os.length-1].o):5}"><button class="btn" data-x="r">Označit</button><button class="btn ghost" data-x="c">Nic</button></div>
+  <div class="rgl">${os.map(x=>`<label><input type="checkbox" value="${x.o}" ${path.has(x.o)?"checked":""}><span style="flex:1">${esc(okrTitle(x.o))}</span><span class="small muted">${thDone(sub,x.o)?"✓ teorie":x.nw?x.nw+" nových":"–"}</span></label>`).join("")}</div></div>`;
+  const close=()=>{ov.remove();document.body.style.overflow="";};
+  ov.onclick=e=>{if(e.target===ov)return close();const b=e.target.closest("[data-x]");if(!b)return;const x=b.dataset.x;const boxes=[...ov.querySelectorAll(".rgl input")];
+    if(x==="0")return close();
+    if(x==="r"){const a=+ov.querySelector("#rg-a").value,z=+ov.querySelector("#rg-b").value;boxes.forEach(i=>{const o=+i.value;i.checked=o>=Math.min(a,z)&&o<=Math.max(a,z);});return;}
+    if(x==="c"){boxes.forEach(i=>i.checked=false);return;}
+    if(x==="1"){S.path=S.path||{};S.path[sub]=boxes.filter(i=>i.checked).map(i=>+i.value);save();close();const nx=nextOkr(sub);
+      if(nx&&S.path[sub].includes(nx.o)){thOpen(sub,nx.o);}else{render();toast(S.path[sub].length?"Vybrané okruhy už mají teorii hotovou.":"Výběr zrušen.");}}};
+  document.body.appendChild(ov);document.body.style.overflow="hidden";
+}
+
+/* --- přehled předmětu: zámky u okruhů, další okruh na řadě --- */
+{const _rd=renderDeck;renderDeck=function(){_rd();
+  if(!gateOn())return;
+  V.querySelectorAll('[data-act="study-okr"]').forEach(b=>{const o=+b.dataset.o;if(!isOwnO(o)&&!thDone(sub,o)&&cardsOf(sub,o).some(c=>stOf(c).s==="new")){const t=b.querySelector(".small");if(t)t.insertAdjacentHTML("afterbegin",'<span style="color:var(--accent);font-weight:600">Nejdřív teorie · </span>');}});
+  const nx=nextOkr(sub),row=V.querySelector('[data-act="browse"]'),anchor=row&&row.parentElement;
+  const sel=((S.path||{})[sub]||[]).length;
+  const html=`<div class="thnext">${nx?`<div class="small muted">Další okruh na řadě</div><div class="t">${esc(okrTitle(nx.o))}</div><div class="small muted">${nx.nw} nových karet · předtest, výcuc, 3 kontrolní otázky</div>`:`<div class="t">Všechny vybrané okruhy mají teorii hotovou</div>`}
+  <div class="row">${nx?`<button class="btn primary" data-act="th-open" data-o="${nx.o}">Začít teorií</button>`:""}<button class="btn" data-act="th-range">${sel?"Vybrané okruhy ("+sel+")":"Vybrat okruhy"}</button></div></div>`;
+  if(anchor)anchor.insertAdjacentHTML("afterend",html);
+};}
+
+/* --- heatmapa konzistence --- */
+function hmDate(d){return new Date(d*DAY+12*36e5).toLocaleDateString("cs-CZ",{day:"numeric",month:"numeric",year:"numeric",timeZone:"UTC"});}
+function hmLvl(v){return v<=0?"":v<20?"l1":v<50?"l2":v<100?"l3":v<200?"l4":"l5";}
+function hmStats(){
+  const td=dayNum(Date.now()),days=Object.keys(S.log||{}).map(Number).filter(d=>(S.log[d].t||0)>0).sort((a,b)=>a-b);
+  let cur=0,d=td;if(!((S.log[d]||{}).t>0))d--;while((S.log[d]||{}).t>0){cur++;d--;}
+  let best=0,run=0,prev=null;for(const x of days){run=(prev!=null&&x===prev+1)?run+1:1;best=Math.max(best,run);prev=x;}
+  const first=days[0]??td,span=Math.max(1,Math.min(td-first+1,365)),act=days.filter(x=>x>td-span).length,tot=days.filter(x=>x>td-span).reduce((a,x)=>a+(S.log[x].t||0),0);
+  return {cur,best,pct:Math.round(act/span*100),avg:act?Math.round(tot/act):0,today:(S.log[td]||{}).t||0};
+}
+function hmHtml(weeks,full){
+  const td=dayNum(Date.now()),wd=(td+3)%7,start=td-wd-(weeks-1)*7,H=hmStats();let cells="",mons="",lastM=-1;
+  for(let w=0;w<weeks;w++){const d0=start+w*7,m=new Date(d0*DAY+12*36e5).getUTCMonth();mons+=`<span>${m!==lastM&&w<weeks-1?["led","úno","bře","dub","kvě","čvn","čvc","srp","zář","říj","lis","pro"][m]:""}</span>`;lastM=m;
+    for(let k=0;k<7;k++){const d=d0+k;if(d>td){cells+=`<i class="f"></i>`;continue;}const v=(S.log[d]||{}).t||0;cells+=`<i class="${hmLvl(v)}${d===td?" td":""}" data-act="hm" data-d="${d}" title="${hmDate(d)}: ${v}"></i>`;}}
+  const cols=full?"":`grid-template-columns:repeat(${weeks},1fr)`;
+  return `<div class="hmhead"><div><b>${H.cur}</b>${pl(H.cur,"den","dny","dní")} v řadě</div><div><b>${H.best}</b>nejdelší série</div><div><b>${H.pct} %</b>aktivních dní</div><div><b>${H.avg}</b>Ø za den</div></div>
+  <div class="hmwrap ${full?"full":""}"><div class="hmmon" style="${full?`grid-auto-flow:column;grid-auto-columns:11px`:cols};${full?"":"display:grid"}">${mons}</div><div class="hm" style="${cols}">${cells}</div></div>
+  <div class="hmleg">méně <i style="background:var(--fill)"></i><i style="background:var(--hm1)"></i><i style="background:var(--hm2)"></i><i style="background:var(--hm3)"></i><i style="background:var(--hm4)"></i><i style="background:var(--hm5)"></i> více</div>`;
+}
+{const _rh=renderHome;renderHome=function(){_rh();
+  const go=V.querySelector(".go");if(!go)return;let html="";
+  if(gateOn()){const s=trackSubjs().map(x=>[x,nextOkr(x.id)]).find(([,n])=>n);
+    if(s){const [su,nx]=s;html+=`<button class="cell thnext" style="width:100%;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer;display:block" data-act="th-open" data-sid="${esc(su.id)}" data-o="${nx.o}"><div class="small muted">Nový okruh · ${esc(su.name)}</div><div class="t">${esc(okrTitle(nx.o))}</div><div class="small" style="color:var(--accent);margin-top:2px">Nejdřív teorie, pak ${nx.nw} karet ›</div></button>`;}}
+  html+=`<h3>Konzistence</h3><div class="group pad">${hmHtml(17,false)}</div>`;
+  go.insertAdjacentHTML("afterend",html);
+};}
+{const _rst=renderStats;renderStats=function(){_rst();const h=V.querySelector(".heat");if(!h)return;const g=h.closest(".group"),t=g&&g.previousElementSibling;if(t&&t.tagName==="H3")t.textContent="Konzistence, poslední rok";g.innerHTML=hmHtml(53,true);const w=g.querySelector(".hmwrap");if(w)w.scrollLeft=w.scrollWidth;};}
+
+/* --- přepínač v Možnostech předmětu --- */
+{const _ro=renderOptions;renderOptions=function(){_ro();V.insertAdjacentHTML("beforeend",`<h3>Učení nových okruhů</h3><div class="group"><div class="cell"><div class="grow"><div class="t">Nejdřív teorie, pak karty</div><div class="small muted">Nové karty okruhu se ukážou až po předtestu, výcucu a kontrolních otázkách. Platí pro všechny předměty.</div></div><button class="switch" data-act="gate-tog" aria-pressed="${gateOn()}" aria-label="Nejdřív teorie"></button></div></div>`);};}
+
+/* ===== v18: vzhledy (4 cyberpunk motivy + kompaktní písmo), Vypiš z hlavy, Míchaný trénink ===== */
+const SKINS=[
+ {id:"neon",name:"Neon Grid",d:"Magenta a azurová, záře, mřížka",c:["#07070D","#FF2A6D","#05D9E8"],f:"Orbitron:wght@600;800&family=JetBrains+Mono:wght@400;600;700"},
+ {id:"term",name:"Ghost Terminal",d:"Fosforový terminál, čistě mono",c:["#020402","#39FF14","#C8FFC0"],f:"Share+Tech+Mono&family=IBM+Plex+Mono:wght@400;600;700"},
+ {id:"holo",name:"Holo Glass",d:"Tmavá modř, skleněné panely",c:["#0A0E1F","#9B7BFF","#3EE6C4"],f:"Space+Grotesk:wght@400;500;600;700"},
+ {id:"signal",name:"Signal Yellow",d:"Žlutá na černé, useknuté rohy",c:["#0B0B0B","#FCEE0A","#FF3B3B"],f:"Rajdhani:wght@500;600;700&family=Chakra+Petch:wght@400;500;600;700"},
+ {id:"ios",name:"Klasický",d:"Původní světlý / tmavý vzhled",c:["#F2F2F7","#0071E3","#30D158"],f:""}
+];
+{const st=document.createElement("style");st.id="skins";st.textContent=`
+/* kompaktnější písmo pro všechny vzhledy */
+html,body{font-size:15.5px}
+h1{font-size:28px}h3{font-size:17px;margin:22px 4px 8px}
+.card .q{font-size:20px}.card .a{font-size:15.5px}
+.btn.block{font-size:15px;min-height:48px;padding:13px}
+.hero b{font-size:34px}.legend b{font-size:21px}.rings{width:128px;height:128px}
+.cell{padding:10px 14px;min-height:46px}.nums{font-size:14px}
+.grades b{font-size:14.5px}.grades span{font-size:12px}.grades button{min-height:56px}
+/* společné pro cyber motivy */
+html:root[data-skin]:not([data-skin="ios"]){color-scheme:dark;--seg:var(--fill);--glow:transparent}
+html:root[data-skin]:not([data-skin="ios"]) h1{letter-spacing:.02em}
+html:root[data-skin]:not([data-skin="ios"]) h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);font-weight:600}
+html:root[data-skin]:not([data-skin="ios"]) .date,html:root[data-skin]:not([data-skin="ios"]) .card .eyebrow,html:root[data-skin]:not([data-skin="ios"]) .legend span,html:root[data-skin]:not([data-skin="ios"]) .hero span{text-transform:uppercase;letter-spacing:.14em;font-size:10.5px}
+html:root[data-skin]:not([data-skin="ios"]) .tabbar{background:color-mix(in srgb,var(--bg) 88%,transparent);border:1px solid var(--line);box-shadow:none}
+html:root[data-skin]:not([data-skin="ios"]) .tabbar button{text-transform:uppercase;letter-spacing:.08em;font-size:9px}
+html:root[data-skin]:not([data-skin="ios"]) .group,html:root[data-skin]:not([data-skin="ios"]) .today,html:root[data-skin]:not([data-skin="ios"]) .card,html:root[data-skin]:not([data-skin="ios"]) .exam,html:root[data-skin]:not([data-skin="ios"]) .thbox,html:root[data-skin]:not([data-skin="ios"]) .grades button,html:root[data-skin]:not([data-skin="ios"]) .dlg,html:root[data-skin]:not([data-skin="ios"]) .sheet{border:1px solid var(--line)}
+html:root[data-skin]:not([data-skin="ios"]) .btn.primary{text-transform:uppercase;letter-spacing:.12em;font-size:13px}
+html:root[data-skin]:not([data-skin="ios"]) .rings .tr{opacity:.14}
+/* NEON */
+html:root[data-skin="neon"]{--bg:#07070D;--surface:#0E0E1A;--ink:#E8F7FF;--muted:#8A93B8;--line:rgba(5,217,232,.24);--fill:rgba(5,217,232,.11);--fill2:rgba(5,217,232,.06);--accent:#FF2A6D;--accent-ink:#07070D;--accent-soft:rgba(255,42,109,.16);--good:#2EF2A0;--warn:#FFB020;--crit:#FF4D5E;--info:#05D9E8;--rn:#05D9E8;--rl:#FF2A6D;--rr:#2EF2A0;--card-sh:0 0 28px -8px rgba(255,42,109,.35);--font:"JetBrains Mono",ui-monospace,monospace;--round:"Orbitron","JetBrains Mono",monospace;--hm1:#FFE3EC;--hm2:#FF9DBA;--hm3:#FF5C8E;--hm4:#FF2A6D;--hm5:#B3003C}
+html:root[data-skin="neon"] body{background-image:linear-gradient(rgba(5,217,232,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(5,217,232,.05) 1px,transparent 1px);background-size:24px 24px}
+html:root[data-skin="neon"] h1,html:root[data-skin="neon"] h2{font-family:"Orbitron",var(--font);text-transform:uppercase;text-shadow:0 0 16px rgba(255,42,109,.5)}
+html:root[data-skin="neon"] .btn.primary{box-shadow:0 0 22px -4px rgba(255,42,109,.7)}
+html:root[data-skin="neon"] .group,html:root[data-skin="neon"] .card,html:root[data-skin="neon"] .today,html:root[data-skin="neon"] .thbox,html:root[data-skin="neon"] .exam,html:root[data-skin="neon"] .grades button,html:root[data-skin="neon"] .btn.block,html:root[data-skin="neon"] .thnext{border-radius:6px}
+/* TERMINAL */
+html:root[data-skin="term"]{--bg:#020402;--surface:#030803;--ink:#C8FFC0;--muted:#64B05B;--line:rgba(57,255,20,.32);--fill:rgba(57,255,20,.10);--fill2:rgba(57,255,20,.05);--accent:#39FF14;--accent-ink:#020402;--accent-soft:rgba(57,255,20,.13);--good:#39FF14;--warn:#FFD60A;--crit:#FF5A4D;--info:#6CF0FF;--rn:#6CF0FF;--rl:#FFD60A;--rr:#39FF14;--card-sh:none;--font:"IBM Plex Mono",ui-monospace,monospace;--round:"Share Tech Mono","IBM Plex Mono",monospace;--hm1:#1F4D1A;--hm2:#2E7A24;--hm3:#39B82B;--hm4:#39FF14;--hm5:#B6FF9E}
+html:root[data-skin="term"] h1,html:root[data-skin="term"] h2{font-family:"Share Tech Mono",var(--font);text-transform:uppercase}
+html:root[data-skin="term"] h1::before{content:"> ";color:var(--muted)}
+html:root[data-skin="term"] *{border-radius:0!important}
+html:root[data-skin="term"] .btn.primary{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+html:root[data-skin="term"] .btn.primary::before{content:"[ "}html:root[data-skin="term"] .btn.primary::after{content:" ]"}
+/* HOLO */
+html:root[data-skin="holo"]{--bg:#0A0E1F;--surface:rgba(255,255,255,.055);--ink:#EEF1FF;--muted:#97A0C8;--line:rgba(170,190,255,.16);--fill:rgba(170,190,255,.11);--fill2:rgba(170,190,255,.06);--accent:#9B7BFF;--accent-ink:#0A0E1F;--accent-soft:rgba(155,123,255,.18);--good:#3EE6C4;--warn:#FFC86B;--crit:#FF6B81;--info:#7FB2FF;--rn:#7FB2FF;--rl:#FFC86B;--rr:#3EE6C4;--card-sh:0 12px 40px -14px rgba(155,123,255,.45);--font:"Space Grotesk",system-ui,sans-serif;--round:"Space Grotesk",system-ui,sans-serif}
+html:root[data-skin="holo"] body{background:radial-gradient(900px 500px at 85% -10%,rgba(155,123,255,.18),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(62,230,196,.10),transparent 60%),#0A0E1F;background-attachment:fixed}
+html:root[data-skin="holo"] .group,html:root[data-skin="holo"] .card,html:root[data-skin="holo"] .today,html:root[data-skin="holo"] .thbox,html:root[data-skin="holo"] .tabbar{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+html:root[data-skin="holo"] .sheet,html:root[data-skin="holo"] .dlg{background:#111632}
+html:root[data-skin="holo"] h3,html:root[data-skin="holo"] .btn.primary{text-transform:none;letter-spacing:.04em}
+/* SIGNAL */
+html:root[data-skin="signal"]{--bg:#0B0B0B;--surface:#141414;--ink:#F4F4F0;--muted:#9A9A92;--line:rgba(252,238,10,.22);--fill:rgba(252,238,10,.10);--fill2:rgba(252,238,10,.05);--accent:#FCEE0A;--accent-ink:#0B0B0B;--accent-soft:rgba(252,238,10,.14);--good:#3DDC97;--warn:#FF9F1C;--crit:#FF3B3B;--info:#4FC3F7;--rn:#4FC3F7;--rl:#FF3B3B;--rr:#FCEE0A;--card-sh:none;--font:"Chakra Petch",system-ui,sans-serif;--round:"Rajdhani","Chakra Petch",sans-serif}
+html:root[data-skin="signal"] h1,html:root[data-skin="signal"] h2{font-family:"Rajdhani",var(--font);text-transform:uppercase;font-weight:700;letter-spacing:.04em}
+html:root[data-skin="signal"] *{border-radius:0!important}
+html:root[data-skin="signal"] .card,html:root[data-skin="signal"] .btn.block,html:root[data-skin="signal"] .today,html:root[data-skin="signal"] .thnext{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+html:root[data-skin="signal"] h3{color:var(--crit)}
+/* výběr vzhledu */
+.skins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.skin{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:14px;padding:0;overflow:hidden;cursor:pointer;text-align:left;font:inherit}
+.skin[aria-pressed="true"]{outline:2px solid var(--accent);outline-offset:2px}
+.skin .pv{height:74px;display:flex;align-items:flex-end;gap:6px;padding:10px}
+.skin .pv i{display:block;width:20px;height:20px;border-radius:4px}
+.skin .pv b{font-size:15px;margin-right:auto;letter-spacing:.04em}
+.skin .tx{padding:8px 10px 10px}.skin .tx div{font-weight:600;font-size:14px}.skin .tx span{font-size:12px;color:var(--muted)}
+/* míchaný trénink */
+.mixq{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--accent)}
+.rc{display:grid;gap:6px;margin-top:8px}.rc div{padding:8px 10px;border-radius:10px;background:var(--fill2);line-height:1.4}
+`;document.head.appendChild(st);}
+function loadSkinFont(sk){if(!sk||!sk.f||document.getElementById("sf-"+sk.id))return;const l=document.createElement("link");l.id="sf-"+sk.id;l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family="+sk.f+"&display=swap";document.head.appendChild(l);}
+function applySkin(){const id=S.skin||"ios",sk=SKINS.find(x=>x.id===id);document.documentElement.setAttribute("data-skin",id);loadSkinFont(sk);
+  document.querySelectorAll('meta[name="theme-color"]').forEach(m=>{if(id!=="ios")m.setAttribute("content",sk.c[0]);else m.setAttribute("content",m.getAttribute("media")&&m.getAttribute("media").includes("dark")?"#000000":"#F2F2F7");});}
+{const _at=applyTheme;applyTheme=function(){_at();applySkin();};}
+function skinsHtml(){return `<div class="skins">${SKINS.map(s=>`<button class="skin" data-act="skin" data-v="${s.id}" aria-pressed="${(S.skin||"ios")===s.id}"><div class="pv" style="background:${s.c[0]}"><b style="color:${s.c[1]};font-family:${s.id==="neon"?"Orbitron":s.id==="term"?"Share Tech Mono":s.id==="signal"?"Rajdhani":s.id==="holo"?"Space Grotesk":"inherit"}">${s.id==="ios"?"Aa":"DNES"}</b><i style="background:${s.c[1]}"></i><i style="background:${s.c[2]}"></i></div><div class="tx"><div>${s.name}</div><span>${s.d}</span></div></button>`).join("")}</div>`;}
+SKINS.forEach(s=>s.id!=="ios"&&loadSkinFont(s));
+A.skin=d=>{S.skin=d.v;S.skinSeen=1;save();applySkin();const ov=$("#skov");if(ov){ov.querySelectorAll(".skin").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===d.v));}else render();};
+A["skin-done"]=()=>{S.skinSeen=1;save();const ov=$("#skov");if(ov)ov.remove();document.body.style.overflow="";render();};
+function skinPicker(){if($("#skov"))return;const ov=document.createElement("div");ov.className="ov";ov.id="skov";
+  ov.innerHTML=`<div class="sheet" role="dialog" aria-modal="true" aria-label="Nový vzhled"><div class="shh"><span></span><h2>Nový vzhled</h2><button class="btn primary" data-act="skin-done">Hotovo</button></div><p class="small muted" style="margin:0 0 12px">Vyber si, jak má aplikace vypadat. Ťukni a hned uvidíš změnu, kdykoli to změníš v Nastavení.</p>${skinsHtml()}</div>`;
+  document.body.appendChild(ov);document.body.style.overflow="hidden";}
+{const _rm=renderMore;renderMore=function(){_rm();const g=V.querySelector('[data-act="theme"]');const grp=g&&g.closest(".group");if(grp){grp.insertAdjacentHTML("beforebegin",skinsHtml());if((S.skin||"ios")!=="ios"){grp.style.display="none";}}};}
+
+/* ===== Vypiš z hlavy: volné vybavování po výcucu ===== */
+async function thRecallEval(){
+  const txt=(($("#threc")||{}).value||"").trim();TH.recTxt=txt;if(txt.length<5){toast("Napiš aspoň pár bodů.");return;}
+  if(!SAMPLE){TH.rec={self:true};renderTheory();return;}
+  TH.recBusy=true;renderTheory();
+  const cs=thCards(TH.sid,TH.o);let pod="";for(const c of cs){const l="- "+plain(c.note.q)+" → "+plain(splitA(c.note.a)[0])+"\n";if(pod.length+l.length>12000)break;pod+=l;}
+  const prompt=`Jsi přísný, ale povzbudivý zkoušející. Student si právě přečetl výcuc okruhu „${okrTitle(TH.o)}“ a pak BEZ dívání napsal, co si pamatuje. Porovnej jeho text s podklady.
+Vrať jen JSON: {"skore":0-100,"ma":["co má správně, max 5 krátkých bodů"],"chybi":["nejdůležitější věci, které chybí, max 5 krátkých bodů, seřazeno podle důležitosti pro zkoušku"],"chyby":["věcné chyby nebo nepřesnosti v jeho textu, jen pokud jsou; jinak prázdné pole"],"tip":"jedna věta, na co se při čtení zaměřit"}
+Hodnoť obsah, ne pravopis ani styl. Česky, odborné termíny zachovej. Fakta ber jen z podkladů.
+
+PODKLADY:
+${pod}
+
+TEXT STUDENTA:
+${txt.slice(0,4000)}`;
+  try{const j=await aiJson(prompt);TH.rec=j;}catch(e){TH.rec={self:true,err:1};}
+  TH.recBusy=false;if(page==="theory")renderTheory();
+}
+function renderRecall(head){
+  const cs=thCards(TH.sid,TH.o).filter(c=>c.note.t!=="C"&&!/Osnova ústní/.test(c.note.q));
+  const L=(t,arr,col)=>arr&&arr.length?`<h4 style="color:${col}">${t}</h4><div class="rc">${arr.map(x=>`<div>${mdIn(x)}</div>`).join("")}</div>`:"";
+  let body;
+  if(TH.recBusy)body=`<p class="muted" style="margin:0">Porovnávám s podklady…</p>`;
+  else if(TH.rec&&!TH.rec.self){const r=TH.rec;body=`<div style="display:flex;align-items:baseline;gap:10px"><b style="font:700 34px var(--round);color:${r.skore>=70?"var(--good)":r.skore>=40?"var(--warn)":"var(--crit)"}">${Math.round(r.skore||0)} %</b><span class="muted small">vybavil sis z okruhu</span></div>${L("Máš správně",r.ma,"var(--good)")}${L("Chybí ti",r.chybi,"var(--warn)")}${L("Pozor, nepřesné",r.chyby,"var(--crit)")}${r.tip?`<p class="small muted" style="margin:12px 0 0">${mdIn(r.tip)}</p>`:""}`;}
+  else if(TH.rec&&TH.rec.self)body=`<p class="muted" style="margin:0 0 8px">${TH.rec.err?"AI teď nejde, porovnej sám.":"Porovnej sám:"} co z toho jsi zmínil?</p><div class="rc">${cs.slice(0,14).map(c=>`<div>${c.note.q}</div>`).join("")}</div><p class="small muted" style="margin:10px 0 0">Tvůj text: ${esc(TH.recTxt||"")}</p>`;
+  else body=`<p class="muted" style="margin:0 0 4px;line-height:1.45">Výcuc je schovaný. Napiš z hlavy všechno, co si z okruhu pamatuješ – stačí body a klíčová slova. Vybavování z paměti je to, co opravdu ukládá.</p><textarea class="tht" id="threc" style="min-height:150px" placeholder="např. definice…, příčiny…, dg.…, léčba…">${esc(TH.recTxt||"")}</textarea>`;
+  V.innerHTML=head+`<div class="thbox"><h4>3 · Vypiš z hlavy</h4>${body}</div>
+  ${TH.rec||TH.recBusy?`<div class="row"><button class="btn" style="flex:1;white-space:nowrap" data-act="th-step" data-v="1">Výcuc</button><button class="btn primary" style="flex:2;white-space:nowrap" data-act="th-step" data-v="3" ${TH.recBusy?"disabled":""}>Kontrolní otázky</button></div>`
+  :`<button class="btn primary block" data-act="th-rec">${SAMPLE?"Vyhodnotit":"Porovnat"}</button><button class="btn ghost block" style="margin-top:8px" data-act="th-step" data-v="3">Přeskočit</button>`}`;
+}
+/* přečíslování kroků teorie: 0 předtest, 1 výcuc, 2 vypiš z hlavy, 3 kontrolní otázky, 4 výsledek */
+{const _rt=renderTheory;renderTheory=function(){
+  if(!TH)return _rt();
+  const real=TH.step;
+  if(real===2){const su=subjOf(TH.sid),cs=thCards(TH.sid,TH.o);
+    const head=`<div class="topbar"><button class="back" data-act="th-exit">‹ ${esc(su?su.name:"Zpět")}</button></div><div class="small muted" style="margin-top:6px">Nový okruh · ${cs.length} karet</div><h1 style="margin-top:2px">${esc(okrTitle(TH.o))}</h1>${thSteps()}`;
+    return renderRecall(head);}
+  /* původní renderer zná kroky 0,1,2(otázky),3(výsledek) */
+  TH._r=real;TH.step=real>=3?real-1:real;
+  try{_rt();}finally{TH.step=real;TH._r=null;}
+  /* tlačítko „Mám přečteno“ má vést na Vypiš z hlavy */
+  if(real===1){const b=V.querySelector('[data-act="th-step"][data-v="2"]');if(b)b.textContent="Mám přečteno · vypiš z hlavy";}
+  if(real===4){/* výsledek – nic */}
+};}
+thSteps=function(){const s=TH._r!=null?TH._r:TH.step;return `<div class="thsteps">${[0,1,2,3,4].map(i=>`<i class="${i<=s?"on":""}"></i>`).join("")}</div>`;};
+A["th-step"]=d=>{const v=+d.v;TH.step=v;TH.ci=0;TH.shown=false;if(v===3)TH.res=[];if(v===2){TH.rec=null;}renderTheory();window.scrollTo(0,0);};
+A["th-rec"]=()=>thRecallEval();
+A["th-rate"]=d=>{TH.res.push(+d.v);TH.ci++;TH.shown=false;if(TH.ci>=TH.chk.length)TH.step=4;renderTheory();window.scrollTo(0,0);};
+A["th-show"]=()=>{TH.shown=true;renderTheory();};
+{const _r=A["th-retry"];A["th-retry"]=()=>{_r();TH.step=1;TH.rec=null;TH.recTxt="";renderTheory();};}
+/* renderer kroku 2 (otázky) v původním kódu při TH.ci>=len přepne na 3 → pro nás 4 */
+{const _rt2=renderTheory;renderTheory=function(){if(TH&&TH.step===3&&TH.ci>=TH.chk.length)TH.step=4;return _rt2();};}
+
+/* ===== Míchaný trénink (interleaving) ===== */
+let MIX=null;
+function mixPool(){
+  const subs=new Set(trackSubjs().map(s=>s.id)),by={};
+  for(const c of CARDS){if(!subs.has(c.subj)||S.off[c.note.o]||c.note.t==="C")continue;const st=stOf(c);if(st.susp||st.s==="new")continue;
+    const k=c.subj+"|"+c.note.o;(by[k]=by[k]||[]).push(c);}
+  return by;
+}
+function mixAvail(){return Object.keys(mixPool()).length;}
+function mixStart(n){
+  const by=mixPool(),keys=shufl(Object.keys(by));if(keys.length<2){toast("Míchaný trénink potřebuje aspoň 2 rozjeté okruhy.");return;}
+  const td=dayNum(Date.now()),score=c=>{const s=stOf(c);const due=s.s==="review"?s.due-td:-1;return due+Math.random()*3-(s.lapses||0);};
+  Object.values(by).forEach(a=>a.sort((x,y)=>score(x)-score(y)));
+  const out=[];let i=0;while(out.length<n&&keys.some(k=>by[k].length)){const k=keys[i%keys.length];if(by[k].length)out.push(by[k].shift());i++;}
+  for(let j=1;j<out.length;j++){if(out[j].note.o===out[j-1].note.o&&j+1<out.length){[out[j],out[j+1]]=[out[j+1],out[j]];}}
+  MIX={q:out,i:0,shown:false,guess:"",res:[]};tab="study";page="mix";render();window.scrollTo(0,0);
+}
+function renderMix(){
+  if(!MIX){page="home";return renderHome();}
+  const head=`<div class="topbar"><button class="back" data-act="mix-exit">‹ Dnes</button><span class="small muted" style="margin-left:auto">${Math.min(MIX.i+1,MIX.q.length)}/${MIX.q.length}</span></div>`;
+  if(MIX.i>=MIX.q.length){
+    const ok=MIX.res.filter(r=>r.g>=3).length,tp=MIX.res.filter(r=>r.topic).length,bad={};
+    MIX.res.filter(r=>r.g<3).forEach(r=>{const k=r.c.subj+"|"+r.c.note.o;bad[k]=(bad[k]||0)+1;});
+    const weak=Object.entries(bad).sort((a,b)=>b[1]-a[1]).slice(0,4);
+    S.mixH=(S.mixH||[]).concat([[Date.now(),MIX.q.length,ok,tp]]).slice(-60);save();
+    V.innerHTML=head+`<h1>Míchaný trénink</h1><div class="group"><div class="hero" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="r"><b>${ok}/${MIX.q.length}</b><span>věděl jsem</span></div><div class="n"><b>${tp}/${MIX.q.length}</b><span>poznal jsem okruh</span></div></div></div>
+    ${weak.length?`<h3>Pletou se ti</h3><div class="group">${weak.map(([k,n])=>{const [sid,o]=k.split("|");return `<button class="cell" data-act="th-open" data-sid="${esc(sid)}" data-o="${o}"><div class="grow"><div class="t">${esc(okrTitle(+o))}</div><div class="small muted">${n}× nevěděl · zopakovat teorii</div></div><span class="chev">›</span></button>`;}).join("")}</div>`:""}
+    <p class="small muted" style="margin:12px 4px">Proč míchat: u zkoušky nevíš, ze kterého okruhu otázka je. Trénink, kde musíš nejdřív poznat téma, zlepšuje rozlišování podobných diagnóz víc než učení po blocích.</p>
+    <div class="row"><button class="btn" style="flex:1" data-act="mix-exit">Hotovo</button><button class="btn primary" style="flex:1" data-act="mix-go" data-n="${MIX.q.length}">Další kolo</button></div>`;return;}
+  const c=MIX.q[MIX.i],n=c.note,su=subjOf(c.subj);
+  V.innerHTML=head+`<div class="card"><div class="eyebrow"><span class="mixq">${MIX.shown?esc((su?su.name+" · ":"")+okrTitle(n.o)):"Okruh ? · poznáš, odkud to je?"}</span></div><div class="q">${n.q}</div>
+  ${MIX.shown?`<div class="a">${n.a}</div>`:`<input type="text" id="mixg" placeholder="Tipni okruh / diagnózu (nepovinné)" style="width:100%;font:15px var(--font);background:var(--fill);border:0;border-radius:10px;padding:10px 12px;color:var(--ink)" value="${esc(MIX.guess)}">`}</div>
+  ${MIX.shown?`<p class="small muted" style="margin:12px 4px 6px">Poznal jsi okruh? <button class="chip ${MIX.topic?"g":""}" style="border:0;cursor:pointer" data-act="mix-topic">${MIX.topic?"✓ ano":"označit ano"}</button></p>
+  <div class="grades">${[1,2,3,4].map(g=>`<button class="g${g}" data-act="mix-grade" data-g="${g}"><b>${["Znovu","Těžké","Dobře","Snadné"][g-1]}</b><span>${g===1?"nevěděl":g===2?"s obtížemi":g===3?"věděl":"hned"}</span></button>`).join("")}</div>
+  <p class="small muted" style="margin:8px 4px">Karty, které jsou dnes na řadě, se tím rovnou zopakují.</p>`
+  :`<button class="btn primary block" style="margin-top:12px" data-act="mix-show">Ukázat odpověď</button>`}`;
+  const g=$("#mixg");if(g)g.oninput=()=>{MIX.guess=g.value;};
+}
+{const _rs=renderStudyTab;renderStudyTab=function(){if(page==="mix")return renderMix();return _rs();};}
+Object.assign(A,{
+  "mix-go":d=>mixStart(+d.n||20),
+  "mix-exit":()=>{MIX=null;page="home";render();window.scrollTo(0,0);},
+  "mix-show":()=>{MIX.shown=true;MIX.topic=false;renderMix();},
+  "mix-topic":()=>{MIX.topic=!MIX.topic;renderMix();},
+  "mix-grade":d=>{const g=+d.g,c=MIX.q[MIX.i],st=stOf(c),td=dayNum(Date.now());
+    if((st.s==="review"&&st.due<=td)||((st.s==="learn"||st.s==="relearn")&&st.due<=Date.now()))applyGrade(c,g,c.subj);
+    MIX.res.push({c,g,topic:MIX.topic});MIX.i++;MIX.shown=false;MIX.guess="";renderMix();window.scrollTo(0,0);}
+});
+/* vstup na Dnes */
+{const _rh=renderHome;renderHome=function(){_rh();
+  const hm=[...V.querySelectorAll("h3")].find(h=>h.textContent==="Konzistence");const n=mixAvail();
+  if(hm&&n>=2)hm.insertAdjacentHTML("beforebegin",`<button class="cell thnext" style="width:100%;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;align-items:center" data-act="mix-go" data-n="20"><div class="grow"><div class="small muted">Jak u zkoušky</div><div class="t">Míchaný trénink</div><div class="small muted">20 otázek napříč ${n} okruhy, nejdřív poznej téma</div></div><span class="chev">›</span></button>`);
+  if(!S.skinSeen)setTimeout(skinPicker,250);
+};}
+
+/* ===== výcuc nahlas ===== */
+let thSpeaking=false;
+function thSpeakText(j){const cl=s=>String(s||"").replace(/\*\*/g,"").replace(/[()]/g,", ").replace(/→/g," vede k ").replace(/≥/g," alespoň ").replace(/≤/g," nejvýš ").replace(/%/g," procent").replace(/\s+/g," ").trim();
+  const out=[cl(okrTitle(TH.o))+".",cl(j.intro)];(j.sekce||[]).forEach(s=>{out.push("A teď "+cl(s.h).toLowerCase()+".");(s.b||[]).forEach(b=>out.push(cl(b)+"."));});
+  if((j.zasady||[]).length){out.push("Zásady, které musíš umět.");j.zasady.forEach(b=>out.push(cl(b)+"."));}
+  if((j.pasti||[]).length){out.push("A na co si dát pozor u zkoušky.");j.pasti.forEach(b=>out.push(cl(b)+"."));}
+  return out.filter(Boolean);}
+A["th-tts"]=()=>{if(!TTS||!TH||!TH.ai)return;try{if(thSpeaking){TTS.stop();thSpeaking=false;}else{TTS.speak(thSpeakText(TH.ai).map(t=>({text:t,language:"cs",rate:1.1})));thSpeaking=true;}}catch(e){toast("Přehrávání teď nejde.");thSpeaking=false;}renderTheory();};
+{const _rt3=renderTheory;renderTheory=function(){_rt3();if(TH&&TH.step===1&&TH.ai&&TTS){const b=V.querySelector('[data-act="th-ai-re"]');if(b)b.insertAdjacentHTML("beforebegin",`<button class="btn ghost" style="min-height:30px;padding:4px 10px;font-size:13px;margin-left:auto;white-space:nowrap" data-act="th-tts">${thSpeaking?"■ Zastavit":"▶ Poslechnout"}</button>`);}};}
+{const _ex=A["th-exit"];A["th-exit"]=()=>{if(thSpeaking){try{TTS.stop();}catch(e){}thSpeaking=false;}_ex();};}
+
+/* ===== v19: optimalizace FSRS podle vlastní historie (jako „Optimize“ v Anki) ===== */
+const FW0=FW.slice();
+const FBND=[[.01,100],[.01,100],[.01,100],[.01,100],[1,10],[.001,4],[.001,4],[.001,.75],[0,4.5],[0,.8],[.001,3.5],[.001,5],[.001,.25],[.001,.9],[0,4],[0,1],[1,6],[0,2],[0,2]];
+let _fwStamp=null;
+function syncFW(){const w=S&&Array.isArray(S.fsrsW)&&S.fsrsW.length===19?S.fsrsW:FW0,st=w===FW0?"0":w.join(",");if(st===_fwStamp)return;for(let i=0;i<19;i++)FW[i]=w[i];_fwStamp=st;}
+{const _ns=nextState;nextState=function(st,g,P,now){syncFW();return _ns(st,g,P,now);};}
+function fsrsSeqs(){
+  const by={};for(const r of (S.rev||[])){(by[r[1]]=by[r[1]]||[]).push(r);}
+  const seqs=[];for(const id in by){const a=by[id].sort((x,y)=>x[0]-y[0]);
+    /* sekvence musí začínat první odpovědí na novou kartu */
+    const k=a.findIndex(r=>r[3]===0);if(k<0)continue;const s=a.slice(k).map(r=>[dayNum(r[0]),r[2]]);if(s.length>=2)seqs.push(s);}
+  return seqs;
+}
+function fsrsLoss(w,seqs){
+  const F=19/81,R=(t,s)=>Math.pow(1+F*t/s,-.5),cl=d=>Math.min(10,Math.max(1,d)),D0=g=>w[4]-Math.exp(w[5]*(g-1))+1;
+  const ND=(D,g)=>{const dd=D-w[6]*(g-3)*(10-D)/9;return cl(w[7]*D0(4)+(1-w[7])*dd);};
+  let L=0,n=0;
+  for(const q of seqs){let s=Math.max(.01,w[q[0][1]-1]),D=cl(D0(q[0][1])),last=q[0][0];
+    for(let i=1;i<q.length;i++){const [day,g]=q[i],t=day-last;
+      if(t<=0){s=Math.max(.01,s*Math.exp(w[17]*(g-3+w[18])));D=ND(D,g);continue;}
+      let r=R(t,s);r=Math.min(.9999,Math.max(.0001,r));const y=g>1?1:0;L-=y?Math.log(r):Math.log(1-r);n++;
+      if(g===1)s=Math.min(s,Math.max(.01,w[11]*Math.pow(D,-w[12])*(Math.pow(s+1,w[13])-1)*Math.exp(w[14]*(1-r))));
+      else s=s*(1+Math.exp(w[8])*(11-D)*Math.pow(s,-w[9])*(Math.exp(w[10]*(1-r))-1)*(g===2?w[15]:1)*(g===4?w[16]:1));
+      s=Math.min(36500,Math.max(.01,s));D=ND(D,g);last=day;}}
+  return {L:n?L/n:0,n};
+}
+let OPT=null;
+async function fsrsOptimize(){
+  if(OPT&&OPT.busy)return;const seqs=fsrsSeqs(),base=fsrsLoss(FW0,seqs);
+  if(base.n<200){OPT={err:"Zatím málo opakování po delší pauze ("+base.n+"). Vrať se, až bude aspoň 200."};renderOptions();return;}
+  OPT={busy:true,it:0,base:base.L,n:base.n};renderOptions();
+  const sc=FW0.map(v=>Math.max(.1,Math.abs(v))),lam=0.02*Math.min(1,1000/base.n);
+  let x=FW0.map((v,i)=>v/sc[i]);const x0=x.slice(),m=x.map(()=>0),v2=x.map(()=>0),b1=.9,b2=.999,lr=.03,IT=120;
+  const toW=x=>x.map((v,i)=>Math.min(FBND[i][1],Math.max(FBND[i][0],v*sc[i])));
+  const f=x=>fsrsLoss(toW(x),seqs).L+lam*x.reduce((a,v,i)=>a+(v-x0[i])**2,0);
+  let best=x.slice(),bestF=f(x);
+  for(let it=1;it<=IT;it++){
+    const g=x.map((_,i)=>{const h=1e-3,a=x.slice(),b=x.slice();a[i]+=h;b[i]-=h;return (f(a)-f(b))/(2*h);});
+    for(let i=0;i<19;i++){m[i]=b1*m[i]+(1-b1)*g[i];v2[i]=b2*v2[i]+(1-b2)*g[i]*g[i];x[i]-=lr*(m[i]/(1-b1**it))/(Math.sqrt(v2[i]/(1-b2**it))+1e-8);}
+    x=toW(x).map((v,i)=>v/sc[i]);const fx=f(x);if(fx<bestF){bestF=fx;best=x.slice();}
+    if(it%5===0){OPT.it=it;OPT.pct=Math.round(it/IT*100);const e=$("#optp");if(e)e.style.width=OPT.pct+"%";await new Promise(r=>setTimeout(r,0));}
+  }
+  const w=toW(best),nl=fsrsLoss(w,seqs).L,cur=fsrsLoss(Array.isArray(S.fsrsW)?S.fsrsW:FW0,seqs).L;
+  OPT={done:true,w,base:OPT.base,cur,nl,n:base.n,gain:Math.round((1-nl/OPT.base)*1000)/10};
+  if(page==="options")renderOptions();
+}
+Object.assign(A,{
+  "fsrs-opt":()=>fsrsOptimize(),
+  "fsrs-dismiss":()=>{OPT=null;renderOptions();},
+  "fsrs-apply":()=>{if(!OPT||!OPT.w)return;S.fsrsW=OPT.w.map(v=>Math.round(v*1e5)/1e5);S.fsrsWd=Date.now();save();syncFW();OPT=null;toast("Parametry FSRS jsou teď vyladěné na tebe.");renderOptions();},
+  "fsrs-reset":()=>{delete S.fsrsW;delete S.fsrsWd;save();syncFW();OPT=null;toast("Vráceny výchozí parametry FSRS.");renderOptions();}
+});
+{const _ro=renderOptions;renderOptions=function(){_ro();
+  const t=[...V.querySelectorAll(".cell .t")].find(e=>e.textContent==="Optimalizace podle tvé paměti");const grp=t&&t.closest(".group");if(!grp)return;
+  const n=(S.rev||[]).length,own=Array.isArray(S.fsrsW);
+  let body;
+  if(OPT&&OPT.busy)body=`<div class="small muted">Ladím parametry podle ${OPT.n} tvých opakování…</div><div class="meter"><i id="optp" style="width:${OPT.pct||0}%;background:var(--accent)"></i></div>`;
+  else if(OPT&&OPT.err)body=`<div class="small muted">${esc(OPT.err)}</div>`;
+  else if(OPT&&OPT.done)body=OPT.nl<OPT.cur*0.995?`<div class="small muted">Model teď předpovídá tvoje zapomínání o <b>${String(OPT.gain).replace(".",",")} %</b> přesněji (log loss ${OPT.base.toFixed(3)} → ${OPT.nl.toFixed(3)}, ${OPT.n} opakování). Intervaly budou sedět tvé paměti, takže méně zbytečných opakování.</div><div class="row" style="margin-top:8px"><button class="btn primary" data-act="fsrs-apply">Použít</button><button class="btn ghost" data-act="fsrs-dismiss">Teď ne</button></div>`
+      :`<div class="small muted">Výchozí parametry ti sedí dobře, změna by nic nezlepšila. Zkus to znovu za pár týdnů.</div>`;
+  else body=`<div class="small muted">${own?`Používáš parametry vyladěné ${new Date(S.fsrsWd||Date.now()).toLocaleDateString("cs-CZ")}. `:""}${n>=1000?"Historie stačí, můžeš vyladit FSRS přesně na sebe – jako „Optimize“ v Anki.":`Máš ${n} hodnocení. Spolehlivé vyladění chce aspoň 1000, zkusit to jde už teď.`}</div><div class="meter"><i style="width:${Math.min(100,n/1000*100)}%;background:var(--accent)"></i></div><div class="row" style="margin-top:8px"><button class="btn ${n>=1000?"primary":""}" data-act="fsrs-opt" ${n<300?"disabled":""}>Optimalizovat</button>${own?`<button class="btn ghost" data-act="fsrs-reset">Vrátit výchozí</button>`:""}</div>`;
+  const np=grp.nextElementSibling;if(np&&np.tagName==="P"&&own)np.textContent="Platí parametry FSRS vyladěné podle tvé historie. Kdyby se ti intervaly nezdály, vrať výchozí.";
+  grp.innerHTML=`<div class="cell" style="display:block"><div class="t" style="margin-bottom:4px">Optimalizace podle tvé paměti</div>${body}</div>`;
+};}
+
 /* ================= START ================= */
 S=loadS();S.off=S.off||{};S.mcq=S.mcq||{};S.cases=S.cases||{};S.weak=S.weak||{};S.fav=S.fav||{};S.custom=S.custom||[];S.secN=S.secN||0;S.subjects=(S.subjects||[]).filter(x=>x.id!=="lib-med-6-vnitrni-lekarstvi");(window.LIBSUBJ||[]).forEach(d=>{if(!S.subjects.some(x=>x.id===d.id))S.subjects.push({id:d.id,name:d.name,preset:"p2",track:d.track,year:d.year,builtin:true});});if(window.VET&&!window.VET_MERGED){CARDS_DATA.push(...window.VET);window.VET_MERGED=1;}buildCards();buildOkr();
 if(!S.subjects||!S.presets)S=Object.assign(newState(),S);
 if(!S.fsrsV){for(const k in S.presets){S.presets[k].algo="fsrs";S.presets[k].ret=S.presets[k].ret||90;}S.fsrsV=1;S.rev=S.rev||[];save();}
-ensureVet();mergeGen();sub="interna";applyTheme();render();initCaps();
+ensureVet();mergeGen();sub="interna";applyTheme();thMigrate();render();initCaps();
 </script>
-<script src="pwa.js?v=202612052240"></script>
+<script src="pwa.js?v=202612181658"></script>
 </body>
 </html>
