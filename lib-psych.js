@@ -146,7 +146,7 @@ L(17,"A17 Simulace, agravace, disimulace",[
 L(18,"A18 Laboratorní vyšetřovací metody v psychiatrii",[
 ["Které laboratorní vyšetření patří k **první epizodě psychózy**?","KO, ionty, glykemie, jaterní a renální testy, **TSH**, B12/folát, **toxikologie**, syfilis, HIV, případně likvor a autoprotilátky (NMDA)."],
 ["Jaké vyšetření je nutné před a během **lithia**?","**Hladina lithia** (terapeuticky 0,6–1,0 mmol/l, 12 h po dávce), **TSH, kreatinin/eGFR**, ionty, EKG, u žen těhotenský test."],
-["Co sledovat u **klozapinu**?","**Krevní obraz (neutrofily)** – riziko agranulocytózy; týdně první měsíce, pak méně často."],
+["Co sledovat u **klozapinu**?","**Neutrofily (ANC)** – riziko agranulocytózy: týdně **18 týdnů**, pak měsíčně do konce 1. roku, dál po 12 týdnech (EMA/SÚKL 2025)."],
 ["Co sledovat u **valproátu a karbamazepinu**?","Hladiny, KO, jaterní testy, **Na⁺ (karbamazepin – hyponatremie)**; valproát – amoniak, teratogenita."],
 ["Jaké metabolické parametry hlídat u antipsychotik?","**Váha, obvod pasu, glykemie, lipidy, TK**, prolaktin, EKG (QTc)."],
 ["K čemu je **terapeutické monitorování hladin (TDM)** u antidepresiv a antipsychotik?","Ověření adherence, při nežádoucích účincích, neúčinnosti a **interakcích**."]

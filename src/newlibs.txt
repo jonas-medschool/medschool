@@ -1,2 +1,2 @@
-lib-psych.js lib-pato.js lib-pfy-a.js lib-pfy-b.js lib-mikro.js lib-fyzio.js lib-neuro.js lib-radio.js lib-bioch.js lib-histo.js lib-anat.js lib-socko.js lib-gyn.js mcq-gyn.js mcq-pedi.js mcq-chir.js
+lib-psych.js lib-pato.js lib-pfy-a.js lib-pfy-b.js lib-mikro.js lib-fyzio.js lib-neuro.js lib-radio.js lib-bioch.js lib-histo.js lib-anat.js lib-socko.js lib-gyn.js mcq-gyn.js mcq-pedi.js mcq-chir.js mcq-neuro.js mcq-psych.js mcq-farma.js
 med-cards.js cases2.js radio-db.js rad-idx.js

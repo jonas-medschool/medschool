@@ -118,7 +118,7 @@ L(15,"O15 Šestinedělí a kojení",[
 ["Jak dlouho trvá **šestinedělí** (puerperium)?","**6 týdnů** po porodu – involuce dělohy a návrat organismu do stavu před těhotenstvím."],
 ["Jak se mění **očistky** (lochia)?","**Krvavé** (1.–4. den) → **serózní** (do ~2. týdne) → **bílé** (do 4.–6. týdne)."],
 ["Jak probíhá **involuce dělohy**?","1. den fundus u **pupku**, pak klesá ~1 cm denně, kolem **10. dne** za symfýzou, do 6 týdnů normální velikost."],
-["Co je **puerperální mastitida** a jak ji léčit?","Zánět prsu (nejčastěji **S. aureus**); **pokračovat v kojení**/odsávání, NSAID, při trvání > 12–24 h ATB (**flukloxacilin, cefalosporin I**)."],
+["Co je **puerperální mastitida** a jak ji léčit?","Zánět prsu (nejčastěji **S. aureus**); **pokračovat v kojení** podle potřeby dítěte (bez nadměrného odsávání), chlad, NSAID, při trvání > 24 h nebo celkových příznacích ATB (**flukloxacilin, cefalosporin I**)."],
 ["Jaké jsou **kontraindikace kojení** v ČR?","Matka: **HIV**, HTLV, aktivní neléčená **TBC**, **herpes na prsu**, některé léky (cytostatika, radiofarmaka), drogy; dítě: **galaktosemie**.§Hepatitida B (s imunizací dítěte) a C kojení nebrání."],
 ["Proč má kolostrum velký imunologický význam?","Vysoký obsah **sIgA**, laktoferinu, leukocytů a oligosacharidů – ochrana sliznic střeva."],
 ["Co je **poporodní deprese** a čím se liší od blues?","**Baby blues** = přechodná labilita 3.–10. den; **deprese** trvá > 2 týdny, poruší fungování – screening **EPDS**, léčba psychoterapie / SSRI (sertralin kompatibilní s kojením)."]
@@ -205,7 +205,7 @@ L(25,"O25 Infertilita a asistovaná reprodukce",[
 ]);
 L(26,"O26 Záněty zevního genitálu a pochvy",[
 ["Jaká jsou **Amselova kritéria** bakteriální vaginózy?","3 ze 4: homogenní šedobílý výtok, **pH > 4,5**, **rybí zápach** po KOH (whiff test), **clue cells**."],
-["Jak se léčí **bakteriální vaginóza**?","**Metronidazol 500 mg 2× denně 7 dní** p.o. (nebo vaginálně metronidazol/klindamycin); partner se neléčí."],
+["Jak se léčí **bakteriální vaginóza**?","**Metronidazol 500 mg 2× denně 7 dní** p.o. (nebo vaginálně metronidazol/klindamycin); u **recidiv** zvážit současnou léčbu partnera (ACOG 2025)."],
 ["Jak se projeví a léčí **vulvovaginální kandidóza**?","Svědění, **tvarohovitý** výtok, pH normální (< 4,5); **klotrimazol** vaginálně nebo **flukonazol 150 mg** p.o. jednorázově."],
 ["Jak se projeví a léčí **trichomoniáza**?","Zpěněný **žlutozelený** výtok, **jahodový čípek**, pH > 4,5; **metronidazol 500 mg 2× denně 7 dní** a **léčba partnera**."],
 ["Co je **bartholinitida** a jak se léčí?","Zánět Bartholiniho žlázy s absces nebo cystou; **incize a marsupializace** (nebo Word katétr), ATB dle kultivace."],
@@ -269,7 +269,7 @@ L(33,"O33 Těhotenská cukrovka a Rh-izoimunizace",[
 ]);
 L(34,"O34 Předčasný porod a infekce GBS",[
 ["Jak se predikuje riziko předčasného porodu?","**Délka čípku** na TVUZ (< 25 mm před 24. týdnem), **fetální fibronektin**, anamnéza předčasného porodu."],
-["Co se podává při hrozícím předčasném porodu?","**Kortikoidy** (betametazon 2 × 12 mg i.m. po 24 h) 24+0–34+0, **tokolýza** (atosiban, nifedipin) na 48 h, **MgSO4** < 32. týden (neuroprotekce), ATB u PPROM."],
+["Co se podává při hrozícím předčasném porodu?","**Kortikoidy** (betametazon 2 × 12 mg i.m. po 24 h) 24+0–34+6, **tokolýza** (atosiban, nifedipin) na 48 h, **MgSO4** < 32. týden (neuroprotekce), ATB u PPROM."],
 ["Jak se předchází **progesteronem** předčasnému porodu?","**Vaginální progesteron** u žen se **zkráceným čípkem** nebo anamnézou předčasného porodu."],
 ["Kdy a jak se provádí screening **GBS**?","Výtěr z **pochvy a rekta** v **35.–37. týdnu**; při pozitivitě **intrapartální ATB** (penicilin G nebo ampicilin)."]
 ]);
