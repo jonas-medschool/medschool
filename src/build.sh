@@ -8,7 +8,7 @@ s=open('index.orig.html').read();m='/* ================= START =================
 s=s.replace(m,'\n'.join(open(f).read() for f in mods)+'\n'+m).replace('applyTheme();render();initCaps();','applyTheme();thMigrate();render();initCaps();')
 open('index.html','w').write(s)
 P
-cp teorie-*.js $(cat newlibs.txt) radio-db.js med-cards.js rad-idx.js cases2.js ekg.js interna-A.js interna-B.js /home/claude/medschool/ 2>/dev/null || true
+cp teorie-*.js lib-*.js mcq-*.js $(cat newlibs.txt) radio-db.js med-cards.js rad-idx.js cases2.js ekg.js interna-A.js interna-B.js /home/claude/medschool/ 2>/dev/null || true
 python3 - <<'P'
 # PWA: verze každého souboru = otisk obsahu, telefon stahuje jen to, co se změnilo
 import re,glob,os,hashlib,json

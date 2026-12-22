@@ -307,7 +307,7 @@ window.internaAdd(6107,P+"107: Antikoagulační terapie – principy, postup př
 ["Výkony **bez přerušení** antikoagulace.","**Extrakce zubu, katarakta**, malé kožní výkony, endoskopie bez biopsie – případně jen vynechat ranní dávku DOAC."],
 ["**Restart DOAC** po výkonu.","Nízké riziko krvácení **po 6–24 h**, vysoké **po 48–72 h**."],
 ["**Reverze warfarinu**.","Neodkladně: **4F-PCC (protrombinový komplex) + vitamin K 5–10 mg i. v.**; nekrvácející vysoké INR: vynechat dávku ± vitamin K p. o."],
-["**Reverze DOAC**.","**Dabigatran – idarucizumab**; **inhibitory Xa – andexanet alfa** (nebo PCC); dialýza odstraní dabigatran."],
+["**Reverze DOAC**.","**Dabigatran – idarucizumab**; **inhibitory Xa – PCC**, případně andexanet alfa (v USA od 12/2025 stažen); dialýza odstraní dabigatran."],
 ["**Protamin**.","Neutralizuje **UFH plně**, **LMWH jen částečně (~ 60 %)**; fondaparinux neovlivní."],
 ["**HIT** – heparinem indukovaná trombocytopenie.","Pokles Tr **> 50 % za 5–10 dní** + **trombózy**; **4T skóre**, protilátky anti-PF4/heparin; **ihned vysadit heparin** a přejít na **argatroban/fondaparinux/DOAC**."],
 ["**DOAC kontraindikace**.","**Mechanické chlopně, těhotenství a kojení**, těžká renální insuficience (CrCl < 15; dabigatran < 30), triple-positive APS."],

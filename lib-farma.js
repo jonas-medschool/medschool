@@ -766,7 +766,7 @@ window.libAdd(S,10070,P+"70 Antikoagulancia",[
 ["**DOAC** – přehled.","**Dabigatran** (anti-IIa, 80 % renálně), **rivaroxaban, apixaban, edoxaban** (anti-Xa)."],
 ["**DOAC** – kontraindikace.","**Mechanické chlopně, středně těžká–těžká mitrální stenóza**, těhotenství, triple-positive APS, těžká CKD."],
 ["Dávkování **apixabanu** u FS – redukce.","**2,5 mg 2× denně** při **2 ze 3**: věk ≥ 80, hmotnost ≤ 60 kg, kreatinin ≥ 133 µmol/l."],
-["**Antidota** antikoagulancií.","**Protamin** (heparin), **vitamin K + PCC** (warfarin), **idarucizumab** (dabigatran), **andexanet alfa** / PCC (inhibitory Xa)."],
+["**Antidota** antikoagulancií.","**Protamin** (heparin), **vitamin K + PCC** (warfarin), **idarucizumab** (dabigatran), **PCC** / andexanet alfa (inhibitory Xa; andexanet v USA od 12/2025 stažen)."],
 ["**HIT** – léčba.","Vysadit všechny hepariny → **argatroban**, fondaparinux nebo DOAC; **ne warfarin** v akutní fázi."],
 ["**Abelacimab a asundexian**.","Inhibitory **faktoru XI** – nová třída ve vývoji s menším rizikem krvácení.","d"],
 ]);
@@ -777,7 +777,7 @@ window.libAdd(S,10071,P+"71 Antiagregancia, fibrinolytika, hemostatika",[
 ["Vysazení **antiagregancií** před operací.","**Klopidogrel a tikagrelor 5 dní, prasugrel 7 dní**; ASA většinou ponechat (mimo neurochirurgii)."],
 ["**Inhibitory GP IIb/IIIa**.","**Eptifibatid, tirofiban** – bail-out při PCI (trombus)."],
 ["**Fibrinolytika**.","**Alteplasa, tenekteplasa** – aktivace plazminogenu: **iCMP**, masivní PE, STEMI (pokud PCI nedostupná do 120 min)."],
-["**Tenekteplasa** u CMP.","Bolus **0,25 mg/kg** (max 25 mg) – rovnocenná/preferovaná alternativa alteplasy (ESO 2023).","d"],
+["**Tenekteplasa** u CMP.","Bolus **0,25 mg/kg** (max 25 mg) – rovnocenná alteplase do 4,5 h (AHA/ASA 2026, ESO 2023).","d"],
 ["Kontraindikace **trombolýzy** – hlavní.","**Krvácení (aktivní, intrakraniální v anamnéze), nedávná velká operace/trauma, nekontrolovaná hypertenze > 185/110 (iCMP)**, koagulopatie."],
 ["**Kyselina tranexamová**.","Antifibrinolytikum – **trauma (do 3 h)**, poporodní krvácení, menoragie, stomatologie u hemofiliků."],
 ["**Hemostatika** – další.","**Vitamin K, desmopresin, protrombinový komplex, fibrinogen, rekombinantní faktory, emicizumab** (hemofilie A)."],
