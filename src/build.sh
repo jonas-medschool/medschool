@@ -3,7 +3,7 @@
 set -e
 cd /home/claude/app
 python3 - <<'P'
-mods=['v%d.js'%i for i in range(17,37)]
+mods=['v%d.js'%i for i in range(17,38)]
 s=open('index.orig.html').read();m='/* ================= START ================= */'
 s=s.replace(m,'\n'.join(open(f).read() for f in mods)+'\n'+m).replace('applyTheme();render();initCaps();','applyTheme();thMigrate();render();initCaps();')
 open('index.html','w').write(s)
@@ -20,7 +20,7 @@ a[5]=r[5];a[6]=r[6]
 s='\n'.join(a)
 s=re.sub(r'<script src="([\w\-]+\.js)(\?v=\w+)?"',lambda m:'<script src="%s?v=%s"'%(m.group(1),H(m.group(1))),s)
 eager=[m for m in re.findall(r'<script src="([\w\-]+\.js)\?v=',s)]
-lazy=sorted(set([os.path.basename(x) for x in glob.glob(R+'teorie-*.js')]+['ekg.js','cases2.js']+['radb/'+os.path.basename(x) for x in glob.glob(R+'radb/*.json')])-set(eager))
+lazy=sorted(set([os.path.basename(x) for x in glob.glob(R+'teorie-*.js')]+['ekg.js','cases2.js','radio-db.js']+['radb/'+os.path.basename(x) for x in glob.glob(R+'radb/*.json')])-set(eager))
 lazy=[f for f in lazy if os.path.exists(R+f)]
 V={f:H(f) for f in lazy}
 inj='<script>window.ASSETV=%s;</script>'%json.dumps(V)+''.join('<script src="%s?v=%s"></script>'%(f,H(f)) for f in ['config.js','auth.js','shim.js'])

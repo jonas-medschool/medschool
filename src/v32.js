@@ -51,8 +51,7 @@ if(window.CASES2)window.CASES2.forEach(c=>{if(!CASES.some(x=>x.id===c.id))CASES.
 /* ---- načítání dat ---- */
 let RAD_LOADING=false;
 function radLoad(cb){if(window.RADIO){cb&&cb();return;}if(RAD_LOADING){if(cb)setTimeout(()=>radLoad(cb),300);return;}RAD_LOADING=true;const s=document.createElement("script");
-  const v=(document.querySelector('script[src*="vet-lib.js"]')||{}).src||"";const q=v.includes("?")?v.slice(v.indexOf("?")):"";
-  s.src="radio-db.js"+q;s.onload=()=>{RAD_LOADING=false;cb&&cb();};s.onerror=()=>{RAD_LOADING=false;toast("Snímky se nepodařilo načíst.");};document.head.appendChild(s);}
+  s.src=assetU("radio-db.js");s.onload=()=>{RAD_LOADING=false;cb&&cb();};s.onerror=()=>{RAD_LOADING=false;toast("Snímky se nepodařilo načíst.");};document.head.appendChild(s);}
 function ekgWait(cb){if(window.EKG){cb();return;}ekgLoad();const t=setInterval(()=>{if(window.EKG){clearInterval(t);cb();}},250);setTimeout(()=>clearInterval(t),30000);}
 
 /* ---- prohlížeč snímků (zoom, posun, jas, kontrast, invert) ---- */
@@ -100,7 +99,7 @@ function radHydrate(){const els=document.querySelectorAll("img[data-rimg]:not([d
 function radFail(el){if(!el.isConnected)return;const d=document.createElement("div");d.className="medimg-err";d.textContent="Snímek se nepodařilo načíst. Zkontroluj připojení a otevři kartu znovu.";el.replaceWith(d);}
 new MutationObserver(()=>radHydrate()).observe(document.body,{childList:true,subtree:true});
 /* ---- hydratace EKG v kartách ---- */
-function medHydrate(root){const els=(root||document).querySelectorAll(".medq[data-ekg]:not([data-h])");if(!els.length)return;
+function medHydrate(root){const els=(root||document).querySelectorAll(".medq[data-ekg]:not([data-h]):not([data-f])");if(!els.length)return;
   els.forEach(el=>{if(!el.querySelector(".ld"))el.innerHTML='<div class="ld">Načítám EKG…</div>';});
   ekgWait(()=>{document.querySelectorAll(".medq[data-ekg]:not([data-h])").forEach(el=>{const e=EKG.find(x=>x.id===+el.dataset.ekg);if(!e){el.innerHTML='<div class="ld">EKG nenalezeno</div>';return;}
     el.dataset.h=1;el.innerHTML=`<canvas></canvas><div class="small muted" style="text-align:center;margin-top:4px">${ekgInfo(e)} · ťukni pro zvětšení</div>`;const c=el.querySelector("canvas");requestAnimationFrame(()=>ekgDraw(c,e));});});}
@@ -111,7 +110,7 @@ let RQ=null;const RF={mod:"all",reg:"all"};
 const RMODS=[["all","Vše"],["RTG","RTG"],["CT","CT"],["MR","MR"],["UZ","UZ"],["angio","Angiografie"],["NM","Nukleární"]];
 const radMods=x=>{const m=new Set();x.mod.forEach(a=>{if(a==="CT/MR"){m.add("CT");m.add("MR");}else m.add(a);});return m;};
 const regOf=x=>x.reg==="hlava a krk"?"hlava":x.reg==="srdce"?"hrudník":x.reg;
-function radPool(){return RADIO.filter(x=>(RF.mod==="all"||radMods(x).has(RF.mod))&&(RF.reg==="all"||regOf(x)===RF.reg));}
+function radPool(){return RADIO.filter(x=>!x.img.some(m=>/^rad\//.test(m.s)&&radGone(m.s.slice(4,-4)))&&(RF.mod==="all"||radMods(x).has(RF.mod))&&(RF.reg==="all"||regOf(x)===RF.reg));}
 function radOpts(x){const same=RADIO.filter(y=>y.id!==x.id&&regOf(y)===regOf(x)&&y.dx.split(" ")[0]!==x.dx.split(" ")[0]);
   const pool=(same.length>=3?same:RADIO.filter(y=>y.id!==x.id)).slice().sort(()=>Math.random()-.5);const o=[];
   for(const y of pool){if(o.length>=3)break;if(!o.some(z=>z.dx===y.dx)&&y.dx!==x.dx)o.push(y);}

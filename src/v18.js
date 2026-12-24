@@ -132,7 +132,7 @@ A["th-show"]=()=>{TH.shown=true;renderTheory();};
 let MIX=null;
 function mixPool(){
   const subs=new Set(trackSubjs().map(s=>s.id)),by={};
-  for(const c of CARDS){if(!subs.has(c.subj)||S.off[c.note.o]||c.note.t==="C")continue;const st=stOf(c);if(st.susp||st.s==="new")continue;
+  for(const c of CARDS){if(!subs.has(c.subj)||S.off[c.note.o]||c.note.t==="C")continue;const st=stOf(c);if(st.susp||st.s==="new"||imgMissing(c))continue;
     const k=c.subj+"|"+c.note.o;(by[k]=by[k]||[]).push(c);}
   return by;
 }

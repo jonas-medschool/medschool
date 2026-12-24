@@ -56,7 +56,7 @@ counts=function(sid,o,now=Date.now()){
   return {n:Math.min(nw,Math.max(0,P.newPerDay-L.n)),l:lr,r:Math.min(rv,Math.max(0,P.maxRev-L.r))};
 };
 pick=function(sid,o){
-  const now=Date.now(),td=dayNum(now),P=presetOf(sid),L=subjLog(sid),act=cardsOf(sid,o).filter(c=>!stOf(c).susp),byDue=(a,b)=>stOf(a).due-stOf(b).due;
+  const now=Date.now(),td=dayNum(now),P=presetOf(sid),L=subjLog(sid),act=cardsOf(sid,o).filter(c=>!stOf(c).susp&&!skipNow(c)),byDue=(a,b)=>stOf(a).due-stOf(b).due;
   const lrn=act.filter(c=>{const s=stOf(c).s;return s==="learn"||s==="relearn";}).sort(byDue);
   if(lrn.length&&stOf(lrn[0]).due<=now)return lrn[0];
   if(L.r<P.maxRev){const rev=act.filter(c=>{const s=stOf(c);return s.s==="review"&&s.due<=td;});
